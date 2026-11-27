@@ -9,6 +9,9 @@ dist/
 # Local replay fixtures (regenerable, may embed full prompts)
 traces/replay_cache/
 
+# Local gh CLI credentials (GH_CONFIG_DIR override) — never commit tokens
+.gh-config/
+
 # Misc
 *.log
 .DS_Store
