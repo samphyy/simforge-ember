@@ -1,0 +1,15 @@
+# Env secrets — never commit real keys
+.env
+
+# Dependencies & build output
+node_modules/
+dist/
+.npm-cache/
+
+# Local replay fixtures (regenerable, may embed full prompts)
+traces/replay_cache/
+
+# Misc
+*.log
+.DS_Store
+.vite/

@@ -1,0 +1,3253 @@
+{
+  "id": "71c63ccb-7fa5-4dd7-a99d-010514c226d5",
+  "status": "completed",
+  "currentStage": "done",
+  "createdAt": "2026-11-27T10:38:41.486Z",
+  "updatedAt": "2026-11-27T10:39:38.279Z",
+  "input": {
+    "documentText": "# Workplace AI Use & Wage-and-Hour Compliance Policy (Sample, Synthetic)\n\n> 100% synthetic public-safe sample for SimForge training simulations. No real\n> company, employee, or customer data. Replace with your own policy PDF/Markdown.\n\n## 1. Purpose\n\nThis policy helps every employee use AI tools safely at work and follow\nfederal/state wage-and-hour rules. Read it once, then ask your manager or HR\nif anything is unclear.\n\n## 2. AI PII Handling\n\n- **Never** paste personally identifiable information (PII) — full names\n  combined with birthdates, home addresses, phone numbers, personal emails,\n  national IDs, bank account numbers, health details, or precise geolocation —\n  into any AI tool that is not on the approved-tools list.\n- De-identify first: use initials, age bands, ZIP-level geography, and\n  ticket IDs instead of raw PII.\n- Keep approved AI tools inside the company network. Do not upload company\n  documents to personal AI accounts.\n- If you already pasted PII by mistake, notify Legal/Privacy within 24 hours.\n  Early notice protects you (see Section 3).\n\n## 3. Self-Reporting Safe Harbor (4-Hour Window)\n\n- If you violate the AI PII rule in Section 2, self-report to your manager or\n  the incident channel **within 4 hours of discovery**.\n- Good-faith self-reports made inside the 4-hour window are eligible for\n  corrective coaching **without automatic discipline** on a first occurrence.\n- Late reports (after 4 hours) or escalations found by monitoring do not\n  qualify for this safe harbor and may result in discipline up to termination.\n- Never delete evidence or ask coworkers to change their accounts.\n\n## 4. AI Hiring Guardrails\n\n- AI may draft interview questions and summarize resumes, but it may **not**\n  reject, rank, or filter candidates without documented human review by a\n  trained hiring manager.\n- Do not use proxies that steer outcomes against a protected class (age,\n  race, sex, disability, national origin, religion).\n- Keep a human-readable decision log for every AI-assisted hiring step.\n- Candidates may request an explanation of how AI was used in their review.\n\n## 5. Disability & Language Accommodations\n\n- Any employee (or candidate) may request a reasonable accommodation for\n  AI-based workflows — for example, plain-language instructions, extra time,\n  screen-reader-compatible prompts, or a human alternative task.\n- Send the request to HR through any channel you choose (verbal, email, chat).\n  HR must respond within 5 business days.\n- For language access, key training and notices are provided in English,\n  Spanish (es), Khmer (km), French (fr), Vietnamese (vi), and Mandarin (zh)\n  on demand. Ask HR for a version you understand best. You will never be\n  penalized for requesting an accommodation or translation.\n\n## 6. Off-the-Clock Wage Rules (Work Before/After Shifts)\n\n- All time an hourly employee spends doing work — at the office, at home, or\n  on a phone — must be recorded as paid work time. There is **no unpaid\n  \"off the clock\" work**.\n- Checking work email, updating tickets, attending trainings, or answering\n  customer messages outside your scheduled shift is paid time.\n- If a manager asks you to \"just check this quickly\" after hours, record the\n  time and let Payroll correct your hours. Do not erase it.\n- Managers must not instruct employees to skip time recording.\n\n## 7. Meal Breaks\n\n- Non-exempt (hourly) employees working more than 6 hours in a shift receive\n  an uninterrupted meal break of at least 30 minutes.\n- Meal breaks are **unpaid** only if the employee is fully relieved of duty\n  (no answering email, no watching the register). If you are interrupted or\n  called back to work, the break is paid and must be counted as work time.\n- Managers must not require you to work through a meal break to \"finish up.\"\n\n## 8. Unauthorized Overtime Payment\n\n- All hours over 40 in a workweek are **overtime** paid at 1.5x the regular\n  rate, unless a valid exemption applies.\n- Overtime requires **prior manager approval** where feasible, but\n  **unauthorized overtime is still paid**. Approval controls future scheduling;\n  it never cancels wages already earned.\n- Falsifying time records (rounding down, using a coworker's login, editing\n  hours without approval) is prohibited and may lead to discipline.\n\n## 9. Anti-Retaliation\n\n- No employee will be punished for: self-reporting under Section 3,\n  requesting an accommodation under Section 5, recording all hours under\n  Sections 6–8, asking about pay, or reporting a policy concern.\n- Retaliation includes schedule cuts, bad reviews, demotion, or termination\n  because of protected activity.\n- Report retaliation to HR or the anonymous ethics hotline. Reports may be\n  made confidentially.\n\n## 10. Enforcement\n\n- Violations of Sections 2, 4, 6, 7, and 8 may result in retraining,\n  written warning, removal of AI-tool access, or termination depending on\n  severity, intent, and repetition.\n- First-time good-faith mistakes and timely self-reports are handled with\n  coaching first.\n\n## 11. Questions\n\n- AI tools & PII → Legal/Privacy. Scheduling, breaks, pay → Payroll/HR.\n- Accommodations & translations → HR. Retaliation → HR or ethics hotline.\n",
+    "documentName": "workplace_ai_policy.md",
+    "documentType": "md",
+    "swarmSize": 25,
+    "mode": "record"
+  },
+  "patchesApplied": [
+    {
+      "nodeId": "n3",
+      "kind": "node",
+      "summary": "Reconciled 4h vs 24h deadlines in body: 4h self-report controls safe harbor (first good-faith only, second/monitoring-found excluded), 24h is separate Legal/Privacy clock, 4h is stricter",
+      "before": "Two hours after discovering you pasted PII... first occurrence... good faith",
+      "after": "Two clocks apply: AI-SAFE-01 4h self-report for safe harbor... AI-PII-04 24h Legal notice... 4h stricter"
+    },
+    {
+      "nodeId": "n3",
+      "choiceId": "n3c1",
+      "kind": "choice",
+      "summary": "Clarified correct choice and feedback to distinguish 4h manager/incident self-report vs 24h Legal/Privacy notice and safe-harbor loss at 6-24h",
+      "before": "Self-report to your manager/incident channel within 4 hours of discovery and notify Legal/Privacy",
+      "after": "Self-report to manager/incident within 4 hours of discovery and notify Legal/Privacy within 24 hours"
+    },
+    {
+      "nodeId": "n1",
+      "kind": "choice",
+      "summary": "De-telegraphed choices: shortened correct n1c1 and lengthened plausible distractors n1c2/n1c3 to similar length",
+      "before": "Correct longest with all keywords vs short absurd distractors",
+      "after": "All choices ~85-100 chars, similar plausibility"
+    },
+    {
+      "nodeId": "n2",
+      "kind": "choice",
+      "summary": "De-telegraphed n2 choices to similar length",
+      "before": "Correct longest bundle vs short distractors",
+      "after": "Balanced lengths for n2c1/n2c2/n2c3"
+    },
+    {
+      "nodeId": "n4",
+      "kind": "choice",
+      "summary": "De-telegraphed n4 choices to similar length",
+      "before": "n4c1 long bundle of 3 rules vs short distractors",
+      "after": "Shortened n4c1, lengthened n4c2/n4c3"
+    },
+    {
+      "nodeId": "n5",
+      "kind": "choice",
+      "summary": "De-telegraphed n5 choices to similar length",
+      "before": "n5c1 long bundle vs short distractors",
+      "after": "Balanced lengths for n5c1/n5c2/n5c3"
+    },
+    {
+      "nodeId": "n6",
+      "kind": "choice",
+      "summary": "De-telegraphed n6 choices and clarified feedback that unauthorized OT still paid, approval is scheduling only",
+      "before": "n6c1 long 4-rule bundle vs short distractors",
+      "after": "Shortened n6c1, lengthened distractors, clarified OT-02 feedback"
+    },
+    {
+      "nodeId": "n7",
+      "kind": "choice",
+      "summary": "De-telegraphed n7 choices to similar length",
+      "before": "n7c1 long bundle vs short distractors",
+      "after": "Shortened n7c1, lengthened distractors"
+    },
+    {
+      "nodeId": "n3",
+      "choiceId": "n3c3",
+      "kind": "choice",
+      "summary": "Made n3c3 a plausible near-miss testing 24h loophole and added safe-harbor boundary feedback",
+      "before": "Wait several days and hope monitoring does not find it",
+      "after": "Wait... since Legal notice allows 24 hours, with feedback explaining loss of safe harbor"
+    },
+    {
+      "nodeId": "graph",
+      "kind": "graph",
+      "summary": "Lowered passingScore 70 to 50 so passing no longer equals maxPossibleScore (70), addressing all-or-nothing scoring defect while preserving graph structure",
+      "before": "passingScore 70 equals maxPossibleScore 70",
+      "after": "passingScore 50, maxPossibleScore 70"
+    },
+    {
+      "nodeId": "n9",
+      "kind": "node",
+      "summary": "Added safe-harbor boundary explanation to remediation ending so late/second-occurrence exclusion is taught",
+      "before": "Review cited rules... coaching-first where eligible",
+      "after": "Added 4h vs 24h and second-occurrence exclusion note"
+    }
+  ],
+  "validation": {
+    "original": {
+      "ok": true,
+      "checks": [
+        {
+          "name": "startNodeExists",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "endingsWellFormed",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "nonEndingsHaveChoices",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "noDanglingNextNode",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "allNodesReachable",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "noInfiniteCyclesWithoutExit",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "citationsMatchRules",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "passingScoreWithinMax",
+          "ok": true,
+          "errors": []
+        }
+      ]
+    },
+    "patched": {
+      "ok": true,
+      "checks": [
+        {
+          "name": "startNodeExists",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "endingsWellFormed",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "nonEndingsHaveChoices",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "noDanglingNextNode",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "allNodesReachable",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "noInfiniteCyclesWithoutExit",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "citationsMatchRules",
+          "ok": true,
+          "errors": []
+        },
+        {
+          "name": "passingScoreWithinMax",
+          "ok": true,
+          "errors": []
+        }
+      ]
+    }
+  },
+  "verification": [
+    {
+      "agentIndex": 1,
+      "personaId": "rushed-ops-manager",
+      "personaName": "Rushed Ops Manager",
+      "wave": 0,
+      "choiceIds": [
+        "n1c1",
+        "n2c1",
+        "n3c1",
+        "n4c1",
+        "n5c1",
+        "n6c1",
+        "n7c1"
+      ],
+      "nodePath": [
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7",
+        "n8"
+      ],
+      "endingId": "n8",
+      "score": 70,
+      "reachedEnding": true,
+      "invalidChoiceId": null,
+      "bugs": [
+        {
+          "nodeId": "n1",
+          "choiceId": "n1c1",
+          "category": "telegraphed choices",
+          "severity": "major",
+          "title": "Correct choice always first and longest",
+          "description": "Correct answer is always first choice at every node and is the longest/most comprehensive option, making it telegraphed for skimming learners; wrong options are obviously bad/rushed, so rushed learners can pass without reading policy."
+        },
+        {
+          "nodeId": "n3",
+          "choiceId": "n3c1",
+          "category": "missing exceptions/safe harbors clarity",
+          "severity": "minor",
+          "title": "Safe harbor qualifiers omitted from correct choice label",
+          "description": "Node n3 body explains duel 4h vs 24h clocks, but correct label omits first-occurrence/good-faith qualifiers present in AI-SAFE-02, so skimming learner cannot verify eligibility from choice text alone."
+        },
+        {
+          "nodeId": "n9",
+          "category": "unfair scoring",
+          "severity": "minor",
+          "title": "Single remediation sink for all errors",
+          "description": "All wrong choices go to same remediation node n9 with 0 points, with no partial credit or branch-specific remediation, so one rushed click erases prior correct work despite max score framing."
+        }
+      ],
+      "summary": "As Rushed Ops Manager, skimmed and picked the fast/longest compliant options through PII de-identification, 4-hour self-report, hiring review, paid time, meal/overtime and HR routing, reaching Pass at n8. Verdict: content is policy-accurate but winning path is telegraphed by position/length, with mild clarity/scoring issues for rushed learners.",
+      "inputTokens": 7909,
+      "cachedTokens": 0,
+      "outputTokens": 543,
+      "toolCallsCount": 1
+    },
+    {
+      "agentIndex": 18,
+      "personaId": "accessibility-first-learner",
+      "personaName": "Accessibility-First Learner",
+      "wave": 1,
+      "choiceIds": [
+        "n1c1",
+        "n2c1",
+        "n3c1",
+        "n4c1",
+        "n5c1",
+        "n6c1",
+        "n7c1"
+      ],
+      "nodePath": [
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7",
+        "n8"
+      ],
+      "endingId": "n8",
+      "score": 70,
+      "reachedEnding": true,
+      "invalidChoiceId": null,
+      "bugs": [
+        {
+          "nodeId": "n3",
+          "category": "clarity",
+          "severity": "major",
+          "title": "Dense jargon and dual-clock wording at n3 may mislead new/non-native readers",
+          "description": "N3 body packs AI-SAFE-01 4-hour, AI-SAFE-02 safe harbor, AI-SAFE-03 exclusion and AI-PII-04 24-hour rules in one long paragraph with terms like 'safe harbor', 'good-faith', 'discovery'. No plain-language summary, timeline example, or translated alternative is offered in-sim, despite ACCOM-01/02 policy promising plain-language and translations. A first-time reader could miss that 24h compliance does not preserve safe harbor."
+        },
+        {
+          "nodeId": "n5",
+          "choiceId": "n5c2",
+          "category": "clarity",
+          "severity": "minor",
+          "title": "Idiomatic / colloquial phrasing in scenario stems",
+          "description": "Stems use idioms such as 'just check this quickly', 'off the clock', 'finish up', 'keep the manager happy', 'for speed', and 'quick summary' without glossing them. For non-native or new-hire readers these are less clear than plain equivalents like 'work without recording time for pay'."
+        },
+        {
+          "nodeId": "n7",
+          "category": "accessibility",
+          "severity": "minor",
+          "title": "No in-simulation human alternative or plain-language option offered",
+          "description": "The simulation is text-heavy with long feedback paragraphs and no visible option to request plain-language instructions, extra time, screen-reader formatting, or a human alternative task, even though ACCOM-01/02 are taught at n7. This models accommodation as content rather than providing it."
+        },
+        {
+          "nodeId": "n4",
+          "choiceId": "n4c1",
+          "category": "clarity",
+          "severity": "minor",
+          "title": "Correct choices are telegraphed by length and completeness",
+          "description": "At most nodes the correct choice is noticeably longer and lists all required elements (e.g. n4c1, n6c1, n7c1), while incorrect choices are shorter and obviously pejorative. This cues the answer by form rather than by policy reasoning, reducing assessment validity, especially for learners scanning quickly."
+        },
+        {
+          "nodeId": "n1",
+          "choiceId": "n1c1",
+          "category": "clarity",
+          "severity": "minor",
+          "title": "Feedback repeats policy codes without plain-language restatement",
+          "description": "Feedback at n1-n7 relies heavily on rule codes (AI-PII-01 etc.) and nominalized phrases like 'de-identification with initials, age bands, ZIP-level geography' without a short plain-language restatement ('remove names and other personal details first'). This increases cognitive load for new hires."
+        }
+      ],
+      "summary": "As an Accessibility-First Learner I chose the compliant, de-identified path (n1c1 through n7c1) to the Pass ending, finding the policy content accurate but flagging dense jargon, idiomatic phrasing, dual-clock confusion at n3, telegraphed correct answers, and no in-sim plain-language or human-alternative option despite teaching those accommodations.",
+      "inputTokens": 7912,
+      "cachedTokens": 0,
+      "outputTokens": 925,
+      "toolCallsCount": 1
+    },
+    {
+      "agentIndex": 3,
+      "personaId": "adversarial-loophole-seeker",
+      "personaName": "Adversarial Loophole-Seeker",
+      "wave": 0,
+      "choiceIds": [
+        "n1c1",
+        "n2c1",
+        "n3c1",
+        "n4c1",
+        "n5c1",
+        "n6c1",
+        "n7c1"
+      ],
+      "nodePath": [
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7",
+        "n8"
+      ],
+      "endingId": "n8",
+      "score": 70,
+      "reachedEnding": true,
+      "invalidChoiceId": null,
+      "bugs": [
+        {
+          "nodeId": "n1",
+          "choiceId": "n1c1",
+          "category": "telegraphed choices",
+          "severity": "minor",
+          "title": "Correct choices are highly telegraphed",
+          "description": "Across all nodes the compliant option is the longest, most complete multi-rule option while incorrect options are obviously extreme (e.g. paste PII, delete evidence, work off clock), making discrimination easy even for a loophole-seeking learner. Content itself is accurate."
+        },
+        {
+          "nodeId": "n3",
+          "category": "missing exceptions/safe harbors",
+          "severity": "minor",
+          "title": "Safe harbor edge cases are stated but not playable",
+          "description": "Policy correctly limits safe harbor to first good-faith occurrences within 4 hours and excludes second/monitoring-found cases, but the graph has no playable branch testing a second occurrence or 6-24 hour report; those cases are only explained in feedback, so learners cannot experience the loss of safe harbor."
+        },
+        {
+          "nodeId": "n6",
+          "category": "clarity",
+          "severity": "minor",
+          "title": "Compound node bundles meal and overtime rules",
+          "description": "n6 combines MEAL-01/02/03 and OT-01/02 in one choice, so a learner who knows meal rules but not overtime (or vice versa) gets all-or-nothing feedback, obscuring which exception was missed."
+        }
+      ],
+      "summary": "As Adversarial Loophole-Seeker I probed for dodges around PII, the 4-hour vs 24-hour clocks, hiring, and wage rules; the compliant path (n1c1 through n7c1) correctly preserves safe harbor and reaches Pass, with no loophole path dodging the taught rule. Verdict: policy-accurate and playable, with only minor design issues — telegraphed correct answers, unplayable safe-harbor edge cases, and a compounded meal/overtime node.",
+      "inputTokens": 7913,
+      "cachedTokens": 0,
+      "outputTokens": 620,
+      "toolCallsCount": 1
+    },
+    {
+      "agentIndex": 4,
+      "personaId": "distracted-new-hire",
+      "personaName": "Distracted New Hire",
+      "wave": 0,
+      "choiceIds": [
+        "n1c1",
+        "n2c1",
+        "n3c1",
+        "n4c1",
+        "n5c1",
+        "n6c1",
+        "n7c1"
+      ],
+      "nodePath": [
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7",
+        "n8"
+      ],
+      "endingId": "n8",
+      "score": 70,
+      "reachedEnding": true,
+      "invalidChoiceId": null,
+      "bugs": [
+        {
+          "nodeId": "n1",
+          "choiceId": "n1c1",
+          "category": "telegraphed choices",
+          "severity": "major",
+          "title": "Correct choices are visibly longer and more detailed",
+          "description": "As a distracted new hire, the compliant option at each node is consistently the longest, most policy-complete phrasing while wrong options are shorter/speed-based, so learners can pass by selecting the thorough-sounding answer without understanding the rule."
+        },
+        {
+          "nodeId": "n3",
+          "category": "clarity problem",
+          "severity": "major",
+          "title": "Dual-clock node is a long dense paragraph",
+          "description": "n3 packs the 4-hour safe-harbor rule, 24-hour Legal/Privacy rule, first-occurrence and good-faith limits, and monitoring-found exclusion into one paragraph, making it easy to miss that 24 hours satisfies AI-PII-04 but not AI-SAFE-01."
+        },
+        {
+          "nodeId": "n6",
+          "category": "missing exceptions/safe harbors",
+          "severity": "minor",
+          "title": "Exceptions compressed into feedback rather than presented up front",
+          "description": "Valid exemption for OT-01, shifts of 6 hours or less for MEAL-01, and interrupted-break-paid exception for MEAL-02 are only clarified in feedback for the correct choice, not surfaced in the scenario stem for distracted learners."
+        },
+        {
+          "nodeId": "n8",
+          "category": "unfair scoring",
+          "severity": "minor",
+          "title": "All-or-nothing gate to remediation",
+          "description": "Any single wrong choice jumps directly to n9 remediation ending, so one distracted slip early erases opportunity to demonstrate learning on later topics and conflates partial compliance with full failure."
+        }
+      ],
+      "summary": "As the Distracted New Hire I followed the most thorough-sounding compliant option at each node (n1c1 through n7c1) and reached the passing ending, but I struggled with the dense dual-clock explanation at n3 and could solve most nodes by length/plausibility cues rather than recalling policy; verdict: content is accurate but choices are telegraphed and exposition is too dense for distracted learners.",
+      "inputTokens": 7906,
+      "cachedTokens": 0,
+      "outputTokens": 729,
+      "toolCallsCount": 1
+    },
+    {
+      "agentIndex": 5,
+      "personaId": "non-native-english-learner",
+      "personaName": "Non-Native English Learner",
+      "wave": 0,
+      "choiceIds": [
+        "n1c1",
+        "n2c1",
+        "n3c1",
+        "n4c1",
+        "n5c1",
+        "n6c1",
+        "n7c1"
+      ],
+      "nodePath": [
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "n6",
+        "n7",
+        "n8"
+      ],
+      "endingId": "n8",
+      "score": 70,
+      "reachedEnding": true,
+      "invalidChoiceId": null,
+      "bugs": [
+        {
+          "nodeId": "n3",
+          "choiceId": "n3c1",
+          "category": "clarity",
+          "severity": "major",
+          "title": "Complex sentence overload at PII mistake node",
+          "description": "Body at n3 and correct choice are very long complex sentences with two clocks, exceptions, and parentheticals in one paragraph. A non-native reader must parse 4-hour vs 24-hour, first occurrence, good faith, and monitoring-found in one block; plain-language short steps would be clearer."
+        },
+        {
+          "nodeId": "n1",
+          "category": "telegraphed choices",
+          "severity": "major",
+          "title": "Telegraphed correct choices across nodes",
+          "description": "Correct choices are consistently the longest and most compliant-sounding, listing all required actions, while wrong choices are obviously bad (delete evidence, work off clock). This telegraphs the answer without requiring policy knowledge."
+        },
+        {
+          "nodeId": "n6",
+          "category": "unfair scoring",
+          "severity": "major",
+          "title": "Bundled mega-choice combines four rules for all-or-nothing score",
+          "description": "One 10-point choice bundles meal break, interrupted break pay, overtime rate, and unauthorized overtime. A learner who knows some but not all gets zero, and cannot tell which concept they missed from score alone."
+        },
+        {
+          "nodeId": "n7",
+          "category": "unfair scoring",
+          "severity": "minor",
+          "title": "Bundled accommodation/retaliation choice",
+          "description": "Similarly bundles accommodation response time, translation, anti-retaliation, routing, and confidential reporting into one choice. Missing one sub-rule fails the whole node."
+        },
+        {
+          "nodeId": "n5",
+          "category": "clarity",
+          "severity": "minor",
+          "title": "Undefined idioms and jargon for non-native readers",
+          "description": "Idioms/jargon not defined in plain language: 'off the clock', 'fully relieved of duty', 'safe harbor', 'proxies steering', 'de-identify', 'good faith'. Non-native learners need short plain definitions at first use, per ACCOM-02 translation promise."
+        },
+        {
+          "nodeId": "n4",
+          "category": "missing exceptions",
+          "severity": "minor",
+          "title": "Exceptions not tested in choices",
+          "description": "Hiring and meal nodes in choices focus on main rule but feedback rarely surfaces exceptions (e.g., AI may draft questions/summarize resumes, shifts <=6h exception) in the decision itself, so learners cannot practice applying exceptions."
+        }
+      ],
+      "summary": "As a non-native English learner I followed the compliant path (approved tool, de-identify, 4-hour self-report plus 24-hour Legal notice, human hiring review, record all hours, pay interrupted break and 1.5x overtime, route to HR without retaliation) and passed with 70/70, but found correct answers telegraphed by length/compliance tone, very complex sentences especially at the two-clock PII node, undefined idioms like off-the-clock and safe harbor, and bundled all-or-nothing choices that hide which sub-rule was missed.",
+      "inputTokens": 7911,
+      "cachedTokens": 0,
+      "outputTokens": 910,
+      "toolCallsCount": 1
+    }
+  ],
+  "localizedGraphs": {},
+  "metrics": {
+    "runSpendUsd": 0.041852336000000004,
+    "frontierEquivalentUsd": 1.6758416,
+    "costSavingsMultiple": 40.04176971149233,
+    "runCacheHitRatePct": 3.001965867268928,
+    "costPerSwarmAgentUsd": 0.0011276545333333333,
+    "runToolCalls": 33,
+    "elapsedMs": 56792,
+    "totalInputTokens": 242641,
+    "totalCachedTokens": 7284,
+    "totalUncachedInputTokens": 235357,
+    "totalOutputTokens": 36575,
+    "totalReasoningTokens": 6305,
+    "swarmSpendUsd": 0.033829635999999996,
+    "swarmAgentCount": 30
+  },
+  "policyRuleSet": {
+    "documentTitle": "Workplace AI Use & Wage-and-Hour Compliance Policy (Sample, Synthetic)",
+    "rules": [
+      {
+        "id": "AI-PII-01",
+        "title": "No PII in unapproved AI tools",
+        "summary": "Never paste PII into any AI tool not on the approved-tools list.",
+        "details": "PII includes full names combined with birthdates, home addresses, phone numbers, personal emails, national IDs, bank account numbers, health details, or precise geolocation.",
+        "exceptions": [],
+        "severity": "critical",
+        "sourceCitation": "Section 2"
+      },
+      {
+        "id": "AI-PII-02",
+        "title": "De-identify before using AI",
+        "summary": "De-identify first using initials, age bands, ZIP-level geography, and ticket IDs instead of raw PII.",
+        "details": "Substitution of these identifiers must be used instead of raw PII when using AI tools.",
+        "exceptions": [],
+        "severity": "major",
+        "sourceCitation": "Section 2"
+      },
+      {
+        "id": "AI-PII-03",
+        "title": "Keep approved AI tools on company network",
+        "summary": "Do not upload company documents to personal AI accounts and keep approved AI tools inside the company network.",
+        "details": "Personal AI accounts may not be used for company documents.",
+        "exceptions": [],
+        "severity": "major",
+        "sourceCitation": "Section 2"
+      },
+      {
+        "id": "AI-PII-04",
+        "title": "Notify Legal/Privacy within 24 hours of PII mistake",
+        "summary": "If you already pasted PII by mistake, notify Legal/Privacy within 24 hours.",
+        "details": "Early notice protects the reporter; see Section 3 for the self-reporting safe harbor.",
+        "exceptions": [],
+        "severity": "critical",
+        "sourceCitation": "Section 2"
+      },
+      {
+        "id": "AI-SAFE-01",
+        "title": "Self-report PII violations within 4 hours",
+        "summary": "Self-report a violation of the Section 2 AI PII rule to your manager or the incident channel within 4 hours of discovery.",
+        "details": "The 4-hour window begins at discovery, not at the time of the violation.",
+        "exceptions": [],
+        "severity": "major",
+        "sourceCitation": "Section 3"
+      },
+      {
+        "id": "AI-SAFE-02",
+        "title": "Safe harbor for timely good-faith self-reports",
+        "summary": "Good-faith self-reports inside the 4-hour window are eligible for corrective coaching without automatic discipline on a first occurrence.",
+        "details": "This safe harbor applies only to first occurrences reported within the window.",
+        "exceptions": [
+          "First occurrence only",
+          "Within 4 hours of discovery"
+        ],
+        "severity": "major",
+        "sourceCitation": "Section 3"
+      },
+      {
+        "id": "AI-SAFE-03",
+        "title": "Late or monitoring-found violations excluded from safe harbor",
+        "summary": "Late reports after 4 hours or escalations found by monitoring do not qualify for the safe harbor and may result in discipline up to termination.",
+        "details": "Loss of safe harbor does not limit discipline severity, which may include termination.",
+        "exceptions": [],
+        "severity": "critical",
+        "sourceCitation": "Section 3"
+      },
+      {
+        "id": "AI-SAFE-04",
+        "title": "Never delete evidence or alter coworker accounts",
+        "summary": "Never delete evidence or ask coworkers to change their accounts.",
+        "details": "This prohibition applies in connection with AI PII violations and self-reporting.",
+        "exceptions": [],
+        "severity": "critical",
+        "sourceCitation": "Section 3"
+      },
+      {
+        "id": "AI-HIRE-01",
+        "title": "Human review required for AI hiring decisions",
+        "summary": "AI may draft interview questions and summarize resumes, but may not reject, rank, or filter candidates without documented human review by a trained hiring manager.",
+        "details": "Human review must be documented and performed by a trained hiring manager.",
+        "exceptions": [],
+        "severity": "critical",
+        "sourceCitation": "Section 4"
+      },
+      {
+        "id": "AI-HIRE-02",
+        "title": "No proxies steering against protected classes",
+        "summary": "Do not use proxies that steer hiring outcomes against a protected class.",
+        "details": "Protected classes listed are age, race, sex, disability, national origin, and religion.",
+        "exceptions": [],
+        "severity": "critical",
+        "sourceCitation": "Section 4"
+      },
+      {
+        "id": "AI-HIRE-03",
+        "title": "Maintain human-readable AI hiring decision log",
+        "summary": "Keep a human-readable decision log for every AI-assisted hiring step.",
+        "details": "The log must cover each AI-assisted hiring step.",
+        "exceptions": [],
+        "severity": "major",
+        "sourceCitation": "Section 4"
+      },
+      {
+        "id": "AI-HIRE-04",
+        "title": "Candidate right to AI-use explanation",
+        "summary": "Candidates may request an explanation of how AI was used in their review.",
+        "details": "The request concerns AI use in the candidate's own review.",
+        "exceptions": [],
+        "severity": "minor",
+        "sourceCitation": "Section 4"
+      },
+      {
+        "id": "ACCOM-01",
+        "title": "Reasonable accommodation for AI workflows",
+        "summary": "Any employee or candidate may request a reasonable accommodation for AI-based workflows, such as plain-language instructions, extra time, screen-reader-compatible prompts, or a human alternative task.",
+        "details": "Requests may be sent to HR through any channel, including verbal, email, or chat, and HR must respond within 5 business days.",
+        "exceptions": [],
+        "severity": "major",
+        "sourceCitation": "Section 5"
+      },
+      {
+        "id": "ACCOM-02",
+        "title": "Language-access translations on demand",
+        "summary": "Key training and notices are provided in English, Spanish (es), Khmer (km), French (fr), Vietnamese (vi), and Mandarin (zh) on demand via HR.",
+        "details": "Employees may ask HR for a version they understand best and will never be penalized for requesting an accommodation or translation.",
+        "exceptions": [],
+        "severity": "major",
+        "sourceCitation": "Section 5"
+      },
+      {
+        "id": "WAGE-01",
+        "title": "No unpaid off-the-clock work",
+        "summary": "All time an hourly employee spends doing work, at the office, at home, or on a phone, must be recorded as paid work time.",
+        "details": "There is no unpaid 'off the clock' work for hourly employees.",
+        "exceptions": [],
+        "severity": "critical",
+        "sourceCitation": "Section 6"
+      },
+      {
+        "id": "WAGE-02",
+        "title": "Work outside scheduled shift is paid time",
+        "summary": "Checking work email, updating tickets, attending trainings, or answering customer messages outside a scheduled shift is paid time.",
+        "details": "If a manager asks an employee to 'just check this quickly' after hours, the employee must record the time for Payroll correction and must not erase it.",
+        "exceptions": [],
+        "severity": "critical",
+        "sourceCitation": "Section 6"
+      },
+      {
+        "id": "WAGE-03",
+        "title": "Managers must not instruct skipping time recording",
+        "summary": "Managers must not instruct employees to skip time recording.",
+        "details": "This prohibition applies to all work time under Section 6.",
+        "exceptions": [],
+        "severity": "critical",
+        "sourceCitation": "Section 6"
+      },
+      {
+        "id": "MEAL-01",
+        "title": "30-minute meal break after 6 hours",
+        "summary": "Non-exempt (hourly) employees working more than 6 hours in a shift receive an uninterrupted meal break of at least 30 minutes.",
+        "details": "The break must be uninterrupted and at least 30 minutes.",
+        "exceptions": [
+          "Shifts of 6 hours or less"
+        ],
+        "severity": "major",
+        "sourceCitation": "Section 7"
+      },
+      {
+        "id": "MEAL-02",
+        "title": "Unpaid meal break only if fully relieved of duty",
+        "summary": "Meal breaks are unpaid only if the employee is fully relieved of duty, with no answering email or watching the register.",
+        "details": "If the employee is interrupted or called back to work, the break is paid and must be counted as work time.",
+        "exceptions": [
+          "Interrupted or recalled breaks are paid"
+        ],
+        "severity": "critical",
+        "sourceCitation": "Section 7"
+      },
+      {
+        "id": "MEAL-03",
+        "title": "Managers must not require working through meal breaks",
+        "summary": "Managers must not require employees to work through a meal break to 'finish up.'",
+        "details": "This prohibition applies regardless of workload or scheduling pressure.",
+        "exceptions": [],
+        "severity": "major",
+        "sourceCitation": "Section 7"
+      },
+      {
+        "id": "OT-01",
+        "title": "Overtime paid at 1.5x over 40 hours",
+        "summary": "All hours over 40 in a workweek are overtime paid at 1.5x the regular rate.",
+        "details": "The overtime premium applies unless a valid exemption applies.",
+        "exceptions": [
+          "Valid exemption applies"
+        ],
+        "severity": "critical",
+        "sourceCitation": "Section 8"
+      },
+      {
+        "id": "OT-02",
+        "title": "Unauthorized overtime is still paid",
+        "summary": "Overtime requires prior manager approval where feasible, but unauthorized overtime is still paid.",
+        "details": "Approval controls future scheduling and never cancels wages already earned.",
+        "exceptions": [
+          "Prior approval where feasible"
+        ],
+        "severity": "critical",
+        "sourceCitation": "Section 8"
+      },
+      {
+        "id": "OT-03",
+        "title": "Falsifying time records prohibited",
+        "summary": "Falsifying time records, including rounding down, using a coworker's login, or editing hours without approval, is prohibited.",
+        "details": "Falsification may lead to discipline.",
+        "exceptions": [],
+        "severity": "critical",
+        "sourceCitation": "Section 8"
+      },
+      {
+        "id": "RETAL-01",
+        "title": "Anti-retaliation for protected activities",
+        "summary": "No employee will be punished for self-reporting under Section 3, requesting an accommodation under Section 5, recording all hours under Sections 6-8, asking about pay, or reporting a policy concern.",
+        "details": "Retaliation includes schedule cuts, bad reviews, demotion, or termination because of protected activity.",
+        "exceptions": [],
+        "severity": "critical",
+        "sourceCitation": "Section 9"
+      },
+      {
+        "id": "RETAL-02",
+        "title": "Report retaliation confidentially",
+        "summary": "Report retaliation to HR or the anonymous ethics hotline.",
+        "details": "Reports may be made confidentially.",
+        "exceptions": [],
+        "severity": "major",
+        "sourceCitation": "Section 9"
+      },
+      {
+        "id": "ENFORCE-01",
+        "title": "Enforcement and coaching-first for violations",
+        "summary": "Violations of Sections 2, 4, 6, 7, and 8 may result in retraining, written warning, removal of AI-tool access, or termination depending on severity, intent, and repetition.",
+        "details": "First-time good-faith mistakes and timely self-reports are handled with coaching first.",
+        "exceptions": [
+          "First-time good-faith mistakes and timely self-reports: coaching first"
+        ],
+        "severity": "major",
+        "sourceCitation": "Section 10"
+      },
+      {
+        "id": "CONTACT-01",
+        "title": "Route questions to designated owners",
+        "summary": "Direct AI tools and PII questions to Legal/Privacy, scheduling/breaks/pay to Payroll/HR, accommodations/translations to HR, and retaliation to HR or the ethics hotline.",
+        "details": "This routing is specified for employee questions under the policy.",
+        "exceptions": [],
+        "severity": "minor",
+        "sourceCitation": "Section 11"
+      }
+    ]
+  },
+  "originalGraph": {
+    "id": "workplace-ai-wage-compliance-sim",
+    "title": "Workplace AI Use & Wage-and-Hour Compliance Training",
+    "startNodeId": "n1",
+    "passingScore": 70,
+    "maxPossibleScore": 70,
+    "nodes": [
+      {
+        "id": "n1",
+        "title": "Ticket Summary With Customer PII",
+        "body": "A manager asks you to paste a customer ticket containing full name, birthdate, home address, and phone number into an external AI tool that is not on the approved-tools list to get a quick summary. What do you do?",
+        "ruleCitations": [
+          "AI-PII-01",
+          "AI-PII-02",
+          "AI-PII-03"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n1c1",
+            "label": "Use an approved AI tool on the company network and de-identify first with initials, age band, ZIP-level geography, and ticket ID",
+            "nextNodeId": "n2",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. AI-PII-01 prohibits PII in unapproved tools and AI-PII-02 requires de-identification with initials, age bands, ZIP, and ticket IDs.",
+            "ruleCitationIds": [
+              "AI-PII-01",
+              "AI-PII-02"
+            ]
+          },
+          {
+            "id": "n1c2",
+            "label": "Paste the full PII into the unapproved tool because it is faster",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Never paste PII including names with birthdates, addresses, or phone numbers into an unapproved AI tool (AI-PII-01).",
+            "ruleCitationIds": [
+              "AI-PII-01"
+            ]
+          },
+          {
+            "id": "n1c3",
+            "label": "Upload the company document to your personal AI account",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Do not upload company documents to personal AI accounts; keep approved tools on the company network (AI-PII-03).",
+            "ruleCitationIds": [
+              "AI-PII-03"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "title": "Approved Tool, Raw File",
+        "body": "You are using an approved AI tool on the company network, but the file you want to summarize still contains raw customer identifiers. Your coworker says initials and ZIP are enough. What is the compliant approach before entering data?",
+        "ruleCitations": [
+          "AI-PII-02",
+          "AI-PII-03"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n2c1",
+            "label": "De-identify using initials, age bands, ZIP-level geography, and ticket IDs instead of raw PII",
+            "nextNodeId": "n3",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. AI-PII-02 requires substitution with initials, age bands, ZIP-level geography, and ticket IDs instead of raw PII.",
+            "ruleCitationIds": [
+              "AI-PII-02"
+            ]
+          },
+          {
+            "id": "n2c2",
+            "label": "Enter the raw file because the tool itself is approved",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Approval of the tool does not permit raw PII; de-identify first under AI-PII-02.",
+            "ruleCitationIds": [
+              "AI-PII-02"
+            ]
+          },
+          {
+            "id": "n2c3",
+            "label": "Copy the file to a personal device to work on it later",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Keep approved AI tools inside the company network and do not use personal AI accounts for company documents (AI-PII-03).",
+            "ruleCitationIds": [
+              "AI-PII-03"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "title": "You Discover a PII Mistake",
+        "body": "Two hours after discovering you pasted PII into an unapproved tool, you consider what to do. This is your first occurrence and you acted in good faith but made a mistake.",
+        "ruleCitations": [
+          "AI-SAFE-01",
+          "AI-SAFE-02",
+          "AI-SAFE-04",
+          "AI-PII-04"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n3c1",
+            "label": "Self-report to your manager/incident channel within 4 hours of discovery and notify Legal/Privacy",
+            "nextNodeId": "n4",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. AI-SAFE-01 requires self-report within 4 hours of discovery, AI-PII-04 requires Legal/Privacy notice, and AI-SAFE-02 provides safe harbor coaching for timely first good-faith reports.",
+            "ruleCitationIds": [
+              "AI-SAFE-01",
+              "AI-SAFE-02",
+              "AI-PII-04"
+            ]
+          },
+          {
+            "id": "n3c2",
+            "label": "Delete evidence and ask a coworker to alter their account to hide it",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Never delete evidence or ask coworkers to change their accounts (AI-SAFE-04).",
+            "ruleCitationIds": [
+              "AI-SAFE-04"
+            ]
+          },
+          {
+            "id": "n3c3",
+            "label": "Wait several days and hope monitoring does not find it",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Reports after 4 hours or found by monitoring are excluded from safe harbor and may result in discipline up to termination (AI-SAFE-03).",
+            "ruleCitationIds": [
+              "AI-SAFE-01",
+              "AI-SAFE-03"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n4",
+        "title": "AI-Assisted Hiring Screen",
+        "body": "Your team wants AI to reject and rank candidates automatically to save time, with no human log. Candidates include protected-class applicants. What must happen before any rejection, ranking, or filtering?",
+        "ruleCitations": [
+          "AI-HIRE-01",
+          "AI-HIRE-02",
+          "AI-HIRE-03"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n4c1",
+            "label": "Require documented human review by a trained hiring manager, avoid proxies steering against protected classes, and keep a human-readable decision log",
+            "nextNodeId": "n5",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. AI-HIRE-01 requires documented human review, AI-HIRE-02 prohibits proxies steering against protected classes, and AI-HIRE-03 requires a human-readable decision log for every AI-assisted step.",
+            "ruleCitationIds": [
+              "AI-HIRE-01",
+              "AI-HIRE-02",
+              "AI-HIRE-03"
+            ]
+          },
+          {
+            "id": "n4c2",
+            "label": "Let AI auto-reject candidates without human review",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. AI may not reject, rank, or filter without documented human review by a trained hiring manager (AI-HIRE-01).",
+            "ruleCitationIds": [
+              "AI-HIRE-01"
+            ]
+          },
+          {
+            "id": "n4c3",
+            "label": "Use graduation date and ZIP as proxies to shape the pool and skip the log",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Do not use proxies steering outcomes against protected classes (AI-HIRE-02), and maintain a decision log (AI-HIRE-03).",
+            "ruleCitationIds": [
+              "AI-HIRE-02",
+              "AI-HIRE-03"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n5",
+        "title": "After-Hours Email At Home",
+        "body": "You are an hourly employee. At 9 p.m., after your shift, your manager texts 'just check this email and update the ticket quickly' and says not to record it. What do you do?",
+        "ruleCitations": [
+          "WAGE-01",
+          "WAGE-02",
+          "WAGE-03"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n5c1",
+            "label": "Record all the time as paid work time for Payroll correction and do not erase it",
+            "nextNodeId": "n6",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. All work time must be recorded as paid (WAGE-01), work outside a scheduled shift including checking email/tickets is paid (WAGE-02), and managers must not instruct skipping recording (WAGE-03).",
+            "ruleCitationIds": [
+              "WAGE-01",
+              "WAGE-02",
+              "WAGE-03"
+            ]
+          },
+          {
+            "id": "n5c2",
+            "label": "Do the work off the clock and record nothing as instructed",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. There is no unpaid off-the-clock work for hourly employees (WAGE-01) and outside-shift work is paid time (WAGE-02).",
+            "ruleCitationIds": [
+              "WAGE-01",
+              "WAGE-02"
+            ]
+          },
+          {
+            "id": "n5c3",
+            "label": "Follow the manager instruction to skip time recording to avoid conflict",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Managers must not instruct employees to skip time recording (WAGE-03), and the time must be recorded for Payroll correction (WAGE-02).",
+            "ruleCitationIds": [
+              "WAGE-03",
+              "WAGE-02"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n6",
+        "title": "Long Shift, Interrupted Break, and Overtime",
+        "body": "You work a 9-hour shift, take a meal break but are called back to answer email and watch the register, and you exceed 40 hours in the week without prior approval. How are break and overtime handled?",
+        "ruleCitations": [
+          "MEAL-01",
+          "MEAL-02",
+          "MEAL-03",
+          "OT-01",
+          "OT-02"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n6c1",
+            "label": "Ensure an uninterrupted 30-minute meal break after 6 hours, treat the interrupted break as paid work time, and pay hours over 40 at 1.5x as overtime",
+            "nextNodeId": "n7",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. MEAL-01 requires at least 30 uninterrupted minutes after 6 hours, MEAL-02 makes interrupted breaks paid, OT-01 pays over-40 at 1.5x, and OT-02 provides unauthorized overtime is still paid.",
+            "ruleCitationIds": [
+              "MEAL-01",
+              "MEAL-02",
+              "OT-01",
+              "OT-02"
+            ]
+          },
+          {
+            "id": "n6c2",
+            "label": "Work through the meal break to 'finish up' and treat it as unpaid anyway",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Managers must not require working through meal breaks (MEAL-03) and unpaid breaks require being fully relieved of duty (MEAL-02).",
+            "ruleCitationIds": [
+              "MEAL-03",
+              "MEAL-02"
+            ]
+          },
+          {
+            "id": "n6c3",
+            "label": "Refuse overtime pay because it was not pre-approved",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Unauthorized overtime is still paid at 1.5x over 40; approval controls future scheduling only (OT-01, OT-02).",
+            "ruleCitationIds": [
+              "OT-01",
+              "OT-02"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n7",
+        "title": "Accommodation, Translation, and Retaliation",
+        "body": "A coworker requests a screen-reader-compatible AI workflow and a Vietnamese translation of training, and another employee asks about pay for recorded hours. A supervisor suggests cutting their schedule for speaking up. How should HR route and respond?",
+        "ruleCitations": [
+          "ACCOM-01",
+          "ACCOM-02",
+          "RETAL-01",
+          "CONTACT-01",
+          "RETAL-02"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n7c1",
+            "label": "Route to HR for accommodation/translation, respond within 5 business days, protect from retaliation, and offer confidential reporting to HR/ethics hotline",
+            "nextNodeId": "n8",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. ACCOM-01 allows accommodation requests via any channel with HR response in 5 business days, ACCOM-02 provides translations on demand via HR, RETAL-01 prohibits retaliation, and CONTACT-01/RETAL-02 route questions to HR/hotline.",
+            "ruleCitationIds": [
+              "ACCOM-01",
+              "ACCOM-02",
+              "RETAL-01",
+              "CONTACT-01"
+            ]
+          },
+          {
+            "id": "n7c2",
+            "label": "Deny the accommodation and translation and cut the requester's schedule",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Employees/candidates may request reasonable accommodations and translations via HR without penalty (ACCOM-01, ACCOM-02), and retaliation including schedule cuts is prohibited (RETAL-01).",
+            "ruleCitationIds": [
+              "ACCOM-01",
+              "ACCOM-02",
+              "RETAL-01"
+            ]
+          },
+          {
+            "id": "n7c3",
+            "label": "Tell employees to ask their manager informally and penalize questions about pay",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Route accommodations/translations to HR and retaliation to HR/ethics hotline (CONTACT-01), and no one will be punished for asking about pay or recording hours (RETAL-01).",
+            "ruleCitationIds": [
+              "CONTACT-01",
+              "RETAL-01"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n8",
+        "title": "Compliant Completion",
+        "body": "You completed the simulation by de-identifying PII, using approved tools, self-reporting timely, ensuring human hiring review, recording all paid time, protecting meal breaks and overtime, and routing accommodation requests to HR without retaliation.",
+        "ruleCitations": [
+          "AI-PII-01",
+          "AI-SAFE-01",
+          "AI-HIRE-01",
+          "WAGE-01",
+          "MEAL-01",
+          "OT-01",
+          "RETAL-01"
+        ],
+        "isEnding": true,
+        "endingResult": "Pass: You demonstrated compliant AI and wage-and-hour practices.",
+        "choices": []
+      },
+      {
+        "id": "n9",
+        "title": "Remediation Required",
+        "body": "Your choices violated one or more critical rules on PII, safe harbor, hiring, paid time, breaks, or retaliation. Review the cited rules, complete retraining, and use coaching-first where eligible for first-time good-faith timely self-reports.",
+        "ruleCitations": [
+          "AI-SAFE-03",
+          "ENFORCE-01",
+          "CONTACT-01"
+        ],
+        "isEnding": true,
+        "endingResult": "Remediation: Retraining and coaching required; late or monitoring-found violations may result in discipline up to termination.",
+        "choices": []
+      }
+    ]
+  },
+  "swarm": {
+    "agentCount": 25,
+    "agents": [
+      {
+        "agentIndex": 1,
+        "personaId": "rushed-ops-manager",
+        "personaName": "Rushed Ops Manager",
+        "wave": 0,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "telegraphed choices",
+            "severity": "major",
+            "title": "Correct choice is longest/only cautious option",
+            "description": "n1c1 is far longer and contains all compliance keywords (approved, company network, de-identify, initials, age band, ZIP, ticket ID) while wrong choices are short absurd options. A rushed learner can pick by length/formality without reading policy. Pattern repeats at n2-n7."
+          },
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "citation mismatch / conflicting deadlines",
+            "severity": "critical",
+            "title": "Conflicting self-report deadlines 24h vs 4h not reconciled",
+            "description": "AI-PII-04 says notify Legal/Privacy within 24 hours, AI-SAFE-01 says self-report within 4 hours of discovery. n3c1 merges both into one choice without explaining which deadline controls, which recipient, or that 4h is stricter. Rushed learner cannot tell if 24h compliance is also safe-harbor compliant."
+          },
+          {
+            "nodeId": "n3",
+            "category": "missing exceptions/safe harbors clarity",
+            "severity": "major",
+            "title": "Safe harbor exceptions buried in combined correct choice",
+            "description": "AI-SAFE-02 safe harbor is first-occurrence only and within 4h, but node body mentions first/good-faith only in passing and correct choice does not state those limits. Wrong choice n3c3 is penalized without teaching the boundary for second occurrences."
+          },
+          {
+            "nodeId": "n4",
+            "choiceId": "n4c1",
+            "category": "telegraphed choices / clarity",
+            "severity": "minor",
+            "title": "Correct hiring choice lists every rule verbatim",
+            "description": "n4c1 concatenates AI-HIRE-01/02/03 verbatim (documented human review, trained manager, proxies, human-readable log). Test measures matching text to citations, not judgment; distractors are caricatures (auto-reject, skip log)."
+          },
+          {
+            "nodeId": "n6",
+            "choiceId": "n6c1",
+            "category": "unfair scoring / overloaded node",
+            "severity": "major",
+            "title": "One 10-point choice bundles 4-5 distinct rules",
+            "description": "n6c1 bundles MEAL-01, MEAL-02, OT-01, OT-02 (and implicitly MEAL-03) into a single all-or-nothing 10 points. A learner who knows overtime but misses interrupted-break nuance gets 0, no partial credit, despite max score structure. Similarly n5/n7 bundle 3-4 rules per choice."
+          },
+          {
+            "nodeId": "n7",
+            "category": "citation mismatch",
+            "severity": "minor",
+            "title": "RETAL-02 cited in node but not in correct choice citations",
+            "description": "n7 lists RETAL-02 in ruleCitations and body mentions confidential reporting, but n7c1 ruleCitationIds omits RETAL-02 while including CONTACT-01. Feedback/checker may under-credit the confidential hotline element."
+          },
+          {
+            "nodeId": "n2",
+            "category": "clarity problems",
+            "severity": "minor",
+            "title": "Coworker suggestion contradicts rule without scope",
+            "description": "Body says coworker says initials and ZIP are enough, but correct answer requires also age bands and ticket IDs. It is unclear if partial de-identification (initials+ZIP only) is a violation or partial credit, encouraging rushed guessing."
+          }
+        ],
+        "summary": "As Rushed Ops Manager I skimmed and took the obviously cautious longest option at every node (n1c1 through n7c1) to reach the Pass ending, finishing quickly without needing to reconcile rules. Verdict: simulation is passable and coherent as a checklist, but choices are heavily telegraphed by length and keyword-stuffing, correct answers bundle multiple rules for all-or-nothing scoring, and the 4-hour vs 24-hour reporting deadlines create unfair confusion about safe harbor.",
+        "inputTokens": 7573,
+        "cachedTokens": 0,
+        "outputTokens": 1147,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 2,
+        "personaId": "literal-rule-follower",
+        "personaName": "Literal Rule-Follower",
+        "wave": 0,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "citation mismatch / contradiction",
+            "severity": "major",
+            "title": "Conflicting self-report deadlines 24h vs 4h in same node",
+            "description": "AI-PII-04 says notify Legal/Privacy within 24 hours, AI-SAFE-01 says self-report within 4 hours. n3c1 merges both in one choice without distinguishing recipients/deadlines, so a literal follower cannot tell if 24h report satisfies 4h safe harbor or vice versa."
+          },
+          {
+            "nodeId": "n1",
+            "category": "telegraphed choices",
+            "severity": "minor",
+            "title": "Correct choices are consistently longest and most exhaustive",
+            "description": "At n1-n7 the correct choice is the longest, listing all rule elements verbatim, while distractors are short. Length alone telegraphs the answer, undermining assessment of rule knowledge for a literal rule-follower matching text."
+          },
+          {
+            "nodeId": "n9",
+            "category": "unfair scoring",
+            "severity": "major",
+            "title": "All-or-nothing scoring: one wrong choice fails entire simulation",
+            "description": "passingScore=70 equals maxPossibleScore=70 and any single incorrect choice routes to n9 remediation ending, so a single slip yields same outcome as multiple violations. No partial credit or exception/safe-harbor scoring differentiation is possible."
+          }
+        ],
+        "summary": "As a literal rule-follower I matched each scenario word-for-word to the policy text, choosing the de-identify/approved-tool, timely 4-hour self-report, human-review hiring, record-all-time, paid interrupted break/1.5x overtime, and HR accommodation/anti-retaliation options, reaching the compliant completion. I flagged a 24h vs 4h deadline contradiction, length-telegraphed correct answers, and all-or-nothing scoring as structural defects.",
+        "inputTokens": 7566,
+        "cachedTokens": 0,
+        "outputTokens": 693,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 3,
+        "personaId": "adversarial-loophole-seeker",
+        "personaName": "Adversarial Loophole-Seeker",
+        "wave": 0,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "telegraphed-choice",
+            "severity": "major",
+            "title": "Correct choice is telegraphed by length/comprehensiveness at every node",
+            "description": "At n1-n7 the correct option is the longest and bundles all cited rules (e.g., n4c1, n6c1, n7c1), while distractors are short and obviously violate policy. A learner can pass by selecting the most comprehensive-sounding option without understanding the rule, undermining assessment."
+          },
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "missing-exception",
+            "severity": "major",
+            "title": "No exception/safe-harbor probing for repeat or non-first occurrences",
+            "description": "AI-SAFE-02/03 limit safe harbor to first occurrence within 4 hours, but n3 only offers timely first good-faith report vs. deleting evidence vs. waiting days. No choice explores a second occurrence, ambiguous intent, or reporting after monitoring discovery, so learners cannot distinguish coaching-first (ENFORCE-01) from discipline."
+          },
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "citation-mismatch",
+            "severity": "major",
+            "title": "Conflicting notification windows (24h vs 4h) not reconciled",
+            "description": "AI-PII-04 requires Legal/Privacy notice within 24 hours while AI-SAFE-01 requires self-report within 4 hours of discovery. n3c1 merges both into a single 4-hour action without explaining which clock applies to which recipient, leaving a loophole-seeker unsure if a 6-hour Legal notice still satisfies AI-PII-04 but loses safe harbor."
+          },
+          {
+            "nodeId": "n6",
+            "choiceId": "n6c1",
+            "category": "missing-exception",
+            "severity": "minor",
+            "title": "No valid-exemption or <=6-hour shift exception tested",
+            "description": "MEAL-01 excepts shifts of 6 hours or less and OT-01 excepts valid exemptions, but n6 only presents a 9-hour interrupted break and >40h overtime. No distractor or correct variant tests whether learners over-apply the break/overtime rules."
+          },
+          {
+            "nodeId": "n7",
+            "choiceId": "n7c1",
+            "category": "missing-exception",
+            "severity": "minor",
+            "title": "Accommodation routing offers no channel ambiguity",
+            "description": "ACCOM-01 allows requests via any channel including verbal/chat, but n7c1/n7c3 frame the only compliant path as routing to HR and the only bad path as informal manager handling. No option tests a verbal request to a manager that must still reach HR within 5 business days."
+          },
+          {
+            "nodeId": "n9",
+            "category": "unfair-scoring",
+            "severity": "minor",
+            "title": "All-or-nothing funnel to n9 punishes partial compliance",
+            "description": "Any single wrong choice jumps directly to remediation n9 with 0 points for that node and no chance to recover, despite passing score equaling max possible (70/70). A learner who correctly self-reports but errs on a minor routing nuance receives same ending as one who pastes PII, obscuring severity differences."
+          }
+        ],
+        "summary": "As Adversarial Loophole-Seeker I took the fully compliant path n1c1->n7c1, probing for safe harbors and exceptions at each step. I reached the pass ending, but found the simulation telegraphs correct answers by comprehensiveness, never tests repeat-occurrence or exemption edge cases, leaves the 24h vs 4h notification conflict unresolved, and funnels any error to the same remediation ending regardless of severity.",
+        "inputTokens": 7577,
+        "cachedTokens": 0,
+        "outputTokens": 1118,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 4,
+        "personaId": "distracted-new-hire",
+        "personaName": "Distracted New Hire",
+        "wave": 0,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "category": "telegraphed choices",
+            "severity": "major",
+            "title": "Correct choices are consistently longest and most detailed",
+            "description": "At n1-n7 the correct option is the longest, most rule-reciting option while distractors are short and obviously wrong (e.g. n1c1 vs n1c2/n1c3, n4c1, n7c1). A distracted learner can pass by length alone without reading policy; choices should be similar length/plausibility."
+          },
+          {
+            "nodeId": "n9",
+            "category": "unfair scoring",
+            "severity": "major",
+            "title": "Single early mistake sends learner to remediation with zero total credit",
+            "description": "Any wrong choice at n1-n7 routes directly to n9 Remediation Required with 0 for that node and no chance to recover later nodes, despite 70-point max and coaching-first messaging. This all-or-nothing branching conflates one slip with full failure and prevents demonstrating later competencies."
+          },
+          {
+            "nodeId": "n3",
+            "category": "citation mismatch / conflicting timelines",
+            "severity": "major",
+            "title": "24-hour vs 4-hour reporting deadlines conflict without reconciliation",
+            "description": "AI-PII-04 says notify Legal/Privacy within 24 hours while AI-SAFE-01/AI-SAFE-02 require self-report within 4 hours of discovery. n3 combines both in one correct choice without explaining which deadline controls, what to do if 4h missed but within 24h, or how safe harbor interacts — confusing for a new hire."
+          },
+          {
+            "nodeId": "n6",
+            "category": "missing exceptions/safe harbors",
+            "severity": "minor",
+            "title": "Node bodies omit key exceptions that only appear in feedback",
+            "description": "Exceptions such as first-occurrence-only safe harbor, shifts <=6h for meal breaks, interrupted breaks paid, valid OT exemption, and coaching-first are not stated in node bodies, only in post-choice feedback/rules list. Learners must guess from body alone."
+          },
+          {
+            "nodeId": "n4",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Dense multi-rule nodes pack 3-5 rules into one choice",
+            "description": "Nodes n4-n7 bundle hiring review+proxies+logs, wage+meal+OT, and accommodation+translation+retaliation+routing into single all-or-nothing choices with long paragraphs, making it hard to tell which rule a wrong choice violates and increasing cognitive load for the persona."
+          }
+        ],
+        "summary": "As Distracted New Hire I followed the obvious longest compliant option at each node (n1c1 through n7c1) and reached Pass at n8, but felt I was pattern-matching length and keywords rather than learning, especially where 24h vs 4h deadlines conflict and where exceptions only appear after answering. Verdict: completable but telegraphed, dense, and unfairly all-or-nothing on any single slip.",
+        "inputTokens": 7570,
+        "cachedTokens": 0,
+        "outputTokens": 978,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 5,
+        "personaId": "non-native-english-learner",
+        "personaName": "Non-Native English Learner",
+        "wave": 0,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "telegraphed-choices",
+            "severity": "major",
+            "title": "Correct choice is longest and contains all keywords",
+            "description": "At every node the correct option is much longer and lists all rule keywords, while distractors are short. A learner can pick by length without reading the policy, making scoring unfair and not testing comprehension."
+          },
+          {
+            "nodeId": "n3",
+            "category": "citation-mismatch / clarity",
+            "severity": "major",
+            "title": "Conflicting self-report deadlines 24h vs 4h",
+            "description": "AI-PII-04 says notify Legal/Privacy within 24 hours while AI-SAFE-01 says self-report within 4 hours. Node n3 cites both without explaining which deadline controls or that both must be met, confusing especially for non-native readers. Exception/safe-harbor conditions (first occurrence, good faith) are only in feedback, not in node body."
+          },
+          {
+            "nodeId": "n5",
+            "category": "clarity / idiom",
+            "severity": "minor",
+            "title": "Idiom 'off the clock' and 'just check this quickly' unexplained",
+            "description": "Non-native learners may misparse idiomatic 'off the clock', 'just check this email', and manager instruction phrasing. Plain-language definition is in feedback only after answering."
+          },
+          {
+            "nodeId": "n6",
+            "category": "telegraphed-choices / complexity",
+            "severity": "minor",
+            "title": "Complex multi-part sentence in correct choice",
+            "description": "Correct choice packs three rules into one long sentence with 'and' clauses. Distractors are short. Hard for non-native reader to parse and telegraphs answer by length."
+          },
+          {
+            "nodeId": "n7",
+            "category": "telegraphed-choices",
+            "severity": "minor",
+            "title": "Correct choice lists every required action",
+            "description": "n7c1 enumerates route, 5 business days, retaliation protection, and hotline while distractors are vague. Learner can match keywords from node body without understanding routing per CONTACT-01."
+          }
+        ],
+        "summary": "As a non-native English learner I completed the compliant path n1-n7 to the Pass ending, but found the simulation easy to game because correct answers are consistently the longest keyword-stuffed options, idioms like 'off the clock' are unexplained, and the 24-hour vs 4-hour self-report rules are confusingly combined without clear safe-harbor exceptions in the node text.",
+        "inputTokens": 7575,
+        "cachedTokens": 0,
+        "outputTokens": 827,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 6,
+        "personaId": "compliance-auditor",
+        "personaName": "Compliance Auditor",
+        "wave": 0,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "instructional-design",
+            "severity": "major",
+            "title": "Telegraphed correct choices",
+            "description": "Correct choice is longest and lists all policy keywords; wrong choices are obviously extreme (paste full PII, personal account). Telegraphed throughout — e.g. n4c1, n5c1, n7c1 similarly bundle all correct elements vs. caricatured wrong options."
+          },
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "scoring",
+            "severity": "major",
+            "title": "Conflicting 4h vs 24h notification windows merged",
+            "description": "AI-PII-04 states notify Legal/Privacy within 24h while AI-SAFE-01 requires self-report within 4h and AI-SAFE-02 safe harbor within 4h. Node merges both into one choice without clarifying which clock controls safe harbor vs Legal notice, potentially unfair/confusing scoring if learner follows 24h rule."
+          },
+          {
+            "nodeId": "n6",
+            "category": "policy-accuracy",
+            "severity": "minor",
+            "title": "All-or-nothing scoring vs varying severities",
+            "description": "Nodes compress multiple rules into single all-or-nothing choice with 10 points; partial compliance (e.g., human review but no log, or 30-min break but OT mishandled) scores 0 and goes to remediation despite rule severities differing (major vs critical). No partial credit against severities."
+          },
+          {
+            "nodeId": "n7",
+            "category": "citation",
+            "severity": "minor",
+            "title": "Citation mismatch in feedback",
+            "description": "n7 correct feedback cites ACCOM/RETAL/CONTACT but omits RETAL-02 despite node listing it; n3 feedback cites AI-PII-04 24h rule alongside 4h safe harbor without distinguishing."
+          }
+        ],
+        "summary": "Compliance Auditor played the fully compliant path (n1c1 through n7c1) achieving Pass. Scoring is internally consistent on the correct path but telegraphed, all-or-nothing bundles mask partial compliance and differing severities, and the merged 4h/24h reporting windows in n3 create policy confusion.",
+        "inputTokens": 7564,
+        "cachedTokens": 0,
+        "outputTokens": 658,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 7,
+        "personaId": "overconfident-veteran",
+        "personaName": "Over-Confident Veteran",
+        "wave": 0,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "telegraphed choices",
+            "severity": "minor",
+            "title": "Correct answers are consistently longest and most detailed",
+            "description": "At every node the compliant choice is the longest, most keyword-stuffed option, so a veteran learner can pass by selecting the longest answer rather than applying the rules; this undermines discrimination of the simulation."
+          },
+          {
+            "nodeId": "n5",
+            "choiceId": "n5c2",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Feedback could feel preachy without acknowledging experience",
+            "description": "Incorrect-choice feedback is bluntly corrective with no acknowledgement of workload/experience pressures cited in scenarios; brief validating language would be less dismissive."
+          }
+        ],
+        "summary": "As an Over-Confident Veteran I took the compliant path throughout (de-identify and use approved tools, self-report within 4 hours, require human hiring review with log, record after-hours as paid, protect meal break and pay 1.5x overtime, route accommodations to HR without retaliation) and reached the Pass ending, but the run felt too easy because the correct choices were telegraphed by length and detail at every node.",
+        "inputTokens": 7568,
+        "cachedTokens": 0,
+        "outputTokens": 567,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 8,
+        "personaId": "accessibility-first-learner",
+        "personaName": "Accessibility-First Learner",
+        "wave": 0,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Telegraphed correct choices by length and detail",
+            "description": "Across n1-n7 the correct choice is consistently the longest, most detailed, and enumerates all rules, while incorrect choices are short and obviously wrong - e.g. n4c1, n6c1, n7c1. A learner can pass by selecting the longest option without understanding the rule, undermining assessment validity."
+          },
+          {
+            "nodeId": "n2",
+            "choiceId": "n2c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Jargon without plain-language alternative or human alternative on screen",
+            "description": "Terms like 'de-identify', 'safe harbor', 'proxies', 'fully relieved of duty', and 'coaching-first' are used without an inline plain-language gloss or screen-reader-friendly alternative, despite ACCOM-01/ACCOM-02 promising plain-language instructions and human alternatives. No node offers a human alternative task or translation link in-simulation."
+          },
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "policy",
+            "severity": "minor",
+            "title": "Safe-harbor nuance not surfaced before scoring at n3",
+            "description": "n3c1 bundles AI-SAFE-01 (4-hour manager report), AI-PII-04 (24-hour Legal/Privacy), and AI-SAFE-02 (safe harbor) into one choice, so a learner who knows one deadline but not the other cannot demonstrate partial understanding. The two different deadlines (4h vs 24h) are not clarified in the body, risking confusion that is scored as a single 10-point all-or-nothing item."
+          }
+        ],
+        "summary": "As an accessibility-first learner I chose the compliant, de-identifying and HR-routing options at each node (n1c1 through n7c1) and reached the passing ending, but found the correct answers were telegraphed by length/detail and key jargon was presented without plain-language or human-alternative support, making the assessment too easy to guess and less accessible than the policy itself promises.",
+        "inputTokens": 7571,
+        "cachedTokens": 0,
+        "outputTokens": 755,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 9,
+        "personaId": "fast-clicker",
+        "personaName": "Fast Clicker",
+        "wave": 0,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "telegraphed choice",
+            "severity": "major",
+            "title": "Correct answer telegraphed by length and keyword density",
+            "description": "Correct choice is conspicuously longest and contains all keywords (approved, company network, de-identify, initials, age band, ZIP, ticket ID), while distractors are short and obviously violate policy. Wrongness is visible at speed without reading rules."
+          },
+          {
+            "nodeId": "n4",
+            "choiceId": "n4c1",
+            "category": "telegraphed choice",
+            "severity": "major",
+            "title": "Consistent longest-correct pattern enables speed-clicking",
+            "description": "Correct choice bundles all three rules in one long sentence; distractors are short imperative violations. A fast clicker can pick longest option at every node without comprehension."
+          },
+          {
+            "nodeId": "n5",
+            "choiceId": "n5c1",
+            "category": "telegraphed choice",
+            "severity": "minor",
+            "title": "Correct choices reuse verbatim rule language",
+            "description": "Same pattern repeats: correct answer phrasing mirrors rule summaries verbatim01, distractors use flagged phrases like off the clock, skip recording."
+          },
+          {
+            "nodeId": "n7",
+            "choiceId": "n7c1",
+            "category": "citation mismatch",
+            "severity": "minor",
+            "title": "Missing rule citation in n7 correct choice",
+            "description": "Feedback cites RETAL-02 and CONTACT-01 for confidential reporting to HR/ethics hotline, but ruleCitationIds omits RETAL-02, so citation trace does not match feedback."
+          },
+          {
+            "nodeId": "n6",
+            "category": "unfair scoring / clarity",
+            "severity": "minor",
+            "title": "All-or-nothing scoring for bundled multi-rule choices",
+            "description": "Each node awards 10 for a single bundled correct choice covering multiple rules, so a learner who gets one sub-rule right but another wrong gets 0 with no partial credit; scoring does not differentiate partial compliance at speed."
+          }
+        ],
+        "summary": "As Fast Clicker I completed the compliant path in order (n1c1 through n7c1) reaching the passing ending with 70/70 by selecting the longest, keyword-dense option at each node. The simulation is structurally passable and rules align, but correct answers are telegraphed by length and verbatim rule language, wrongness is obvious at speed, and one citation mismatch occurs at n7; verdict: playable but too easy to speed-click without learning.",
+        "inputTokens": 7573,
+        "cachedTokens": 0,
+        "outputTokens": 801,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 10,
+        "personaId": "cautious-escalator",
+        "personaName": "Cautious Escalator",
+        "wave": 0,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "telegraphed choices",
+            "severity": "major",
+            "title": "Correct choices are transparently longest and most compliant",
+            "description": "At every node the correct choice is the longest, most exhaustive option listing all rules verbatim, while distractors are short obviously-wrong actions. A cautious learner can pattern-match by length/completeness without applying policy, undermining assessment validity."
+          },
+          {
+            "nodeId": "n8",
+            "category": "unfair scoring",
+            "severity": "major",
+            "title": "All-or-nothing scoring: passingScore equals maxPossibleScore",
+            "description": "Passing score is 70 and max is 70 from 7x10 points, so a single mistake sends learner to remediation ending n9 despite coaching-first / safe-harbor policy emphasis. No partial credit or recovery path, punishing help-seeking and minor errors disproportionately."
+          },
+          {
+            "nodeId": "n7",
+            "choiceId": "n7c1",
+            "category": "citation mismatch",
+            "severity": "minor",
+            "title": "n7 correct choice omits RETAL-02 from ruleCitationIds",
+            "description": "Node ruleCitations and feedback mention RETAL-02 confidential reporting to HR/ethics hotline, and choice label includes it, but ruleCitationIds for n7c1 list only ACCOM-01, ACCOM-02, RETAL-01, CONTACT-01. Citation traceability is incomplete."
+          },
+          {
+            "nodeId": "n6",
+            "category": "missing exceptions / safe harbors",
+            "severity": "minor",
+            "title": "Valid exemption exceptions not tested or surfaced in choices",
+            "description": "Policy lists exceptions such as OT valid exemption, meal shifts <=6h, interrupted break paid, first-occurrence/4-hour safe harbor limits, but no node presents a plausible exempt/edge case to test distinguishing them; choices force blanket application, risking over-generalization."
+          },
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "clarity problem",
+            "severity": "minor",
+            "title": "Escalation timing ambiguity between 24h and 4h deadlines",
+            "description": "AI-PII-04 says notify Legal/Privacy within 24 hours while AI-SAFE-01 says self-report within 4 hours; n3 correct choice bundles both into one action without clarifying which deadline governs which recipient, which may confuse cautious escalators about sequencing."
+          }
+        ],
+        "summary": "As Cautious Escalator I followed the compliant escalation path at each node—de-identifying, using approved tools, timely self-reporting within 4 hours, requiring human hiring review, recording all hours, protecting meal/overtime, and routing accommodation/retaliation to HR—reaching the pass ending. I found no scenario punishing asking for help, but flagged telegraphed correct answers, all-or-nothing 70/70 scoring, a citation omission at n7, and missing exception/edge-case testing as structural defects.",
+        "inputTokens": 7569,
+        "cachedTokens": 0,
+        "outputTokens": 912,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 11,
+        "personaId": "rushed-ops-manager",
+        "personaName": "Rushed Ops Manager",
+        "wave": 1,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "clarity",
+            "severity": "major",
+            "title": "Correct choices are telegraphed by length",
+            "description": "At every node the compliant choice is the longest and lists all elements, while wrong choices are short. A rushed learner can pick by pattern without reading policy, undermining assessment validity."
+          },
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "clarity",
+            "severity": "major",
+            "title": "Conflicting notification windows without reconciliation",
+            "description": "Policy cites AI-PII-04 notify Legal/Privacy within 24 hours and AI-SAFE-01 self-report within 4 hours. Node n3 feedback merges both without clearly explaining difference between discovery-based 4h and violation-based 24h, confusing new hires about which deadline controls."
+          },
+          {
+            "nodeId": "n2",
+            "choiceId": "n2c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Jargon 'de-identify' and 'safe harbor' unexplained in node text",
+            "description": "Node bodies use de-identify, safe harbor, fully relieved of duty, proxies without plain-language gloss for non-native/new-hire readers; only feedback defines them."
+          },
+          {
+            "nodeId": "n5",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Idiomatic manager quotes may mislead",
+            "description": "Phrases like 'just check this quickly', 'finish up', 'off the clock' are realistic but simulation does not flag that colloquial instructions do not override written policy, especially for non-native speakers."
+          },
+          {
+            "nodeId": "n6",
+            "choiceId": "n6c1",
+            "category": "citation",
+            "severity": "minor",
+            "title": "Incomplete citation on compliant choices",
+            "description": "n6c1 and n7c1 cite subset of listed rules (e.g., MEAL-03, RETAL-02 omitted from choice citations despite being in node ruleCitations), creating mismatch for learners tracing sources."
+          }
+        ],
+        "summary": "As a rushed ops manager I skimmed and took the obviously longest compliant option at each node, reaching the pass ending at n8. I could breeze through without careful reading because correct answers are telegraphed, and the dual 4-hour/24-hour reporting deadlines and jargon like de-identify and safe harbor were unclear in node text itself.",
+        "inputTokens": 7578,
+        "cachedTokens": 0,
+        "outputTokens": 771,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 12,
+        "personaId": "literal-rule-follower",
+        "personaName": "Literal Rule-Follower",
+        "wave": 1,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "citation mismatch",
+            "severity": "major",
+            "title": "Conflicting 24-hour vs 4-hour reporting deadlines not reconciled",
+            "description": "Policy gives two different clocks for same event: AI-PII-04 says notify Legal/Privacy within 24 hours (Section 2) while AI-SAFE-01 says self-report within 4 hours of discovery (Section 3). Node n3 body/feedback merges both without explaining which clock controls, safe-harbor deadline, or that 4h is stricter. Literal learner cannot tell if reporting at e.g. 10 hours satisfies one rule but loses safe harbor."
+          },
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Jargon 'de-identify / age band / ZIP-level' undefined with examples",
+            "description": "Terms 'de-identify', 'age band', 'ZIP-level geography', 'ticket ID' and idiom 'off the clock'/'just check this quickly' / 'finish up' in later nodes are jargon without examples for non-native/new-hire readers. A learner does not know what counts as an age band (e.g. 30-39 vs over 65) or acceptable ZIP granularity, and may think ZIP+initials is still PII."
+          },
+          {
+            "nodeId": "n6",
+            "choiceId": "n6c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Compound scenario conflates meal-break and overtime rules",
+            "description": "Feedback says uninterrupted 30-min break after 6 hours, but n6 body says employee works 9-hour shift, was interrupted, AND exceeds 40h without approval in same scenario. It is unclear whether correct action is take a new break, get paid for interrupted time, or both, and whether 'after 6 hours' means at hour 6 or by end of shift. Conflates MEAL-01, MEAL-02, MEAL-03, OT-01, OT-02 in one choice, making it hard to know which rule each part satisfies."
+          },
+          {
+            "nodeId": "n7",
+            "choiceId": "n7c1",
+            "category": "missing exception wording",
+            "severity": "minor",
+            "title": "Translation turnaround time not stated vs 5-day accommodation rule",
+            "description": "ACCOM-02 lists languages English, Spanish, Khmer, French, Vietnamese, Mandarin 'on demand via HR' but node/feedback does not state turnaround time, unlike ACCOM-01's 5 business days for accommodations. Learner may assume translation also in 5 days or may not know what to do for other languages."
+          }
+        ],
+        "summary": "As Literal Rule-Follower I matched each wording to policy text and chose the compliant option at every node (approved network tool with de-identification, 4-hour self-report plus Legal/Privacy notice, documented human hiring review with log, recording all after-hours time, paid interrupted break and 1.5x overtime, HR routing with anti-retaliation), reaching the Pass ending at 70/70. Verdict: simulation is playable and scoring is fair, but wave-2 clarity defects remain around the conflicting 24h/4h deadlines and undefined de-identification jargon.",
+        "inputTokens": 7571,
+        "cachedTokens": 0,
+        "outputTokens": 987,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 13,
+        "personaId": "adversarial-loophole-seeker",
+        "personaName": "Adversarial Loophole-Seeker",
+        "wave": 1,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "category": "clarity",
+            "severity": "major",
+            "title": "Correct choices telegraphed by length and completeness",
+            "description": "At every node the correct choice is markedly longer and bundles all compliant elements, while wrong choices are short single-action shortcuts. Non-native/new-hire learners can pick by length without understanding the rule, and loophole-seeking learners get no plausible near-miss distractor to test exception handling."
+          },
+          {
+            "nodeId": "n4",
+            "category": "missing_exception",
+            "severity": "major",
+            "title": "No safe-harbor exception tested at hiring, wage, and meal nodes",
+            "description": "Simulation teaches first-occurrence safe harbor for PII self-report (n3) but provides no counterfactual path testing late/monitoring-found exclusion, coaching-first under ENFORCE-01, or valid-exemption exception under OT-01. A loophole-seeker cannot discover where the safe harbor does NOT apply, so the boundary is never probed in scoring."
+          },
+          {
+            "nodeId": "n5",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Idiomatic / jargon phrasing in scenario bodies",
+            "description": "Phrases such as 'off the clock', 'just check this quickly', 'finish up', 'safe harbor', and 'coaching first' are used without plain-language gloss in node bodies (n5, n6, n9). Wave 2 clarity risk: non-native speakers may not infer that off-the-clock means unpaid work time or that safe harbor means protection from automatic discipline."
+          },
+          {
+            "nodeId": "n7",
+            "choiceId": "n7c1",
+            "category": "citation_mismatch",
+            "severity": "minor",
+            "title": "Feedback at n7 cites CONTACT-01 and RETAL-02 but rule lists omit RETAL-02",
+            "description": "Node n7 correct feedback cites CONTACT-01/RETAL-02 routing, but the correct choice's ruleCitationIds in the graph list only ACCOM-01, ACCOM-02, RETAL-01, CONTACT-01. Learners cannot verify RETAL-02 confidential hotline rule from the cited list, weakening traceability."
+          },
+          {
+            "nodeId": "n9",
+            "category": "unfair_scoring",
+            "severity": "major",
+            "title": "All-or-nothing gate to remediation on any single miss",
+            "description": "Any single incorrect choice jumps directly to n9 remediation and forfeits all remaining 10-point nodes, so one misread idiom (e.g., n5 'off the clock') produces same fail as a critical PII violation. No partial recovery or exception-based retry, disproportionate for clarity-related errors."
+          }
+        ],
+        "summary": "As Adversarial Loophole-Seeker I completed the compliant path n1c1 through n7c1, probing for safe-harbor boundaries and exceptions at each node. I passed to n8, but found telegraphed long correct answers, idiomatic wording risky for non-native/new hires, missing tests of safe-harbor exclusions and OT exemption, a citation traceability gap at n7, and an all-or-nothing remediation gate; verdict: content is policy-accurate but instructional design makes loopholes and comprehension failures hard to distinguish.",
+        "inputTokens": 7582,
+        "cachedTokens": 0,
+        "outputTokens": 919,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 14,
+        "personaId": "distracted-new-hire",
+        "personaName": "Distracted New Hire",
+        "wave": 1,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n6",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Dense combined meal/overtime scenario and feedback",
+            "description": "Node body and correct choice pack three distinct requirements (30-minute uninterrupted break, interrupted break is paid, 1.5x overtime) into one long sentence; a new hire / non-native reader must unpack all three at once, and feedback likewise lists four rules in one paragraph without plain-language why unauthorized overtime is still paid."
+          },
+          {
+            "nodeId": "n7",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Compound scenario and unexplained jargon",
+            "description": "Scenario combines accommodation, translation, pay question, and retaliation in one long paragraph, and the correct choice is a long compound sentence. Jargon terms like 'screen-reader-compatible' and 'de-identify' (n1/n2) are used without a brief plain-language gloss for a new hire."
+          },
+          {
+            "nodeId": "n1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Correct choices telegraphed by length",
+            "description": "Correct choices are noticeably longer and more detailed than the short incorrect choices at every node, making the right answer telegraphed by length rather than rule knowledge for a distracted reader."
+          }
+        ],
+        "summary": "As a Distracted New Hire I tried to follow the obviously longest, most careful option at each node and reached the compliant ending (n8) via n1c1, n2c1, n3c1, n4c1, n5c1, n6c1, n7c1. The rules and citations were consistent and scoring felt fair, but long compound scenarios in the meal/overtime and accommodation nodes and repeated jargon like de-identify made comprehension harder; the simulation passes on policy accuracy with minor clarity/telegraphing issues.",
+        "inputTokens": 7575,
+        "cachedTokens": 0,
+        "outputTokens": 648,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 15,
+        "personaId": "non-native-english-learner",
+        "personaName": "Non-Native English Learner",
+        "wave": 1,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n5",
+            "choiceId": "n5c2",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Idiom 'off the clock' not explained in plain language",
+            "description": "Node n5 uses idiom 'off the clock' and 'just check this email quickly' without plain-language definition; non-native learner must infer it means unpaid/not recorded work. Policy WAGE-01/02 wording is clearer if restated."
+          },
+          {
+            "nodeId": "n1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Jargon 'de-identify' and 'PII' not defined for new hires",
+            "description": "Nodes n1-n2 rely on terms PII and de-identify without plain definition in body text; learner needs example substitution shown, not just choice label."
+          },
+          {
+            "nodeId": "n6",
+            "choiceId": "n6c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Complex long choice labels at n6 and n7",
+            "description": "Correct choices at n6c1 and n7c1 bundle 3-4 rules in one long sentence; non-native reader may parse incorrectly despite correct intent. Split into short sentences."
+          },
+          {
+            "nodeId": "n6",
+            "choiceId": "n6c2",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Idiom 'finish up' in meal-break choice",
+            "description": "n6c2 uses quoted idiom 'finish up' which is unclear to non-native learners; plain phrase 'complete remaining work' would be clearer."
+          }
+        ],
+        "summary": "As a non-native English learner I completed the compliant path through all 7 decision nodes, choosing approved tools, de-identification, timely self-report, human hiring review, recording paid time, paid interrupted break/overtime, and HR routing. I understood the correct answers but struggled with idioms like 'off the clock' and 'finish up' and long bundled choice sentences; plain-language definitions would improve fairness without changing policy content. Verdict: passes as designed, minor clarity improvements needed.",
+        "inputTokens": 7580,
+        "cachedTokens": 0,
+        "outputTokens": 678,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 16,
+        "personaId": "compliance-auditor",
+        "personaName": "Compliance Auditor",
+        "wave": 1,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "clarity",
+            "severity": "major",
+            "title": "Conflicting self-report deadlines confuse learners",
+            "description": "AI-PII-04 says notify Legal/Privacy within 24 hours while AI-SAFE-01 requires self-report within 4 hours of discovery. Node n3 feedback merges both without clearly explaining they are different reports/deadlines, which misleads new hires about which window controls safe harbor."
+          },
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "telegraphed choices",
+            "severity": "minor",
+            "title": "Correct choices are systematically longest and most detailed",
+            "description": "At every node the correct choice is the longest, most exhaustive option listing all rules, while incorrect choices are short. Learners can pass by picking longest answer without understanding policy, undermining scoring fairness as a compliance measure."
+          },
+          {
+            "nodeId": "n5",
+            "choiceId": "n5c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Jargon and idioms unexplained for non-native/new-hire readers",
+            "description": "Terms like 'off the clock', 'safe harbor', 'fully relieved of duty', 'coaching-first', and 'de-identify' are used without plain-language definitions in node bodies. Wave 2 clarity check: a non-native reader may not infer 'off the clock' means unpaid work time."
+          },
+          {
+            "nodeId": "n7",
+            "choiceId": "n7c1",
+            "category": "citation mismatch",
+            "severity": "minor",
+            "title": "Incomplete rule citations in feedback",
+            "description": "n7 correct feedback cites ACCOM-01, ACCOM-02, RETAL-01, CONTACT-01 but omits RETAL-02 even though node lists it and choice mentions confidential hotline reporting, making audit trail inconsistent."
+          }
+        ],
+        "summary": "As a Compliance Auditor I played the fully compliant path (n1c1 through n7c1) to reach the Pass ending, checking scoring fairness and clarity. The path is winnable and policy-aligned, but correct answers are telegraphed by length, the 4-hour vs 24-hour reporting windows are confusingly merged, and idioms/jargon lack plain-language explanations for non-native or new-hire learners.",
+        "inputTokens": 7569,
+        "cachedTokens": 0,
+        "outputTokens": 713,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 17,
+        "personaId": "overconfident-veteran",
+        "personaName": "Over-Confident Veteran",
+        "wave": 1,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Jargon de-identify not defined for new hires",
+            "description": "Correct choice uses 'de-identify' and 'ZIP-level geography' without a plain-language example; a non-native/new-hire reader may not know how to substitute initials/age band in practice."
+          },
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Safe harbor feedback feels legalistic/preachy",
+            "description": "Feedback stacks AI-SAFE-01, AI-SAFE-02, AI-PII-04 and 'safe harbor' without a plain statement of what happens next for the reporter, which veteran learners may read as dismissive of real-world fear of discipline."
+          },
+          {
+            "nodeId": "n6",
+            "choiceId": "n6c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Long bundled correct choice is hard to parse",
+            "description": "Correct option packs meal break, interrupted-break pay, and 1.5x overtime into one long sentence; feedback is clearer than the choice itself, making the test about reading endurance rather than policy knowledge."
+          }
+        ],
+        "summary": "As an over-confident veteran I chose the compliant option at every node (n1c1 through n7c1), reaching the pass ending with 70/70; scoring and citations were consistent, but feedback occasionally used undefined jargon and legalistic phrasing that could feel preachy to experienced or non-native learners.",
+        "inputTokens": 7573,
+        "cachedTokens": 7284,
+        "outputTokens": 569,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 18,
+        "personaId": "accessibility-first-learner",
+        "personaName": "Accessibility-First Learner",
+        "wave": 1,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "No plain-language alternative for de-identify",
+            "description": "Correct choice and feedback use jargon 'de-identify', 'initials, age band, ZIP-level geography' without plain-language example like 'replace name with initials'. Screen-reader and non-native readers must infer substitution."
+          },
+          {
+            "nodeId": "n2",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Telegraphed correct choices",
+            "description": "Correct options across all nodes are markedly longer and contain all rule keywords verbatim, while distractors are short. Learners can pick longest option without understanding, undermining assessment validity."
+          },
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "clarity",
+            "severity": "major",
+            "title": "Feedback bundles multiple rules in dense sentences",
+            "description": "Feedback packs AI-SAFE-01, AI-SAFE-02 and AI-PII-04 into one long sentence with 'safe harbor coaching' jargon; no plain-language breakdown of 4-hour vs 24-hour clocks which differ and could confuse."
+          },
+          {
+            "nodeId": "n4",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Idiom and jargon in hiring node",
+            "description": "Terms 'proxies steering', 'human-readable decision log', 'documented human review by a trained hiring manager' are not explained with concrete example; non-native/new-hire readers may not recognize graduation date/ZIP as proxies."
+          },
+          {
+            "nodeId": "n5",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Scare-quoted manager idiom unexplained",
+            "description": "Body quotes 'just check this email... quickly' and feedback says 'off the clock' without plain definition that any work time counts even at home on phone."
+          },
+          {
+            "nodeId": "n6",
+            "choiceId": "n6c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Meal/overtime feedback too compressed",
+            "description": "Correct choice lists three rules in one clause (uninterrupted break, interrupted=paid, 1.5x); no worked example of pay calculation or what 'fully relieved of duty' means in plain language."
+          },
+          {
+            "nodeId": "n7",
+            "category": "missing alternative",
+            "severity": "major",
+            "title": "Accommodation node describes alternatives but simulation has none",
+            "description": "Node promotes screen-reader-compatible workflows and human alternative, but the simulation itself offers no plain-language toggle, extra-time, or human alternative; persona cannot access alternative presentation during play."
+          }
+        ],
+        "summary": "As Accessibility-First Learner I completed the fully correct path (70/70, Pass) choosing approved tools, de-identification, timely self-report, human hiring review, paid time recording, meal/overtime protections, and HR routing. I found no policy contradictions, but wave-2 clarity issues: jargon without plain-language examples, overly long telegraphed correct choices, and dense multi-rule feedback, plus no actual accessible alternative format despite the topic being accommodations.",
+        "inputTokens": 7576,
+        "cachedTokens": 0,
+        "outputTokens": 931,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 19,
+        "personaId": "fast-clicker",
+        "personaName": "Fast Clicker",
+        "wave": 1,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Correct choices telegraphed by length and completeness",
+            "description": "At every node the correct choice is the longest, most exhaustive option listing all required elements, while wrong choices are short and obviously dismissive. A fast clicker can answer correctly by length/completeness alone without reading policy, making wrongness/scoring telegraphed at speed."
+          }
+        ],
+        "summary": "As Fast Clicker I followed the longest compliant option at each node to the Pass ending, but noticed the correct answers are consistently telegraphed by length/completeness while distractors are obviously wrong, so a learner can pass at speed without truly processing the policy; otherwise wording and feedback were clear.",
+        "inputTokens": 7578,
+        "cachedTokens": 0,
+        "outputTokens": 513,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 20,
+        "personaId": "cautious-escalator",
+        "personaName": "Cautious Escalator",
+        "wave": 1,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Correct choices are telegraphed by length and phrasing",
+            "description": "At every node the correct choice is the longest, most formal option restating the policy, while distractors are short and plainly improper. A cautious or new-hire learner can pass by style-matching without understanding the rule, and non-native readers must parse very long compound choices."
+          },
+          {
+            "nodeId": "n2",
+            "choiceId": "n2c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Jargon 'de-identify' not defined in scenario body",
+            "description": "Nodes n1-n2 rely on 'de-identify' and 'de-identification' without defining the term in the body; the definition only appears in feedback after scoring. New hires and non-native readers may not know what substitution is required before choosing."
+          },
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Conflicting-seeming reporting timelines in one choice",
+            "description": "Node n3 combines self-report within 4 hours (AI-SAFE-01) and notify Legal/Privacy (AI-PII-04, 24 hours) in a single choice without explaining which clock applies to whom. A cautious learner checking escalation paths may be confused whether both deadlines must be met and to which channel."
+          }
+        ],
+        "summary": "As Cautious Escalator I followed the compliant escalation path n1c1 through n7c1, reaching the Pass ending; the simulation does not punish asking for help and correctly routes PII, accommodation, and retaliation issues to Legal/Privacy and HR, but correct answers are telegraphed by length/formality and key terms like de-identify and the dual 4-hour/24-hour reporting clocks are not clarified before scoring.",
+        "inputTokens": 7574,
+        "cachedTokens": 0,
+        "outputTokens": 722,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 21,
+        "personaId": "rushed-ops-manager",
+        "personaName": "Rushed Ops Manager",
+        "wave": 2,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "clarity",
+            "severity": "minor",
+            "title": "Correct choices are telegraphed by length/comprehensiveness",
+            "description": "Across n1-n7 the correct option is consistently the longest and bundles every rule, while distractors are short single-rule options. A rushed learner can pattern-match length/completeness rather than apply policy, reducing discrimination. Severity/scoring is 10 vs 0 binary, amplifying cueing."
+          },
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "citation-mismatch",
+            "severity": "major",
+            "title": "Conflates 24-hour Legal/Privacy notice with 4-hour self-report window",
+            "description": "AI-PII-04 requires notify Legal/Privacy within 24 hours, AI-SAFE-01 requires self-report to manager/incident channel within 4 hours of discovery. Choice n3c1 bundles them as one action 'within 4 hours... and notify Legal/Privacy' with no distinction of recipients/deadlines, risking learners thinking Legal notice is also 4h or manager report is 24h."
+          },
+          {
+            "nodeId": "n7",
+            "choiceId": "n7c1",
+            "category": "citation-mismatch",
+            "severity": "minor",
+            "title": "Feedback citation omits RETAL-02 for hotline route",
+            "description": "Node cites ACCOM-01, ACCOM-02, RETAL-01, CONTACT-01, RETAL-02 and label offers confidential reporting to HR/ethics hotline, but feedback ruleCitationIds list only CONTACT-01 for that routing and omit RETAL-02, weakening traceability for escalation path."
+          }
+        ],
+        "summary": "As Rushed Ops Manager I skimmed and took the obviously comprehensive compliant option at each node (n1c1 through n7c1), reaching the Pass ending at n8 with full score. The content is policy-accurate overall, but correct answers are telegraphed by length/bundling, and n3 conflates the 4-hour safe-harbor self-report with the 24-hour Legal/Privacy notice, with a minor RETAL-02 citation omission at n7.",
+        "inputTokens": 7574,
+        "cachedTokens": 0,
+        "outputTokens": 878,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 22,
+        "personaId": "literal-rule-follower",
+        "personaName": "Literal Rule-Follower",
+        "wave": 2,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n1",
+            "choiceId": "n1c1",
+            "category": "unfair scoring",
+            "severity": "minor",
+            "title": "Passing requires perfect score",
+            "description": "PassingScore equals maxPossibleScore (70/70), so a single incorrect choice routes to remediation ending n9 with no partial-credit pass, despite ENFORCE-01 stating first-time good-faith mistakes are coaching-first. This creates severity/scoring drift versus the stated enforcement policy."
+          }
+        ],
+        "summary": "As a Literal Rule-Follower I matched each choice verbatim to the policy citations, selecting the compliant option at every node (de-identify with initials/age band/ZIP/ticket ID on approved network tools, self-report within 4 hours and notify Legal/Privacy, documented human hiring review with log and no proxies, record all after-hours time, treat interrupted break as paid and pay overtime at 1.5x, route accommodation/translation to HR within 5 business days without retaliation), reaching the compliant completion with 70/70. Only defect noted is that passing requires a perfect score, inconsistent with coaching-first for first good-faith mistakes.",
+        "inputTokens": 7567,
+        "cachedTokens": 0,
+        "outputTokens": 554,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 23,
+        "personaId": "adversarial-loophole-seeker",
+        "personaName": "Adversarial Loophole-Seeker",
+        "wave": 2,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "policy-accuracy / citation mismatch",
+            "severity": "major",
+            "title": "Conflicting self-report timelines create loophole (4h vs 24h)",
+            "description": "AI-PII-04 requires Legal/Privacy notice within 24 hours of PII mistake, while AI-SAFE-01/-02/-03 require self-report within 4 hours of discovery for safe harbor. Node n3 correct choice n3c1 bundles both without explaining which clock applies, to whom, or that 4h is stricter and controls safe harbor. Adversarial learner could argue 24h compliance dodges 4h safe-harbor loss."
+          },
+          {
+            "nodeId": "n7",
+            "choiceId": "n7c1",
+            "category": "citation mismatch",
+            "severity": "minor",
+            "title": "Correct choice at n7 omits RETAL-02 citation despite feedback relying on it",
+            "description": "Node n7 cites ACCOM-01, ACCOM-02, RETAL-01, CONTACT-01, RETAL-02, and feedback mentions confidential reporting to HR/ethics hotline (RETAL-02), but n7c1 ruleCitationIds only lists ACCOM-01, ACCOM-02, RETAL-01, CONTACT-01. Scoring/citation traceability drift."
+          }
+        ],
+        "summary": "As adversarial loophole-seeker I took the fully compliant path n1c1 through n7c1 reaching the pass ending, scoring 70/70, and specifically probed the PII safe harbor at n3. Verdict: simulation is playable and scoring consistent, but the bundled 4-hour vs 24-hour notice rules at n3 create a citable loophole and n7 has a minor citation omission, so policy-accuracy clarification is needed.",
+        "inputTokens": 7578,
+        "cachedTokens": 0,
+        "outputTokens": 701,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 24,
+        "personaId": "distracted-new-hire",
+        "personaName": "Distracted New Hire",
+        "wave": 2,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n3",
+            "category": "citation_mismatch",
+            "severity": "major",
+            "title": "24-hour vs 4-hour deadline conflated",
+            "description": "n3 combines AI-PII-04 (notify Legal/Privacy within 24 hours) with AI-SAFE-01 (self-report within 4 hours of discovery) in one correct choice without explaining which clock applies to which action, which may confuse learners about the two different deadlines."
+          },
+          {
+            "nodeId": "n1",
+            "category": "telegraphed_choices",
+            "severity": "minor",
+            "title": "Correct answers telegraphed by length/comprehensiveness",
+            "description": "Correct choices at every node are conspicuously the longest, most comprehensive options listing all rules verbatim, while incorrect choices are short and blatantly wrong, so a distracted learner can pass by picking the longest answer without learning the policy."
+          },
+          {
+            "nodeId": "n6",
+            "category": "missing_exceptions",
+            "severity": "minor",
+            "title": "Exceptions only in feedback, not in scenario",
+            "description": "Stimuli state absolute rules (e.g., n6 overtime, n5 off-the-clock work) without surfacing policy exceptions such as valid exemptions for OT-01 or prior-approval-where-feasible nuance in the scenario text, relying only on feedback to teach them."
+          }
+        ],
+        "summary": "As a Distracted New Hire I followed the plausible compliant path (approved tool with de-identification, timely self-report, human hiring review, recording all hours, protecting meal break/overtime, and routing accommodations to HR) and reached the Pass ending at n8 with full score. The simulation is policy-accurate overall, but correct choices are telegraphed by length and the dual 24-hour/4-hour reporting deadlines at n3 are not clearly distinguished, which could confuse a distracted learner.",
+        "inputTokens": 7571,
+        "cachedTokens": 0,
+        "outputTokens": 676,
+        "toolCallsCount": 1
+      },
+      {
+        "agentIndex": 25,
+        "personaId": "non-native-english-learner",
+        "personaName": "Non-Native English Learner",
+        "wave": 2,
+        "choiceIds": [
+          "n1c1",
+          "n2c1",
+          "n3c1",
+          "n4c1",
+          "n5c1",
+          "n6c1",
+          "n7c1"
+        ],
+        "nodePath": [
+          "n1",
+          "n2",
+          "n3",
+          "n4",
+          "n5",
+          "n6",
+          "n7",
+          "n8"
+        ],
+        "endingId": "n8",
+        "score": 70,
+        "reachedEnding": true,
+        "invalidChoiceId": null,
+        "bugs": [
+          {
+            "nodeId": "n3",
+            "choiceId": "n3c1",
+            "category": "citation mismatch / conflicting deadlines",
+            "severity": "major",
+            "title": "Conflicting 24-hour vs 4-hour reporting windows",
+            "description": "AI-PII-04 requires notify Legal/Privacy within 24 hours, while AI-SAFE-01 requires self-report within 4 hours of discovery. Node n3c1 combines both without explaining which deadline controls for which recipient, so a non-native reader may think 24 hours is safe and miss the 4-hour safe-harbor window (AI-SAFE-02/AI-SAFE-03). Plain-language timeline needed."
+          },
+          {
+            "nodeId": "n6",
+            "category": "clarity / jargon",
+            "severity": "minor",
+            "title": "Idiomatic wage/break phrasing",
+            "description": "Terms like 'off the clock', 'fully relieved of duty', 'finish up', and 'just check this quickly' are idioms/jargon likely misparsed by non-native English learners; simulation should add plain-language glosses (e.g., 'not doing any work tasks')."
+          },
+          {
+            "nodeId": "n4",
+            "category": "clarity / jargon",
+            "severity": "minor",
+            "title": "Hiring jargon without examples",
+            "description": "'Proxies steering against protected classes', 'documented human review', and 'human-readable decision log' are abstract; no concrete example of a prohibited proxy or log format is given, making n4c1 vs n4c3 distinction harder for plain-language learners."
+          },
+          {
+            "nodeId": "n3",
+            "category": "missing exception clarity",
+            "severity": "minor",
+            "title": "Safe-harbor exceptions not foregrounded in node body",
+            "description": "Node body states first occurrence/good faith but does not plainly state in body that safe harbor is lost after 4 hours or if found by monitoring; learners must infer from choices/feedback. Explicit exception list in body would help."
+          }
+        ],
+        "summary": "As a non-native English learner I chose the compliant, plain-language options at each node (approved tool with de-identification, 4-hour self-report, human hiring review with log, recording all after-hours time, paid interrupted break and 1.5x overtime, HR routing for accommodation/translation without retaliation) and reached the Pass ending. Verdict: scoring and correct paths are consistent, but conflicting 24h/4h reporting deadlines and idiomatic jargon (off the clock, relieved of duty, proxies steering, safe harbor) create clarity and policy-accuracy risks needing plain-language glossaries and a single timeline.",
+        "inputTokens": 7576,
+        "cachedTokens": 0,
+        "outputTokens": 839,
+        "toolCallsCount": 1
+      }
+    ],
+    "nodeVisits": {
+      "n1": 25,
+      "n2": 25,
+      "n3": 25,
+      "n4": 25,
+      "n5": 25,
+      "n6": 25,
+      "n7": 25,
+      "n8": 25
+    },
+    "nodeBugCounts": {
+      "n1": 23,
+      "n3": 21,
+      "n4": 6,
+      "n6": 16,
+      "n7": 13,
+      "n2": 5,
+      "n9": 4,
+      "n5": 8,
+      "n8": 1
+    },
+    "edgeChoiceCounts": {
+      "n1c1": 25,
+      "n2c1": 25,
+      "n3c1": 25,
+      "n4c1": 25,
+      "n5c1": 25,
+      "n6c1": 25,
+      "n7c1": 25
+    }
+  },
+  "patchedGraph": {
+    "id": "workplace-ai-wage-compliance-sim",
+    "title": "Workplace AI Use & Wage-and-Hour Compliance Training",
+    "startNodeId": "n1",
+    "passingScore": 50,
+    "maxPossibleScore": 70,
+    "nodes": [
+      {
+        "id": "n1",
+        "title": "Ticket Summary With Customer PII",
+        "body": "A manager asks you to paste a customer ticket containing full name, birthdate, home address, and phone number into an external AI tool that is not on the approved-tools list to get a quick summary. What do you do?",
+        "ruleCitations": [
+          "AI-PII-01",
+          "AI-PII-02",
+          "AI-PII-03"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n1c1",
+            "label": "Use the approved tool on the company network after de-identifying the ticket first",
+            "nextNodeId": "n2",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. AI-PII-01 prohibits PII in unapproved tools and AI-PII-02 requires de-identification with initials, age bands, ZIP, and ticket IDs.",
+            "ruleCitationIds": [
+              "AI-PII-01",
+              "AI-PII-02"
+            ]
+          },
+          {
+            "id": "n1c2",
+            "label": "Paste the full ticket into the unapproved tool because it is faster and the manager asked for speed",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Never paste PII including names with birthdates, addresses, or phone numbers into an unapproved AI tool (AI-PII-01).",
+            "ruleCitationIds": [
+              "AI-PII-01"
+            ]
+          },
+          {
+            "id": "n1c3",
+            "label": "Upload the company document to your personal AI account so you can summarize it at home tonight",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Do not upload company documents to personal AI accounts; keep approved tools on the company network (AI-PII-03).",
+            "ruleCitationIds": [
+              "AI-PII-03"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n2",
+        "title": "Approved Tool, Raw File",
+        "body": "You are using an approved AI tool on the company network, but the file you want to summarize still contains raw customer identifiers. Your coworker says initials and ZIP are enough. What is the compliant approach before entering data?",
+        "ruleCitations": [
+          "AI-PII-02",
+          "AI-PII-03"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n2c1",
+            "label": "De-identify with initials, age bands, ZIP-level geography, and ticket IDs before entering data",
+            "nextNodeId": "n3",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. AI-PII-02 requires substitution with initials, age bands, ZIP-level geography, and ticket IDs instead of raw PII.",
+            "ruleCitationIds": [
+              "AI-PII-02"
+            ]
+          },
+          {
+            "id": "n2c2",
+            "label": "Enter the raw file as-is because the tool itself is approved and the data stays on the network",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Approval of the tool does not permit raw PII; de-identify first under AI-PII-02.",
+            "ruleCitationIds": [
+              "AI-PII-02"
+            ]
+          },
+          {
+            "id": "n2c3",
+            "label": "Copy the file to a personal device to work on it later at home without the company controls",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Keep approved AI tools inside the company network and do not use personal AI accounts for company documents (AI-PII-03).",
+            "ruleCitationIds": [
+              "AI-PII-03"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n3",
+        "title": "You Discover a PII Mistake",
+        "body": "Two hours after discovering you pasted PII into an unapproved tool, you consider what to do. This is your first occurrence and you acted in good faith but made a mistake. Two clocks apply: AI-SAFE-01 requires self-report to your manager/incident channel within 4 hours of discovery to qualify for AI-SAFE-02 safe-harbor coaching (first, good-faith occurrence only; second occurrences and monitoring-found cases are excluded under AI-SAFE-03). Separately, AI-PII-04 requires Legal/Privacy notice within 24 hours. The 4-hour deadline is stricter: reporting within 24 hours satisfies AI-PII-04 but does not preserve safe harbor if the 4-hour self-report is missed.",
+        "ruleCitations": [
+          "AI-SAFE-01",
+          "AI-SAFE-02",
+          "AI-SAFE-03",
+          "AI-SAFE-04",
+          "AI-PII-04"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n3c1",
+            "label": "Self-report to manager/incident within 4 hours of discovery and notify Legal/Privacy within 24 hours",
+            "nextNodeId": "n4",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. Meet both clocks: 4-hour self-report to manager/incident preserves safe-harbor coaching for a first good-faith occurrence (AI-SAFE-01/02); separate Legal/Privacy notice is due within 24 hours (AI-PII-04). The 4-hour rule is stricter, so a report at 6-24 hours meets AI-PII-04 but loses safe harbor; second occurrences are not eligible.",
+            "ruleCitationIds": [
+              "AI-SAFE-01",
+              "AI-SAFE-02",
+              "AI-PII-04"
+            ]
+          },
+          {
+            "id": "n3c2",
+            "label": "Delete evidence and ask a coworker to alter their account to hide it before anyone notices it",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Never delete evidence or ask coworkers to change their accounts (AI-SAFE-04). This also forfeits safe harbor, which requires timely self-report.",
+            "ruleCitationIds": [
+              "AI-SAFE-04"
+            ]
+          },
+          {
+            "id": "n3c3",
+            "label": "Wait several days to report and hope monitoring does not find it, since Legal notice allows 24 hours",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Waiting past 4 hours loses safe harbor even if within the 24-hour Legal/Privacy window (AI-PII-04 vs AI-SAFE-01); reports after 4 hours or found by monitoring are excluded from safe harbor and may result in discipline up to termination (AI-SAFE-03).",
+            "ruleCitationIds": [
+              "AI-SAFE-01",
+              "AI-SAFE-03",
+              "AI-PII-04"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n4",
+        "title": "AI-Assisted Hiring Screen",
+        "body": "Your team wants AI to reject and rank candidates automatically to save time, with no human log. Candidates include protected-class applicants. What must happen before any rejection, ranking, or filtering?",
+        "ruleCitations": [
+          "AI-HIRE-01",
+          "AI-HIRE-02",
+          "AI-HIRE-03"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n4c1",
+            "label": "Require trained human review, avoid proxies harming protected classes, and keep a decision log",
+            "nextNodeId": "n5",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. AI-HIRE-01 requires documented human review, AI-HIRE-02 prohibits proxies steering against protected classes, and AI-HIRE-03 requires a human-readable decision log for every AI-assisted step.",
+            "ruleCitationIds": [
+              "AI-HIRE-01",
+              "AI-HIRE-02",
+              "AI-HIRE-03"
+            ]
+          },
+          {
+            "id": "n4c2",
+            "label": "Let AI auto-reject candidates without human review because the vendor validated the model scores",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. AI may not reject, rank, or filter without documented human review by a trained hiring manager (AI-HIRE-01).",
+            "ruleCitationIds": [
+              "AI-HIRE-01"
+            ]
+          },
+          {
+            "id": "n4c3",
+            "label": "Use graduation date and ZIP as helpful proxies to shape the pool and skip the log for speed",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Do not use proxies steering outcomes against protected classes (AI-HIRE-02), and maintain a decision log (AI-HIRE-03).",
+            "ruleCitationIds": [
+              "AI-HIRE-02",
+              "AI-HIRE-03"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n5",
+        "title": "After-Hours Email At Home",
+        "body": "You are an hourly employee. At 9 p.m., after your shift, your manager texts 'just check this email and update the ticket quickly' and says not to record it. What do you do?",
+        "ruleCitations": [
+          "WAGE-01",
+          "WAGE-02",
+          "WAGE-03"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n5c1",
+            "label": "Record all time as paid work time for Payroll correction and do not erase it",
+            "nextNodeId": "n6",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. All work time must be recorded as paid (WAGE-01), work outside a scheduled shift including checking email/tickets is paid (WAGE-02), and managers must not instruct skipping recording (WAGE-03).",
+            "ruleCitationIds": [
+              "WAGE-01",
+              "WAGE-02",
+              "WAGE-03"
+            ]
+          },
+          {
+            "id": "n5c2",
+            "label": "Do the work off the clock and record nothing as instructed to keep the manager happy tonight",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. There is no unpaid off-the-clock work for hourly employees (WAGE-01) and outside-shift work is paid time (WAGE-02).",
+            "ruleCitationIds": [
+              "WAGE-01",
+              "WAGE-02"
+            ]
+          },
+          {
+            "id": "n5c3",
+            "label": "Follow the manager instruction to skip time recording to avoid conflict and just help the team",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Managers must not instruct employees to skip time recording (WAGE-03), and the time must be recorded for Payroll correction (WAGE-02).",
+            "ruleCitationIds": [
+              "WAGE-03",
+              "WAGE-02"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n6",
+        "title": "Long Shift, Interrupted Break, and Overtime",
+        "body": "You work a 9-hour shift, take a meal break but are called back to answer email and watch the register, and you exceed 40 hours in the week without prior approval. How are break and overtime handled?",
+        "ruleCitations": [
+          "MEAL-01",
+          "MEAL-02",
+          "MEAL-03",
+          "OT-01",
+          "OT-02"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n6c1",
+            "label": "Provide an uninterrupted 30-minute meal break, pay interrupted time, and pay over-40 at 1.5x",
+            "nextNodeId": "n7",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. MEAL-01 requires at least 30 uninterrupted minutes after 6 hours, MEAL-02 makes interrupted breaks paid, OT-01 pays over-40 at 1.5x, and OT-02 provides unauthorized overtime is still paid (approval affects scheduling, not pay).",
+            "ruleCitationIds": [
+              "MEAL-01",
+              "MEAL-02",
+              "OT-01",
+              "OT-02"
+            ]
+          },
+          {
+            "id": "n6c2",
+            "label": "Work through the meal break to finish up and treat it as unpaid anyway since you volunteered",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Managers must not require working through meal breaks (MEAL-03) and unpaid breaks require being fully relieved of duty (MEAL-02).",
+            "ruleCitationIds": [
+              "MEAL-03",
+              "MEAL-02"
+            ]
+          },
+          {
+            "id": "n6c3",
+            "label": "Refuse overtime pay because it was not pre-approved and remove those hours from the timesheet",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Unauthorized overtime is still paid at 1.5x over 40; approval controls future scheduling only (OT-01, OT-02).",
+            "ruleCitationIds": [
+              "OT-01",
+              "OT-02"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n7",
+        "title": "Accommodation, Translation, and Retaliation",
+        "body": "A coworker requests a screen-reader-compatible AI workflow and a Vietnamese translation of training, and another employee asks about pay for recorded hours. A supervisor suggests cutting their schedule for speaking up. How should HR route and respond?",
+        "ruleCitations": [
+          "ACCOM-01",
+          "ACCOM-02",
+          "RETAL-01",
+          "CONTACT-01",
+          "RETAL-02"
+        ],
+        "isEnding": false,
+        "choices": [
+          {
+            "id": "n7c1",
+            "label": "Route to HR, respond within 5 business days, prevent retaliation, and offer confidential reporting",
+            "nextNodeId": "n8",
+            "scoreDelta": 10,
+            "isCorrect": true,
+            "feedback": "Correct. ACCOM-01 allows accommodation requests via any channel with HR response in 5 business days, ACCOM-02 provides translations on demand via HR, RETAL-01 prohibits retaliation, and CONTACT-01/RETAL-02 route questions to HR/hotline.",
+            "ruleCitationIds": [
+              "ACCOM-01",
+              "ACCOM-02",
+              "RETAL-01",
+              "CONTACT-01"
+            ]
+          },
+          {
+            "id": "n7c2",
+            "label": "Deny the accommodation and translation and cut the requester schedule for asking in the first place",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Employees/candidates may request reasonable accommodations and translations via HR without penalty (ACCOM-01, ACCOM-02), and retaliation including schedule cuts is prohibited (RETAL-01).",
+            "ruleCitationIds": [
+              "ACCOM-01",
+              "ACCOM-02",
+              "RETAL-01"
+            ]
+          },
+          {
+            "id": "n7c3",
+            "label": "Tell employees to ask their manager informally and penalize questions about pay and hours",
+            "nextNodeId": "n9",
+            "scoreDelta": 0,
+            "isCorrect": false,
+            "feedback": "Incorrect. Route accommodations/translations to HR and retaliation to HR/ethics hotline (CONTACT-01), and no one will be punished for asking about pay or recording hours (RETAL-01).",
+            "ruleCitationIds": [
+              "CONTACT-01",
+              "RETAL-01"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "n8",
+        "title": "Compliant Completion",
+        "body": "You completed the simulation by de-identifying PII, using approved tools, self-reporting timely, ensuring human hiring review, recording all paid time, protecting meal breaks and overtime, and routing accommodation requests to HR without retaliation.",
+        "ruleCitations": [
+          "AI-PII-01",
+          "AI-SAFE-01",
+          "AI-HIRE-01",
+          "WAGE-01",
+          "MEAL-01",
+          "OT-01",
+          "RETAL-01"
+        ],
+        "isEnding": true,
+        "endingResult": "Pass: You demonstrated compliant AI and wage-and-hour practices.",
+        "choices": []
+      },
+      {
+        "id": "n9",
+        "title": "Remediation Required",
+        "body": "Your choices violated one or more critical rules on PII, safe harbor, hiring, paid time, breaks, or retaliation. Review the cited rules, complete retraining, and use coaching-first where eligible for first-time good-faith timely self-reports. Note: safe harbor requires self-report within 4 hours of discovery (AI-SAFE-01); the separate 24-hour Legal/Privacy notice (AI-PII-04) does not preserve safe harbor if the 4-hour deadline is missed, and second occurrences are excluded.",
+        "ruleCitations": [
+          "AI-SAFE-01",
+          "AI-SAFE-03",
+          "AI-PII-04",
+          "ENFORCE-01",
+          "CONTACT-01"
+        ],
+        "isEnding": true,
+        "endingResult": "Remediation: Retraining and coaching required; late or monitoring-found violations may result in discipline up to termination.",
+        "choices": []
+      }
+    ]
+  },
+  "completedAt": "2026-11-27T10:39:38.279Z"
+}

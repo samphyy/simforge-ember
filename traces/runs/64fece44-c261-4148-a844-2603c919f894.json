@@ -1,0 +1,35 @@
+{
+  "id": "64fece44-c261-4148-a844-2603c919f894",
+  "status": "failed",
+  "currentStage": "extract",
+  "createdAt": "2026-11-27T10:27:50.032Z",
+  "updatedAt": "2026-11-27T10:27:55.716Z",
+  "input": {
+    "documentText": "# Workplace AI Use & Wage-and-Hour Compliance Policy (Sample, Synthetic)\n\n> 100% synthetic public-safe sample for SimForge training simulations. No real\n> company, employee, or customer data. Replace with your own policy PDF/Markdown.\n\n## 1. Purpose\n\nThis policy helps every employee use AI tools safely at work and follow\nfederal/state wage-and-hour rules. Read it once, then ask your manager or HR\nif anything is unclear.\n\n## 2. AI PII Handling\n\n- **Never** paste personally identifiable information (PII) — full names\n  combined with birthdates, home addresses, phone numbers, personal emails,\n  national IDs, bank account numbers, health details, or precise geolocation —\n  into any AI tool that is not on the approved-tools list.\n- De-identify first: use initials, age bands, ZIP-level geography, and\n  ticket IDs instead of raw PII.\n- Keep approved AI tools inside the company network. Do not upload company\n  documents to personal AI accounts.\n- If you already pasted PII by mistake, notify Legal/Privacy within 24 hours.\n  Early notice protects you (see Section 3).\n\n## 3. Self-Reporting Safe Harbor (4-Hour Window)\n\n- If you violate the AI PII rule in Section 2, self-report to your manager or\n  the incident channel **within 4 hours of discovery**.\n- Good-faith self-reports made inside the 4-hour window are eligible for\n  corrective coaching **without automatic discipline** on a first occurrence.\n- Late reports (after 4 hours) or escalations found by monitoring do not\n  qualify for this safe harbor and may result in discipline up to termination.\n- Never delete evidence or ask coworkers to change their accounts.\n\n## 4. AI Hiring Guardrails\n\n- AI may draft interview questions and summarize resumes, but it may **not**\n  reject, rank, or filter candidates without documented human review by a\n  trained hiring manager.\n- Do not use proxies that steer outcomes against a protected class (age,\n  race, sex, disability, national origin, religion).\n- Keep a human-readable decision log for every AI-assisted hiring step.\n- Candidates may request an explanation of how AI was used in their review.\n\n## 5. Disability & Language Accommodations\n\n- Any employee (or candidate) may request a reasonable accommodation for\n  AI-based workflows — for example, plain-language instructions, extra time,\n  screen-reader-compatible prompts, or a human alternative task.\n- Send the request to HR through any channel you choose (verbal, email, chat).\n  HR must respond within 5 business days.\n- For language access, key training and notices are provided in English,\n  Spanish (es), Khmer (km), French (fr), Vietnamese (vi), and Mandarin (zh)\n  on demand. Ask HR for a version you understand best. You will never be\n  penalized for requesting an accommodation or translation.\n\n## 6. Off-the-Clock Wage Rules (Work Before/After Shifts)\n\n- All time an hourly employee spends doing work — at the office, at home, or\n  on a phone — must be recorded as paid work time. There is **no unpaid\n  \"off the clock\" work**.\n- Checking work email, updating tickets, attending trainings, or answering\n  customer messages outside your scheduled shift is paid time.\n- If a manager asks you to \"just check this quickly\" after hours, record the\n  time and let Payroll correct your hours. Do not erase it.\n- Managers must not instruct employees to skip time recording.\n\n## 7. Meal Breaks\n\n- Non-exempt (hourly) employees working more than 6 hours in a shift receive\n  an uninterrupted meal break of at least 30 minutes.\n- Meal breaks are **unpaid** only if the employee is fully relieved of duty\n  (no answering email, no watching the register). If you are interrupted or\n  called back to work, the break is paid and must be counted as work time.\n- Managers must not require you to work through a meal break to \"finish up.\"\n\n## 8. Unauthorized Overtime Payment\n\n- All hours over 40 in a workweek are **overtime** paid at 1.5x the regular\n  rate, unless a valid exemption applies.\n- Overtime requires **prior manager approval** where feasible, but\n  **unauthorized overtime is still paid**. Approval controls future scheduling;\n  it never cancels wages already earned.\n- Falsifying time records (rounding down, using a coworker's login, editing\n  hours without approval) is prohibited and may lead to discipline.\n\n## 9. Anti-Retaliation\n\n- No employee will be punished for: self-reporting under Section 3,\n  requesting an accommodation under Section 5, recording all hours under\n  Sections 6–8, asking about pay, or reporting a policy concern.\n- Retaliation includes schedule cuts, bad reviews, demotion, or termination\n  because of protected activity.\n- Report retaliation to HR or the anonymous ethics hotline. Reports may be\n  made confidentially.\n\n## 10. Enforcement\n\n- Violations of Sections 2, 4, 6, 7, and 8 may result in retraining,\n  written warning, removal of AI-tool access, or termination depending on\n  severity, intent, and repetition.\n- First-time good-faith mistakes and timely self-reports are handled with\n  coaching first.\n\n## 11. Questions\n\n- AI tools & PII → Legal/Privacy. Scheduling, breaks, pay → Payroll/HR.\n- Accommodations & translations → HR. Retaliation → HR or ethics hotline.\n",
+    "documentName": "workplace_ai_policy.md",
+    "documentType": "md",
+    "swarmSize": 100,
+    "mode": "live"
+  },
+  "patchesApplied": [],
+  "validation": {},
+  "verification": [],
+  "localizedGraphs": {},
+  "metrics": {
+    "runSpendUsd": 0.00176402,
+    "frontierEquivalentUsd": 0.07098800000000001,
+    "costSavingsMultiple": 40.242174125009925,
+    "runCacheHitRatePct": 96.26825310978907,
+    "costPerSwarmAgentUsd": 0,
+    "runToolCalls": 0,
+    "elapsedMs": 5682,
+    "totalInputTokens": 1849,
+    "totalCachedTokens": 1780,
+    "totalUncachedInputTokens": 69,
+    "totalOutputTokens": 3500,
+    "totalReasoningTokens": 557,
+    "swarmSpendUsd": 0,
+    "swarmAgentCount": 0
+  },
+  "error": "Model did not call submit_policy_ruleset (stage context: expected tool use). Content: Extracting every distinct rule — including safe harbors and exceptions — and submitting the complete ruleset once."
+}
