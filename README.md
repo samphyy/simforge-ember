@@ -1,5 +1,7 @@
 # SimForge
 
+> Repo: https://github.com/samphyy/simforge-ember · Demo video: _uploading soon_
+
 Policies go in messy. Playable training comes out compiled — then a swarm of
 synthetic learners stress-tests every branch.
 
