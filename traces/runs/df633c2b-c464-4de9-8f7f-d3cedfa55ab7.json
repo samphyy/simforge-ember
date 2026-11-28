@@ -3,7 +3,7 @@
   "status": "completed",
   "currentStage": "done",
   "createdAt": "2026-11-27T11:06:32.358Z",
-  "updatedAt": "2026-11-27T11:07:34.256Z",
+  "updatedAt": "2026-11-27T22:32:53.875Z",
   "input": {
     "documentText": "# Workplace AI Use & Wage-and-Hour Compliance Policy (Sample, Synthetic)\n\n> 100% synthetic public-safe sample for SimForge training simulations. No real\n> company, employee, or customer data. Replace with your own policy PDF/Markdown.\n\n## 1. Purpose\n\nThis policy helps every employee use AI tools safely at work and follow\nfederal/state wage-and-hour rules. Read it once, then ask your manager or HR\nif anything is unclear.\n\n## 2. AI PII Handling\n\n- **Never** paste personally identifiable information (PII) — full names\n  combined with birthdates, home addresses, phone numbers, personal emails,\n  national IDs, bank account numbers, health details, or precise geolocation —\n  into any AI tool that is not on the approved-tools list.\n- De-identify first: use initials, age bands, ZIP-level geography, and\n  ticket IDs instead of raw PII.\n- Keep approved AI tools inside the company network. Do not upload company\n  documents to personal AI accounts.\n- If you already pasted PII by mistake, notify Legal/Privacy within 24 hours.\n  Early notice protects you (see Section 3).\n\n## 3. Self-Reporting Safe Harbor (4-Hour Window)\n\n- If you violate the AI PII rule in Section 2, self-report to your manager or\n  the incident channel **within 4 hours of discovery**.\n- Good-faith self-reports made inside the 4-hour window are eligible for\n  corrective coaching **without automatic discipline** on a first occurrence.\n- Late reports (after 4 hours) or escalations found by monitoring do not\n  qualify for this safe harbor and may result in discipline up to termination.\n- Never delete evidence or ask coworkers to change their accounts.\n\n## 4. AI Hiring Guardrails\n\n- AI may draft interview questions and summarize resumes, but it may **not**\n  reject, rank, or filter candidates without documented human review by a\n  trained hiring manager.\n- Do not use proxies that steer outcomes against a protected class (age,\n  race, sex, disability, national origin, religion).\n- Keep a human-readable decision log for every AI-assisted hiring step.\n- Candidates may request an explanation of how AI was used in their review.\n\n## 5. Disability & Language Accommodations\n\n- Any employee (or candidate) may request a reasonable accommodation for\n  AI-based workflows — for example, plain-language instructions, extra time,\n  screen-reader-compatible prompts, or a human alternative task.\n- Send the request to HR through any channel you choose (verbal, email, chat).\n  HR must respond within 5 business days.\n- For language access, key training and notices are provided in English,\n  Spanish (es), Khmer (km), French (fr), Vietnamese (vi), and Mandarin (zh)\n  on demand. Ask HR for a version you understand best. You will never be\n  penalized for requesting an accommodation or translation.\n\n## 6. Off-the-Clock Wage Rules (Work Before/After Shifts)\n\n- All time an hourly employee spends doing work — at the office, at home, or\n  on a phone — must be recorded as paid work time. There is **no unpaid\n  \"off the clock\" work**.\n- Checking work email, updating tickets, attending trainings, or answering\n  customer messages outside your scheduled shift is paid time.\n- If a manager asks you to \"just check this quickly\" after hours, record the\n  time and let Payroll correct your hours. Do not erase it.\n- Managers must not instruct employees to skip time recording.\n\n## 7. Meal Breaks\n\n- Non-exempt (hourly) employees working more than 6 hours in a shift receive\n  an uninterrupted meal break of at least 30 minutes.\n- Meal breaks are **unpaid** only if the employee is fully relieved of duty\n  (no answering email, no watching the register). If you are interrupted or\n  called back to work, the break is paid and must be counted as work time.\n- Managers must not require you to work through a meal break to \"finish up.\"\n\n## 8. Unauthorized Overtime Payment\n\n- All hours over 40 in a workweek are **overtime** paid at 1.5x the regular\n  rate, unless a valid exemption applies.\n- Overtime requires **prior manager approval** where feasible, but\n  **unauthorized overtime is still paid**. Approval controls future scheduling;\n  it never cancels wages already earned.\n- Falsifying time records (rounding down, using a coworker's login, editing\n  hours without approval) is prohibited and may lead to discipline.\n\n## 9. Anti-Retaliation\n\n- No employee will be punished for: self-reporting under Section 3,\n  requesting an accommodation under Section 5, recording all hours under\n  Sections 6–8, asking about pay, or reporting a policy concern.\n- Retaliation includes schedule cuts, bad reviews, demotion, or termination\n  because of protected activity.\n- Report retaliation to HR or the anonymous ethics hotline. Reports may be\n  made confidentially.\n\n## 10. Enforcement\n\n- Violations of Sections 2, 4, 6, 7, and 8 may result in retraining,\n  written warning, removal of AI-tool access, or termination depending on\n  severity, intent, and repetition.\n- First-time good-faith mistakes and timely self-reports are handled with\n  coaching first.\n\n## 11. Questions\n\n- AI tools & PII → Legal/Privacy. Scheduling, breaks, pay → Payroll/HR.\n- Accommodations & translations → HR. Retaliation → HR or ethics hotline.\n",
     "documentName": "workplace_ai_policy.md",
@@ -443,7 +443,972 @@
       "toolCallsCount": 1
     }
   ],
-  "localizedGraphs": {},
+  "localizedGraphs": {
+    "km": {
+      "id": "workplace-ai-wage-compliance-sim",
+      "title": "Workplace AI Use & Wage-and-Hour Compliance Training",
+      "startNodeId": "n1",
+      "passingScore": 30,
+      "maxPossibleScore": 60,
+      "nodes": [
+        {
+          "id": "n1",
+          "title": "PII and the AI Tool",
+          "body": "You need help summarizing customer tickets. The draft contains full names with birthdates, phone numbers and home addresses. The only AI tool you have open is not on the approved-tools list. What do you do?",
+          "ruleCitations": [
+            "AI-PII-01",
+            "AI-PII-02",
+            "AI-PII-03"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n1c1",
+              "label": "Remove names, birthdates, phones and addresses, then use only an approved tool at work",
+              "nextNodeId": "n2",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. Never paste PII into non-approved tools, remove identifiers first, and keep approved AI on the company network.",
+              "ruleCitationIds": [
+                "AI-PII-01",
+                "AI-PII-02",
+                "AI-PII-03"
+              ],
+              "localized": {
+                "km": {
+                  "label": "លុបឈ្មោះ ថ្ងៃខែឆ្នាំកំណើត លេខទូរសព្ទ និងអាសយដ្ឋាន ហើយប្រើតែឧបករណ៍ដែលបានអនុម័តនៅកន្លែងធ្វើការប៉ុណ្ណោះ",
+                  "feedback": "ត្រឹមត្រូវ។ កុំបិទភ្ជាប់ PII ទៅក្នុងឧបករណ៍ដែលមិនបានអនុម័តឡើយ លុបអត្តសញ្ញាណចេញជាមុន ហើយរក្សា AI ដែលបានអនុម័តនៅលើបណ្តាញរបស់ក្រុមហ៊ុន។"
+                }
+              }
+            },
+            {
+              "id": "n1c2",
+              "label": "Paste the full ticket into a personal AI account because it is faster and already open on your phone",
+              "nextNodeId": "n3",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violation. PII includes names with birthdates, phones and addresses, and personal AI accounts must not be used for company documents.",
+              "ruleCitationIds": [
+                "AI-PII-01",
+                "AI-PII-03"
+              ],
+              "localized": {
+                "km": {
+                  "label": "បិទភ្ជាប់សំបុត្រពេញទៅក្នុងគណនី AI ផ្ទាល់ខ្លួន ព្រោះវាលឿនជាង និងបើករួចហើយនៅលើទូរសព្ទរបស់អ្នក",
+                  "feedback": "ការបំពាន។ PII រួមមានឈ្មោះជាមួយថ្ងៃខែឆ្នាំកំណើត លេខទូរសព្ទ និងអាសយដ្ឋាន ហើយគណនី AI ផ្ទាល់ខ្លួនមិនត្រូវប្រើសម្រាប់ឯកសារក្រុមហ៊ុនឡើយ។"
+                }
+              }
+            }
+          ],
+          "localized": {
+            "km": {
+              "title": "PII និងឧបករណ៍ AI",
+              "body": "អ្នកត្រូវការជំនួយសង្ខេបសំបុត្រអតិថិជន។ សេចក្តីព្រាងមានឈ្មោះពេញជាមួយនឹងថ្ងៃខែឆ្នាំកំណើត លេខទូរសព្ទ និងអាសយដ្ឋានផ្ទះ។ ឧបករណ៍ AI តែមួយគត់ដែលអ្នកបើកនៅពេលនេះ មិនមាននៅក្នុងបញ្ជីឧបករណ៍ដែលបានអនុម័តទេ។ តើអ្នកត្រូវធ្វើអ្វី?"
+            }
+          }
+        },
+        {
+          "id": "n2",
+          "title": "You Discover a Mistake",
+          "body": "An hour after using an approved tool, you discover you accidentally included a personal email and national ID that should have been removed. This is your first, good-faith mistake. The two deadlines below are separate and both apply. What is the protected way to handle it?",
+          "ruleCitations": [
+            "SAFE-01",
+            "SAFE-02",
+            "SAFE-04",
+            "AI-PII-04"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n2c1",
+              "label": "Tell a manager within 4 hours and notify Legal/Privacy within 24 hours, and keep the records",
+              "nextNodeId": "n4",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. The 4-hour self-report (SAFE-01) can qualify a first good-faith mistake for safe-harbor coaching; the 24-hour Legal/Privacy notice (AI-PII-04) is a separate, parallel duty. Late or monitoring-found reports lose safe harbor.",
+              "ruleCitationIds": [
+                "SAFE-01",
+                "SAFE-02",
+                "AI-PII-04"
+              ],
+              "localized": {
+                "km": {
+                  "label": "ប្រាប់អ្នកគ្រប់គ្រងក្នុងរយៈពេល 4 ម៉ោង និងជូនដំណឹងដល់ផ្នែកច្បាប់/ឯកជនភាពក្នុងរយៈពេល 24 ម៉ោង និងរក្សាទុកកំណត់ត្រា",
+                  "feedback": "ត្រឹមត្រូវ។ ការរាយការណ៍ដោយខ្លួនឯងក្នុងរយៈពេល 4 ម៉ោង (SAFE-01) អាចធ្វើឱ្យកំហុសលើកដំបូងដោយមានចេតនាល្អមានលក្ខណៈគ្រប់គ្រាន់សម្រាប់ការបណ្តុះបណ្តាល safe-harbor; ការជូនដំណឹងដល់ផ្នែកច្បាប់/ឯកជនភាពក្នុងរយៈពេល 24 ម៉ោង (AI-PII-04) គឺជាកាតព្វកិច្ចដាច់ដោយឡែក និងស្របគ្នា។ ការរាយការណ៍យឺត ឬដែលត្រូវបានរកឃើញដោយការតាមដាននឹងបាត់បង់ safe harbor។"
+                }
+              }
+            },
+            {
+              "id": "n2c2",
+              "label": "Delete the chat and ask a coworker to change their records so the mistake is not discovered later",
+              "nextNodeId": "n3",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Prohibited. Never delete evidence or ask coworkers to change accounts; late or monitoring-found reports lose safe harbor.",
+              "ruleCitationIds": [
+                "SAFE-04",
+                "SAFE-03"
+              ],
+              "localized": {
+                "km": {
+                  "label": "លុបការសន្ទនា និងសុំមិត្តរួមការងារឱ្យផ្លាស់ប្តូរកំណត់ត្រារបស់ពួកគេ ដើម្បីកុំឱ្យកំហុសត្រូវបានរកឃើញនៅពេលក្រោយ",
+                  "feedback": "ត្រូវបានហាមឃាត់។ កុំលុបភស្តុតាងឡើយ ហើយកុំសុំមិត្តរួមការងារឱ្យផ្លាស់ប្តូរគណនី; ការរាយការណ៍យឺត ឬដែលត្រូវបានរកឃើញដោយការតាមដាននឹងបាត់បង់ safe harbor។"
+                }
+              }
+            }
+          ],
+          "localized": {
+            "km": {
+              "title": "អ្នករកឃើញកំហុស",
+              "body": "មួយម៉ោងបន្ទាប់ពីប្រើឧបករណ៍ដែលបានអនុម័ត អ្នករកឃើញថាអ្នកបានបញ្ចូលអ៊ីមែលផ្ទាល់ខ្លួន និងលេខអត្តសញ្ញាណជនជាតិ ដែលគួរតែត្រូវបានលុបចេញដោយចៃដន្យ។ នេះជាកំហុសលើកដំបូងរបស់អ្នក ដោយមានចេតនាល្អ។ ពេលកំណត់ខាងក្រោមទាំងពីរគឺដាច់ដោយឡែក ហើយទាំងពីរត្រូវអនុវត្ត។ តើវិធីដែលត្រូវបានការពារដើម្បីដោះស្រាយវាជាអ្វី?"
+            }
+          }
+        },
+        {
+          "id": "n3",
+          "title": "Remediation After a PII Violation",
+          "body": "You pasted PII into a non-approved tool. You are now trying to limit harm. Which action aligns with policy?",
+          "ruleCitations": [
+            "AI-PII-04",
+            "SAFE-01",
+            "SAFE-03",
+            "ENFORCE-01"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n3c1",
+              "label": "Self-report now, notify Legal/Privacy within 24 hours, preserve evidence, and accept coaching",
+              "nextNodeId": "n5",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. Self-reporting within 4 hours of discovery is what can preserve safe-harbor eligibility; the 24-hour Legal/Privacy notice alone does not. Preserve evidence and accept coaching/retraining as applicable.",
+              "ruleCitationIds": [
+                "AI-PII-04",
+                "SAFE-01",
+                "ENFORCE-01"
+              ],
+              "localized": {
+                "km": {
+                  "label": "រាយការណ៍ដោយខ្លួនឯងឥឡូវនេះ ជូនដំណឹងដល់ផ្នែកច្បាប់/ឯកជនភាពក្នុងរយៈពេល 24 ម៉ោង រក្សាភស្តុតាង និងទទួលការបណ្តុះបណ្តាល",
+                  "feedback": "ត្រឹមត្រូវ។ ការរាយការណ៍ដោយខ្លួនឯងក្នុងរយៈពេល 4 ម៉ោងបន្ទាប់ពីបានដឹងគឺជាអ្វីដែលអាចរក្សាសិទ្ធិ safe-harbor បាន; ការជូនដំណឹងដល់ផ្នែកច្បាប់/ឯកជនភាពក្នុងរយៈពេល 24 ម៉ោងតែមួយមុខមិនគ្រប់គ្រាន់ទេ។ រក្សាភស្តុតាង និងទទួលការបណ្តុះបណ្តាល/បណ្តុះបណ្តាលឡើងវិញតាមការពាក់ព័ន្ធ។"
+                }
+              }
+            },
+            {
+              "id": "n3c2",
+              "label": "Say nothing and wait, hoping monitoring does not find the pasted ticket on its own",
+              "nextNodeId": "e_bad",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Wrong. Monitoring-found and late reports lose safe harbor and may result in discipline up to termination.",
+              "ruleCitationIds": [
+                "SAFE-03",
+                "SAFE-02"
+              ],
+              "localized": {
+                "km": {
+                  "label": "មិននិយាយអ្វីទាំងអស់ ហើយរង់ចាំ សង្ឃឹមថាការតាមដាននឹងមិនរកឃើញសំបុត្រដែលបានបិទភ្ជាប់ដោយខ្លួនឯង",
+                  "feedback": "ខុស។ ការរាយការណ៍ដែលត្រូវបានរកឃើញដោយការតាមដាន និងការរាយការណ៍យឺតនឹងបាត់បង់ safe harbor ហើយអាចបណ្តាលឱ្យមានវិន័យរហូតដល់ការបញ្ឈប់ការងារ។"
+                }
+              }
+            }
+          ],
+          "localized": {
+            "km": {
+              "title": "ការកែតម្រូវបន្ទាប់ពីការបំពាន PII",
+              "body": "អ្នកបានបិទភ្ជាប់ PII ទៅក្នុងឧបករណ៍ដែលមិនបានអនុម័ត។ ឥឡូវនេះ អ្នកកំពុងព្យាយាមកំណត់ការខូចខាត។ សកម្មភាពណាដែលស្របនឹងគោលនយោបាយ?"
+            }
+          }
+        },
+        {
+          "id": "n4",
+          "title": "AI Hiring Decision",
+          "body": "Your team wants AI to screen resumes. AI drafts interview questions, summarizes resumes, and also proposes rejecting several candidates. No trained hiring manager has reviewed the rejections yet.",
+          "ruleCitations": [
+            "HIRING-01",
+            "HIRING-02",
+            "HIRING-03",
+            "HIRING-04"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n4c1",
+              "label": "Let AI draft and summarize, but a trained manager must review and log any reject, rank or filter first",
+              "nextNodeId": "n5",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. AI may draft and summarize, but may not reject/rank/filter without documented trained human review; log every AI-assisted step and never use proxies linked to age or national origin.",
+              "ruleCitationIds": [
+                "HIRING-01",
+                "HIRING-02",
+                "HIRING-03",
+                "HIRING-04"
+              ],
+              "localized": {
+                "km": {
+                  "label": "អនុញ្ញាតឱ្យ AI រៀបចំ និងសង្ខេប ប៉ុន្តែអ្នកគ្រប់គ្រងដែលទទួលការបណ្តុះបណ្តាលត្រូវតែពិនិត្យ និងកត់ត្រាការបដិសេធ ការចាត់ថ្នាក់ ឬការត្រួតពិនិត្យណាមួយជាមុន",
+                  "feedback": "ត្រឹមត្រូវ។ AI អាចរៀបចំ និងសង្ខេបបាន ប៉ុន្តែមិអាចបដិសេធ/ចាត់ថ្នាក់/ត្រួតពិនិត្យបានឡើយ ដោយគ្មានការពិនិត្យរបស់មនុស្សដែលទទួលការបណ្តុះបណ្តាល និងមានឯកសារ; កត់ត្រាជំហាននីមួយៗដែលប្រើ AI ជួយ និងកុំប្រើតំណាង (proxies) ដែលភ្ជាប់នឹងអាយុ ឬប្រភពជនជាតិឡើយ។"
+                }
+              }
+            },
+            {
+              "id": "n4c2",
+              "label": "Let AI reject and rank candidates automatically because it is consistent, and skip the log to save time",
+              "nextNodeId": "e_bad",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Critical violation. No hiring rejection without human review and never use proxies steering against protected classes.",
+              "ruleCitationIds": [
+                "HIRING-01",
+                "HIRING-02",
+                "HIRING-03"
+              ],
+              "localized": {
+                "km": {
+                  "label": "អនុញ្ញាតឱ្យ AI បដិសេធ និងចាត់ថ្នាក់បេក្ខជនដោយស្វ័យប្រវត្តិ ព្រោះវាស្របគ្នា និងរំលងការកត់ត្រាដើម្បីសន្សំពេល",
+                  "feedback": "ការបំពានធ្ងន់ធ្ងរ។ មិនត្រូវបដិសេធការជ្រើសបុគ្គលិកដោយគ្មានការពិនិត្យរបស់មនុស្សឡើយ ហើយកុំប្រើតំណាង (proxies) ដែលដឹកនាំប្រឆាំងនឹងក្រុមដែលត្រូវបានការពារឡើយ។"
+                }
+              }
+            }
+          ],
+          "localized": {
+            "km": {
+              "title": "ការសម្រេចចិត្តជ្រើសបុគ្គលិកដោយ AI",
+              "body": "ក្រុមរបស់អ្នកចង់ឱ្យ AI ពិនិត្យប្រវត្តិរូប។ AI រៀបចំសំណួរសម្ភាសន៍ សង្ខេបប្រវត្តិរូប ហើយក៏ស្នើបដិសេធបេក្ខជនជាច្រើននាក់ដែរ។ មិនទាន់មានអ្នកគ្រប់គ្រងជ្រើសបុគ្គលិកដែលទទួលការបណ្តុះបណ្តាលបានពិនិត្យការបដិសេធនោះទេ។"
+            }
+          }
+        },
+        {
+          "id": "n5",
+          "title": "Off-the-Clock Work and Meal Break",
+          "body": "You are an hourly employee. At home at 9pm your manager texts: quickly check customer messages. You also worked 7 hours yesterday without a meal break and were required to watch the register during it.",
+          "ruleCitations": [
+            "WAGE-01",
+            "WAGE-02",
+            "WAGE-03",
+            "MEAL-01",
+            "MEAL-02",
+            "MEAL-03"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n5c1",
+              "label": "Record the 9pm work as paid time and take a 30-minute meal break with no duties",
+              "nextNodeId": "n6",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. All work time is paid and must be recorded; meal breaks are unpaid only if fully relieved of duty, and interrupted breaks are paid.",
+              "ruleCitationIds": [
+                "WAGE-01",
+                "WAGE-02",
+                "WAGE-03",
+                "MEAL-01",
+                "MEAL-02"
+              ],
+              "localized": {
+                "km": {
+                  "label": "កត់ត្រាការងារម៉ោង 9 យប់ជាពេលធ្វើការបង់ប្រាក់ និងសម្រាកអាហារ 30 នាទីដោយគ្មានកាតព្វកិច្ច",
+                  "feedback": "ត្រឹមត្រូវ។ ពេលធ្វើការទាំងអស់ត្រូវបានបង់ប្រាក់ និងត្រូវកត់ត្រា; ពេលសម្រាកអាហារមិនបង់ប្រាក់បានលុះត្រាតែផុតពីកាតព្វកិច្ចទាំងស្រុង ហើយពេលសម្រាកដែលត្រូវបានរំខានត្រូវបានបង់ប្រាក់។"
+                }
+              }
+            },
+            {
+              "id": "n5c2",
+              "label": "Do the 9pm work unpaid and unrecorded, skip the meal break, and treat a break with duties as unpaid",
+              "nextNodeId": "e_bad",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violation. No off-the-clock work, managers must not require working through meal breaks, and interrupted breaks are paid.",
+              "ruleCitationIds": [
+                "WAGE-01",
+                "WAGE-04",
+                "MEAL-02",
+                "MEAL-03"
+              ],
+              "localized": {
+                "km": {
+                  "label": "ធ្វើការម៉ោង 9 យប់ដោយមិនបង់ប្រាក់ និងមិនកត់ត្រា រំលងពេលសម្រាកអាហារ និងចាត់ទុកពេលសម្រាកដែលមានកាតព្វកិច្ចថាមិនបង់ប្រាក់",
+                  "feedback": "ការបំពាន។ មិនត្រូវធ្វើការនอกម៉ោងឡើយ អ្នកគ្រប់គ្រងមិនត្រូវតម្រូវឱ្យធ្វើការឆ្លងពេលសម្រាកអាហារឡើយ ហើយពេលសម្រាកដែលត្រូវបានរំខានត្រូវបានបង់ប្រាក់។"
+                }
+              }
+            }
+          ],
+          "localized": {
+            "km": {
+              "title": "ការងារនอกម៉ោង និងពេលសម្រាកអាហារ",
+              "body": "អ្នកជាបុគ្គលិកគិតតាមម៉ោង។ នៅផ្ទះម៉ោង 9 យប់ អ្នកគ្រប់គ្រងរបស់អ្នកផ្ញើសារមកថា៖ សូមពិនិត្យសារអតិថិជនឱ្យលឿន។ អ្នកក៏បានធ្វើការ 7 ម៉ោងកាលពីម្សិលមិញដោយគ្មានពេលសម្រាកអាហារ ហើយត្រូវបានតម្រូវឱ្យមើលឆែកម៉ាស៊ីនគិតលុយអំឡុងពេលសម្រាកនោះ។"
+            }
+          }
+        },
+        {
+          "id": "n6",
+          "title": "Accommodation, Language Access and Retaliation",
+          "body": "A coworker asks for a screen-reader-compatible AI prompt and training in Vietnamese. A manager suggests denying it to avoid delay and warns the coworker their schedule may be cut for asking. You may ask for help in plain language, in person, in writing, or through HR - no special form is needed.",
+          "ruleCitations": [
+            "ACCOM-01",
+            "ACCOM-02",
+            "ACCOM-03",
+            "ACCOM-04",
+            "RETAL-01",
+            "RETAL-02",
+            "RETAL-03"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n6c1",
+              "label": "Send the request to HR, have HR reply within 5 business days, give language help, and do not cut hours",
+              "nextNodeId": "n7",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. HR must respond within 5 business days, language access is available in Spanish, Khmer, French, Vietnamese, Mandarin and English, and no penalty may follow a request; retaliation is prohibited.",
+              "ruleCitationIds": [
+                "ACCOM-01",
+                "ACCOM-02",
+                "ACCOM-03",
+                "ACCOM-04",
+                "RETAL-01",
+                "RETAL-02"
+              ],
+              "localized": {
+                "km": {
+                  "label": "ផ្ញើសំណើទៅ HR ឱ្យ HR ឆ្លើយក្នុងរយៈពេល 5 ថ្ងៃធ្វើការ ផ្តល់ជំនួយភាសា និងមិនកាត់ម៉ោង",
+                  "feedback": "ត្រឹមត្រូវ។ HR ត្រូវឆ្លើយក្នុងរយៈពេល 5 ថ្ងៃធ្វើការ ការទទួលបានភាសាមានជាភាសាអេស្ប៉ាញ ខ្មែរ បារាំង វៀតណាម ចិន (Mandarin) និងអង់គ្លេស ហើយមិនត្រូវមានការពិន័យណាមួយបន្ទាប់ពីសំណើឡើយ; ការសងសឹកត្រូវបានហាមឃាត់។"
+                }
+              }
+            },
+            {
+              "id": "n6c2",
+              "label": "Deny the request to avoid delay, tell the coworker not to ask again, and cut hours if they ask again",
+              "nextNodeId": "e_mixed",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Wrong and retaliatory. Schedule cuts for protected activity are prohibited; report retaliation confidentially to HR or the ethics hotline.",
+              "ruleCitationIds": [
+                "ACCOM-04",
+                "RETAL-01",
+                "RETAL-02",
+                "RETAL-03"
+              ],
+              "localized": {
+                "km": {
+                  "label": "បដិសេធសំណើដើម្បីជៀសវាងការយឺតយ៉ាវ ប្រាប់មិត្តរួមការងារកុំឱ្យសុំទៀត និងកាត់ម៉ោងប្រសិនបើពួកគេសុំទៀត",
+                  "feedback": "ខុស និងជាការសងសឹក។ ការកាត់ម៉ោងសម្រាប់សកម្មភាពដែលត្រូវបានការពារត្រូវបានហាមឃាត់; រាយការណ៍ការសងសឹកជាអាថ៌កំបាំងទៅ HR ឬខ្សែទាន់ហេតុ (ethics hotline)។"
+                }
+              }
+            }
+          ],
+          "localized": {
+            "km": {
+              "title": "ការសម្របសម្រួល ការទទួលបានភាសា និងការសងសឹក",
+              "body": "មិត្តរួមការងារម្នាក់សុំប្រអប់បញ្ចូល AI ដែលត្រូវគ្នាជាមួយកម្មវិធីអានអេក្រង និងការបណ្តុះបណ្តាលជាភាសាវៀតណាម។ អ្នកគ្រប់គ្រងម្នាក់ស្នើបដិសេធវាដើម្បីជៀសវាងការយឺតយ៉ាវ ហើយព្រមានមិត្តរួមការងារថាពេលធ្វើការរបស់គាត់អាចត្រូវបានកាត់ច because???"
+            }
+          }
+        },
+        {
+          "id": "n7",
+          "title": "Overtime Without Prior Approval",
+          "body": "You worked 44 hours in a week. You are hourly and no valid exemption applies. 4 hours were not pre-approved, but you actually worked them. Payroll proposes paying all 44 at regular rate and rounding your time down.",
+          "ruleCitations": [
+            "OT-01",
+            "OT-02",
+            "OT-03",
+            "RETAL-01"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n7c1",
+              "label": "Pay 1.5 times the regular rate for hours over 40, record true times, and fix approval for future weeks",
+              "nextNodeId": "e_good",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. For non-exempt staff, unauthorized overtime is still paid at 1.5x over 40; a valid exemption would be different, but none applies here. Approval controls future scheduling and falsifying records is prohibited.",
+              "ruleCitationIds": [
+                "OT-01",
+                "OT-02",
+                "OT-03"
+              ],
+              "localized": {
+                "km": {
+                  "label": "បង់ប្រាក់ 1.5 ដងនៃអត្រាធម្មតាសម្រាប់ម៉ោងលើសពី 40 កត់ត្រាពេលត្រឹមត្រូវ និងកែសម្រួលការអនុម័តសម្រាប់សប្តាហ៍ក្រោយៗ",
+                  "feedback": "ត្រឹមត្រូវ។ សម្រាប់បុគ្គលិកដែលមិនត្រូវបានលើកលែង ម៉ោងបន្ថែមដែលមិនបានអនុម័តនៅតែត្រូវបានបង់ប្រាក់ 1.5 ដងលើសពី 40; ការលើកលែងត្រឹមត្រូវនឹងខុសគ្នា ប៉ុន្តែមិនមានការលើកលែងណាមួយអនុវត្តនៅទីនេះទេ។ ការអនុម័តគ្រប់គ្រងការកំណត់ម៉ោងនាពេលអនាគត ហើយការក្លែងបន្លំកំណត់ត្រាត្រូវបានហាមឃាត់។"
+                }
+              }
+            },
+            {
+              "id": "n7c2",
+              "label": "Pay regular rate only, refuse the extra hours, and record 40 hours on the timesheet to match approval",
+              "nextNodeId": "e_mixed",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violation. Wages earned must be paid, overtime is 1.5x over 40 for non-exempt staff, and falsifying time records may lead to discipline.",
+              "ruleCitationIds": [
+                "OT-01",
+                "OT-02",
+                "OT-03"
+              ],
+              "localized": {
+                "km": {
+                  "label": "បង់តែអត្រាធម្មតា បដិសេធម៉ោងបន្ថែម និងកត់ត្រា 40 ម៉ោងនៅលើសន្លឹកម៉ោងឱ្យត្រូវនឹងការអនុម័ត",
+                  "feedback": "ការបំពាន។ ប្រាក់ឈ្នួលដែលរកបានត្រូវបង់ ម៉ោងបន្ថែមគឺ 1.5 ដងលើសពី 40 សម្រាប់បុគ្គលិកដែលមិនត្រូវបានលើកលែង ហើយការក្លែងបន្លំកំណត់ត្រាពេលអាចបណ្តាលឱ្យមានវិន័យ។"
+                }
+              }
+            }
+          ],
+          "localized": {
+            "km": {
+              "title": "ម៉ោងបន្ថែមដោយគ្មានការអនុម័តជាមុន",
+              "body": "អ្នកបានធ្វើការ 44 ម៉ោងក្នុងមួយសប្តាហ៍។ អ្នកជាបុគ្គលិកគិតតាមម៉ោង ហើយមិនមានការលើកលែងត្រឹមត្រូវណាមួយឡើយ។ 4 ម៉ោងមិនត្រូវបានអនុម័តជាមុនទេ ប៉ុន្តែអ្នកពិតជាបានធ្វើការ។ ផ្នែកប្រាក់ឈ្នួលស្នើបង់ប្រាក់ទាំង 44 ម៉ោងតាមអត្រាធម្មតា និងបត់ម៉ោងរបស់អ្នកឱ្យតិចចុះ។"
+            }
+          }
+        },
+        {
+          "id": "e_good",
+          "title": "Compliant Outcome",
+          "body": "You protected PII, used safe harbor correctly, ensured human-reviewed hiring, recorded all hours with meal breaks, supported accommodations, and were paid overtime. You model coaching-first, non-retaliatory compliance.",
+          "ruleCitations": [
+            "SAFE-02",
+            "ENFORCE-02",
+            "RETAL-01"
+          ],
+          "isEnding": true,
+          "endingResult": "pass",
+          "choices": [],
+          "localized": {
+            "km": {
+              "title": "លទ្ធផលស្របតាម",
+              "body": "អ្នកបានការពារ PII ប្រើ safe harbor ត្រឹមត្រូវ ធានាការជ្រើសបុគ្គលិកដោយមនុស្សពិនិត្យ កត់ត្រាទាំងអស់នៃម៉ោងធ្វើការជាមួយពេលសម្រាកអាហារ គាំទ្រការសម្របសម្រួល និងទទួលបានប្រាក់ម៉ោងបន្ថែម។ អ្នកជាគំរូនៃការអនុលោមតាមដែលផ្តោតលើការបណ្តុះបណ្តាលជាមុន និងមិនមានការសងសឹក។"
+            }
+          }
+        },
+        {
+          "id": "e_mixed",
+          "title": "Partial Compliance - Retraining Required",
+          "body": "Some decisions were correct but retaliation, falsification, or accommodation failures occurred. Retraining, written warning, or removal of AI access may follow, and protected activity must be remediated.",
+          "ruleCitations": [
+            "ENFORCE-01",
+            "RETAL-02",
+            "OT-03"
+          ],
+          "isEnding": true,
+          "endingResult": "fail",
+          "choices": [],
+          "localized": {
+            "km": {
+              "title": "ការអនុលោមតាមមួយផ្នែក - ត្រូវបណ្តុះបណ្តាលឡើងវិញ",
+              "body": "ការសម្រេចចិត្តមួយចំនួនត្រឹមត្រូវ ប៉ុន្តែមានការសងសឹក ក្លែងបន្លំឯកសារ ឬការបរាជ័យក្នុងការសម្របសម្រួលកើតឡើង។ ការបណ្តុះបណ្តាលឡើងវិញ ការព្រមានជាលាយលក្ខណ៍អក្សរ ឬការដកសិទ្ធិប្រើ AI អាចនឹងត្រូវអនុវត្ត ហើយសកម្មភាពដែលត្រូវបានការពារត្រូវតែត្រូវបានកែតម្រូវ។"
+            }
+          }
+        },
+        {
+          "id": "e_bad",
+          "title": "Serious Violation Outcome",
+          "body": "PII disclosure, loss of safe harbor, unreviewed AI hiring rejection, or unpaid off-the-clock work occurred. Consequences may include retraining, written warning, removal of AI access, or termination, and the issue must be reported to Legal/Privacy and HR.",
+          "ruleCitations": [
+            "ENFORCE-01",
+            "SAFE-03",
+            "HIRING-01",
+            "WAGE-01"
+          ],
+          "isEnding": true,
+          "endingResult": "fail",
+          "choices": [],
+          "localized": {
+            "km": {
+              "title": "លទ្ធផលបំពានធ្ងន់ធ្ងរ",
+              "body": "មានការបង្ហាញ PII ការមិនបាន safe harbor ការបដិសេធជ្រើសបុគ្គលិកដោយ AI ដោយមិនពិនិត្យ ឬការងារនอกម៉ោងមិនបានបង់ប្រាក់កើតឡើង។ ផលវិបាកអាចរួមមានការបណ្តុះបណ្តាលឡើងវិញ ការព្រមានជាលាយលក្ខណ៍អក្សរ ការដកសិទ្ធិប្រើ AI ឬការបញ្ឈប់ការងារ ហើយបញ្ហាត្រូវតែរាយការណ៍ទៅផ្នែកច្បាប់/ឯកជនភាព និង HR។"
+            }
+          }
+        }
+      ]
+    },
+    "es": {
+      "id": "workplace-ai-wage-compliance-sim",
+      "title": "Workplace AI Use & Wage-and-Hour Compliance Training",
+      "startNodeId": "n1",
+      "passingScore": 30,
+      "maxPossibleScore": 60,
+      "nodes": [
+        {
+          "id": "n1",
+          "title": "PII and the AI Tool",
+          "body": "You need help summarizing customer tickets. The draft contains full names with birthdates, phone numbers and home addresses. The only AI tool you have open is not on the approved-tools list. What do you do?",
+          "ruleCitations": [
+            "AI-PII-01",
+            "AI-PII-02",
+            "AI-PII-03"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n1c1",
+              "label": "Remove names, birthdates, phones and addresses, then use only an approved tool at work",
+              "nextNodeId": "n2",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. Never paste PII into non-approved tools, remove identifiers first, and keep approved AI on the company network.",
+              "ruleCitationIds": [
+                "AI-PII-01",
+                "AI-PII-02",
+                "AI-PII-03"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Elimina nombres, fechas de nacimiento, teléfonos y direcciones, y luego usa solo una herramienta aprobada en el trabajo",
+                  "feedback": "Correcto. Nunca pegues datos personales (PII) en herramientas no aprobadas, elimina primero los identificadores y mantén la IA aprobada en la red de la empresa."
+                }
+              }
+            },
+            {
+              "id": "n1c2",
+              "label": "Paste the full ticket into a personal AI account because it is faster and already open on your phone",
+              "nextNodeId": "n3",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violation. PII includes names with birthdates, phones and addresses, and personal AI accounts must not be used for company documents.",
+              "ruleCitationIds": [
+                "AI-PII-01",
+                "AI-PII-03"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Pega el ticket completo en una cuenta personal de IA porque es más rápido y ya está abierta en tu teléfono",
+                  "feedback": "Violación. Los datos personales (PII) incluyen nombres con fechas de nacimiento, teléfonos y direcciones, y no se deben usar cuentas personales de IA para documentos de la empresa."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Datos personales (PII) y la herramienta de IA",
+              "body": "Necesitas ayuda para resumir tickets de clientes. El borrador contiene nombres completos con fechas de nacimiento, números de teléfono y direcciones domiciliarias. La única herramienta de IA que tienes abierta no está en la lista de herramientas aprobadas. ¿Qué haces?"
+            }
+          }
+        },
+        {
+          "id": "n2",
+          "title": "You Discover a Mistake",
+          "body": "An hour after using an approved tool, you discover you accidentally included a personal email and national ID that should have been removed. This is your first, good-faith mistake. The two deadlines below are separate and both apply. What is the protected way to handle it?",
+          "ruleCitations": [
+            "SAFE-01",
+            "SAFE-02",
+            "SAFE-04",
+            "AI-PII-04"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n2c1",
+              "label": "Tell a manager within 4 hours and notify Legal/Privacy within 24 hours, and keep the records",
+              "nextNodeId": "n4",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. The 4-hour self-report (SAFE-01) can qualify a first good-faith mistake for safe-harbor coaching; the 24-hour Legal/Privacy notice (AI-PII-04) is a separate, parallel duty. Late or monitoring-found reports lose safe harbor.",
+              "ruleCitationIds": [
+                "SAFE-01",
+                "SAFE-02",
+                "AI-PII-04"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Avisa a un gerente dentro de 4 horas y notifica a Legal/Privacidad dentro de 24 horas, y conserva los registros",
+                  "feedback": "Correcto. El autorreporte dentro de 4 horas (SAFE-01) puede calificar un primer error de buena fe para recibir orientación de puerto seguro; el aviso a Legal/Privacidad dentro de 24 horas (AI-PII-04) es un deber separado y paralelo. Los reportes tardíos o descubiertos por monitoreo pierden el puerto seguro."
+                }
+              }
+            },
+            {
+              "id": "n2c2",
+              "label": "Delete the chat and ask a coworker to change their records so the mistake is not discovered later",
+              "nextNodeId": "n3",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Prohibited. Never delete evidence or ask coworkers to change accounts; late or monitoring-found reports lose safe harbor.",
+              "ruleCitationIds": [
+                "SAFE-04",
+                "SAFE-03"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Elimina el chat y pide a un compañero que cambie sus registros para que el error no se descubra después",
+                  "feedback": "Prohibido. Nunca elimines evidencia ni pidas a compañeros que cambien registros; los reportes tardíos o descubiertos por monitoreo pierden el puerto seguro."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Descubres un error",
+              "body": "Una hora después de usar una herramienta aprobada, descubres que incluiste por accidente un correo electrónico personal y una identificación nacional que debían haberse eliminado. Es tu primer error, de buena fe. Los dos plazos siguientes son separados y ambos aplican. ¿Cuál es la forma protegida de manejarlo?"
+            }
+          }
+        },
+        {
+          "id": "n3",
+          "title": "Remediation After a PII Violation",
+          "body": "You pasted PII into a non-approved tool. You are now trying to limit harm. Which action aligns with policy?",
+          "ruleCitations": [
+            "AI-PII-04",
+            "SAFE-01",
+            "SAFE-03",
+            "ENFORCE-01"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n3c1",
+              "label": "Self-report now, notify Legal/Privacy within 24 hours, preserve evidence, and accept coaching",
+              "nextNodeId": "n5",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. Self-reporting within 4 hours of discovery is what can preserve safe-harbor eligibility; the 24-hour Legal/Privacy notice alone does not. Preserve evidence and accept coaching/retraining as applicable.",
+              "ruleCitationIds": [
+                "AI-PII-04",
+                "SAFE-01",
+                "ENFORCE-01"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Autorrepórtate ahora, notifica a Legal/Privacidad dentro de 24 horas, conserva la evidencia y acepta la orientación",
+                  "feedback": "Correcto. Autorreportarte dentro de las 4 horas posteriores al descubrimiento es lo que puede preservar la elegibilidad para el puerto seguro; el aviso a Legal/Privacidad dentro de 24 horas por sí solo no lo hace. Conserva la evidencia y acepta la orientación/reentrenamiento según corresponda."
+                }
+              }
+            },
+            {
+              "id": "n3c2",
+              "label": "Say nothing and wait, hoping monitoring does not find the pasted ticket on its own",
+              "nextNodeId": "e_bad",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Wrong. Monitoring-found and late reports lose safe harbor and may result in discipline up to termination.",
+              "ruleCitationIds": [
+                "SAFE-03",
+                "SAFE-02"
+              ],
+              "localized": {
+                "es": {
+                  "label": "No digas nada y espera, esperando que el monitoreo no encuentre por sí solo el ticket pegado",
+                  "feedback": "Incorrecto. Los reportes descubiertos por monitoreo y los tardíos pierden el puerto seguro y pueden resultar en medidas disciplinarias hasta el despido."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Remediación después de una violación de PII",
+              "body": "Pegaste datos personales (PII) en una herramienta no aprobada. Ahora estás tratando de limitar el daño. ¿Qué acción está alineada con la política?"
+            }
+          }
+        },
+        {
+          "id": "n4",
+          "title": "AI Hiring Decision",
+          "body": "Your team wants AI to screen resumes. AI drafts interview questions, summarizes resumes, and also proposes rejecting several candidates. No trained hiring manager has reviewed the rejections yet.",
+          "ruleCitations": [
+            "HIRING-01",
+            "HIRING-02",
+            "HIRING-03",
+            "HIRING-04"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n4c1",
+              "label": "Let AI draft and summarize, but a trained manager must review and log any reject, rank or filter first",
+              "nextNodeId": "n5",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. AI may draft and summarize, but may not reject/rank/filter without documented trained human review; log every AI-assisted step and never use proxies linked to age or national origin.",
+              "ruleCitationIds": [
+                "HIRING-01",
+                "HIRING-02",
+                "HIRING-03",
+                "HIRING-04"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Deja que la IA redacte y resuma, pero un gerente capacitado debe revisar y registrar cualquier rechazo, clasificación o filtro primero",
+                  "feedback": "Correcto. La IA puede redactar y resumir, pero no puede rechazar/clasificar/filtrar sin una revisión humana capacitada y documentada; registra cada paso asistido por IA y nunca uses criterios indirectos vinculados a la edad o el origen nacional."
+                }
+              }
+            },
+            {
+              "id": "n4c2",
+              "label": "Let AI reject and rank candidates automatically because it is consistent, and skip the log to save time",
+              "nextNodeId": "e_bad",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Critical violation. No hiring rejection without human review and never use proxies steering against protected classes.",
+              "ruleCitationIds": [
+                "HIRING-01",
+                "HIRING-02",
+                "HIRING-03"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Deja que la IA rechace y clasifique candidatos automáticamente porque es consistente, y omite el registro para ahorrar tiempo",
+                  "feedback": "Violación crítica. Ningún rechazo en contratación sin revisión humana y nunca uses criterios indirectos que discriminen contra clases protegidas."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Decisión de contratación con IA",
+              "body": "Tu equipo quiere que la IA filtre currículums. La IA redacta preguntas de entrevista, resume currículums y también propone rechazar a varios candidatos. Ningún gerente de contratación capacitado ha revisado aún los rechazos."
+            }
+          }
+        },
+        {
+          "id": "n5",
+          "title": "Off-the-Clock Work and Meal Break",
+          "body": "You are an hourly employee. At home at 9pm your manager texts: quickly check customer messages. You also worked 7 hours yesterday without a meal break and were required to watch the register during it.",
+          "ruleCitations": [
+            "WAGE-01",
+            "WAGE-02",
+            "WAGE-03",
+            "MEAL-01",
+            "MEAL-02",
+            "MEAL-03"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n5c1",
+              "label": "Record the 9pm work as paid time and take a 30-minute meal break with no duties",
+              "nextNodeId": "n6",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. All work time is paid and must be recorded; meal breaks are unpaid only if fully relieved of duty, and interrupted breaks are paid.",
+              "ruleCitationIds": [
+                "WAGE-01",
+                "WAGE-02",
+                "WAGE-03",
+                "MEAL-01",
+                "MEAL-02"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Registra el trabajo de las 9 p. m. como tiempo pagado y toma un descanso para comer de 30 minutos sin deberes",
+                  "feedback": "Correcto. Todo el tiempo de trabajo es pagado y debe registrarse; los descansos para comer no se pagan solo si estás completamente liberado de tus deberes, y los descansos interrumpidos se pagan."
+                }
+              }
+            },
+            {
+              "id": "n5c2",
+              "label": "Do the 9pm work unpaid and unrecorded, skip the meal break, and treat a break with duties as unpaid",
+              "nextNodeId": "e_bad",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violation. No off-the-clock work, managers must not require working through meal breaks, and interrupted breaks are paid.",
+              "ruleCitationIds": [
+                "WAGE-01",
+                "WAGE-04",
+                "MEAL-02",
+                "MEAL-03"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Haz el trabajo de las 9 p. m. sin pago ni registro, omite el descanso para comer y trata un descanso con deberes como no pagado",
+                  "feedback": "Violación. No se permite trabajo fuera de horario, los gerentes no deben exigir trabajar durante descansos para comer, y los descansos interrumpidos se pagan."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Trabajo fuera de horario y descanso para comer",
+              "body": "Eres un empleado por hora. En casa a las 9 p. m., tu gerente envía un mensaje de texto: revisa rápidamente los mensajes de los clientes. También trabajaste 7 horas ayer sin descanso para comer y te exigieron vigilar la caja registradora durante ese descanso."
+            }
+          }
+        },
+        {
+          "id": "n6",
+          "title": "Accommodation, Language Access and Retaliation",
+          "body": "A coworker asks for a screen-reader-compatible AI prompt and training in Vietnamese. A manager suggests denying it to avoid delay and warns the coworker their schedule may be cut for asking. You may ask for help in plain language, in person, in writing, or through HR - no special form is needed.",
+          "ruleCitations": [
+            "ACCOM-01",
+            "ACCOM-02",
+            "ACCOM-03",
+            "ACCOM-04",
+            "RETAL-01",
+            "RETAL-02",
+            "RETAL-03"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n6c1",
+              "label": "Send the request to HR, have HR reply within 5 business days, give language help, and do not cut hours",
+              "nextNodeId": "n7",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. HR must respond within 5 business days, language access is available in Spanish, Khmer, French, Vietnamese, Mandarin and English, and no penalty may follow a request; retaliation is prohibited.",
+              "ruleCitationIds": [
+                "ACCOM-01",
+                "ACCOM-02",
+                "ACCOM-03",
+                "ACCOM-04",
+                "RETAL-01",
+                "RETAL-02"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Envía la solicitud a RR. HH., haz que RR. HH. responda dentro de 5 días laborables, ofrece ayuda lingüística y no reduzcas las horas",
+                  "feedback": "Correcto. RR. HH. debe responder dentro de 5 días laborables, el acceso lingüístico está disponible en español, jemer, francés, vietnamita, mandarín e inglés, y no puede haber penalización tras una solicitud; las represalias están prohibidas."
+                }
+              }
+            },
+            {
+              "id": "n6c2",
+              "label": "Deny the request to avoid delay, tell the coworker not to ask again, and cut hours if they ask again",
+              "nextNodeId": "e_mixed",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Wrong and retaliatory. Schedule cuts for protected activity are prohibited; report retaliation confidentially to HR or the ethics hotline.",
+              "ruleCitationIds": [
+                "ACCOM-04",
+                "RETAL-01",
+                "RETAL-02",
+                "RETAL-03"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Niega la solicitud para evitar retrasos, dile al compañero que no vuelva a pedirlo y reduce las horas si lo vuelve a pedir",
+                  "feedback": "Incorrecto y con represalias. Las reducciones de horario por actividad protegida están prohibidas; reporta las represalias de forma confidencial a RR. HH. o a la línea ética."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Acomodación, acceso lingüístico y represalias",
+              "body": "Un compañero pide un prompt de IA compatible con lector de pantalla y formación en vietnamita. Un gerente sugiere denegarlo para evitar retrasos y advierte al compañero que su horario podría reducirse por pedirlo. Puedes pedir ayuda en lenguaje sencillo, en persona, por escrito o a través de RR. HH.; no se necesita un formulario especial."
+            }
+          }
+        },
+        {
+          "id": "n7",
+          "title": "Overtime Without Prior Approval",
+          "body": "You worked 44 hours in a week. You are hourly and no valid exemption applies. 4 hours were not pre-approved, but you actually worked them. Payroll proposes paying all 44 at regular rate and rounding your time down.",
+          "ruleCitations": [
+            "OT-01",
+            "OT-02",
+            "OT-03",
+            "RETAL-01"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n7c1",
+              "label": "Pay 1.5 times the regular rate for hours over 40, record true times, and fix approval for future weeks",
+              "nextNodeId": "e_good",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct. For non-exempt staff, unauthorized overtime is still paid at 1.5x over 40; a valid exemption would be different, but none applies here. Approval controls future scheduling and falsifying records is prohibited.",
+              "ruleCitationIds": [
+                "OT-01",
+                "OT-02",
+                "OT-03"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Paga 1,5 veces la tarifa regular por las horas sobre 40, registra los horarios reales y corrige la aprobación para las próximas semanas",
+                  "feedback": "Correcto. Para el personal no exento, las horas extra no autorizadas aún se pagan a 1,5x sobre 40; una exención válida sería diferente, pero aquí no aplica ninguna. La aprobación controla la programación futura y falsificar registros está prohibido."
+                }
+              }
+            },
+            {
+              "id": "n7c2",
+              "label": "Pay regular rate only, refuse the extra hours, and record 40 hours on the timesheet to match approval",
+              "nextNodeId": "e_mixed",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violation. Wages earned must be paid, overtime is 1.5x over 40 for non-exempt staff, and falsifying time records may lead to discipline.",
+              "ruleCitationIds": [
+                "OT-01",
+                "OT-02",
+                "OT-03"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Paga solo la tarifa regular, rechaza las horas extra y registra 40 horas en la hoja de horas para que coincida con la aprobación",
+                  "feedback": "Violación. Los salarios devengados deben pagarse, las horas extra son 1,5x sobre 40 para el personal no exento, y falsificar registros de horas puede llevar a medidas disciplinarias."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Horas extra sin aprobación previa",
+              "body": "Trabajaste 44 horas en una semana. Eres empleado por hora y no aplica ninguna exención válida. 4 horas no fueron pre-aprobadas, pero realmente las trabajaste. Nómina propone pagar las 44 a tarifa regular y redondear tu tiempo hacia abajo."
+            }
+          }
+        },
+        {
+          "id": "e_good",
+          "title": "Compliant Outcome",
+          "body": "You protected PII, used safe harbor correctly, ensured human-reviewed hiring, recorded all hours with meal breaks, supported accommodations, and were paid overtime. You model coaching-first, non-retaliatory compliance.",
+          "ruleCitations": [
+            "SAFE-02",
+            "ENFORCE-02",
+            "RETAL-01"
+          ],
+          "isEnding": true,
+          "endingResult": "pass",
+          "choices": [],
+          "localized": {
+            "es": {
+              "title": "Resultado conforme",
+              "body": "Protegiste los datos personales (PII), usaste correctamente el puerto seguro, garantizaste una contratación revisada por humanos, registraste todas las horas con descansos para comer, apoyaste las adaptaciones y te pagaron las horas extra. Modelas el cumplimiento con orientación primero y sin represalias."
+            }
+          }
+        },
+        {
+          "id": "e_mixed",
+          "title": "Partial Compliance - Retraining Required",
+          "body": "Some decisions were correct but retaliation, falsification, or accommodation failures occurred. Retraining, written warning, or removal of AI access may follow, and protected activity must be remediated.",
+          "ruleCitations": [
+            "ENFORCE-01",
+            "RETAL-02",
+            "OT-03"
+          ],
+          "isEnding": true,
+          "endingResult": "fail",
+          "choices": [],
+          "localized": {
+            "es": {
+              "title": "Cumplimiento parcial: se requiere reentrenamiento",
+              "body": "Algunas decisiones fueron correctas, pero ocurrieron represalias, falsificación o fallos en las adaptaciones. Pueden seguir reentrenamiento, una advertencia escrita o la retirada del acceso a la IA, y la actividad protegida debe remediarse."
+            }
+          }
+        },
+        {
+          "id": "e_bad",
+          "title": "Serious Violation Outcome",
+          "body": "PII disclosure, loss of safe harbor, unreviewed AI hiring rejection, or unpaid off-the-clock work occurred. Consequences may include retraining, written warning, removal of AI access, or termination, and the issue must be reported to Legal/Privacy and HR.",
+          "ruleCitations": [
+            "ENFORCE-01",
+            "SAFE-03",
+            "HIRING-01",
+            "WAGE-01"
+          ],
+          "isEnding": true,
+          "endingResult": "fail",
+          "choices": [],
+          "localized": {
+            "es": {
+              "title": "Resultado: violación grave",
+              "body": "Ocurrió una divulgación de datos personales (PII), pérdida del puerto seguro, rechazo de contratación por IA sin revisión, o trabajo fuera de horario sin pago. Las consecuencias pueden incluir reentrenamiento, una advertencia escrita, la retirada del acceso a la IA o el despido, y el problema debe reportarse a Legal/Privacidad y a RR. HH."
+            }
+          }
+        }
+      ]
+    }
+  },
   "metrics": {
     "runSpendUsd": 0.03727583599999999,
     "frontierEquivalentUsd": 1.4960936,

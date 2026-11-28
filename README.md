@@ -1,6 +1,6 @@
 # SimForge
 
-> Repo: https://github.com/samphyy/simforge-ember · Demo video: _uploading soon_
+> Repo: https://github.com/samphyy/simforge-ember · Demo video: https://youtu.be/mNr37hmK2P8
 
 Policies go in messy. Playable training comes out compiled — then a swarm of
 synthetic learners stress-tests every branch.
@@ -91,14 +91,14 @@ disability/language accommodations, and anti-retaliation.
 
 ## Cost ledger (from `traces/ember_trace.jsonl`)
 
-Live calls: **179** · Cumulative live spend: **$0.187374 USD**
-(1.9% of the $10.00 hackathon cap; 3.1% of the $6.00 local circuit-breaker)
+Live calls: **216** · Cumulative live spend: **$0.234497 USD**
+(2.3% of the $10.00 hackathon cap; 3.9% of the $6.00 local circuit-breaker)
 
 | Slice | Value |
 |---|---|
-| Input tokens (total) | 1,292,759 |
-| Cached input tokens | 314,968 (**24.4%** hit rate) |
-| Output tokens (incl. reasoning) | 176,671 |
+| Input tokens (total) | 1,535,787 |
+| Cached input tokens | 336,052 (**21.9%** hit rate) |
+| Output tokens (incl. reasoning) | 226,359 |
 
 **Spot-checked runs**
 

@@ -3,7 +3,7 @@
   "status": "completed",
   "currentStage": "done",
   "createdAt": "2026-11-27T10:31:41.044Z",
-  "updatedAt": "2026-11-27T10:34:40.832Z",
+  "updatedAt": "2026-11-27T22:20:01.465Z",
   "input": {
     "documentText": "# Workplace AI Use & Wage-and-Hour Compliance Policy (Sample, Synthetic)\n\n> 100% synthetic public-safe sample for SimForge training simulations. No real\n> company, employee, or customer data. Replace with your own policy PDF/Markdown.\n\n## 1. Purpose\n\nThis policy helps every employee use AI tools safely at work and follow\nfederal/state wage-and-hour rules. Read it once, then ask your manager or HR\nif anything is unclear.\n\n## 2. AI PII Handling\n\n- **Never** paste personally identifiable information (PII) — full names\n  combined with birthdates, home addresses, phone numbers, personal emails,\n  national IDs, bank account numbers, health details, or precise geolocation —\n  into any AI tool that is not on the approved-tools list.\n- De-identify first: use initials, age bands, ZIP-level geography, and\n  ticket IDs instead of raw PII.\n- Keep approved AI tools inside the company network. Do not upload company\n  documents to personal AI accounts.\n- If you already pasted PII by mistake, notify Legal/Privacy within 24 hours.\n  Early notice protects you (see Section 3).\n\n## 3. Self-Reporting Safe Harbor (4-Hour Window)\n\n- If you violate the AI PII rule in Section 2, self-report to your manager or\n  the incident channel **within 4 hours of discovery**.\n- Good-faith self-reports made inside the 4-hour window are eligible for\n  corrective coaching **without automatic discipline** on a first occurrence.\n- Late reports (after 4 hours) or escalations found by monitoring do not\n  qualify for this safe harbor and may result in discipline up to termination.\n- Never delete evidence or ask coworkers to change their accounts.\n\n## 4. AI Hiring Guardrails\n\n- AI may draft interview questions and summarize resumes, but it may **not**\n  reject, rank, or filter candidates without documented human review by a\n  trained hiring manager.\n- Do not use proxies that steer outcomes against a protected class (age,\n  race, sex, disability, national origin, religion).\n- Keep a human-readable decision log for every AI-assisted hiring step.\n- Candidates may request an explanation of how AI was used in their review.\n\n## 5. Disability & Language Accommodations\n\n- Any employee (or candidate) may request a reasonable accommodation for\n  AI-based workflows — for example, plain-language instructions, extra time,\n  screen-reader-compatible prompts, or a human alternative task.\n- Send the request to HR through any channel you choose (verbal, email, chat).\n  HR must respond within 5 business days.\n- For language access, key training and notices are provided in English,\n  Spanish (es), Khmer (km), French (fr), Vietnamese (vi), and Mandarin (zh)\n  on demand. Ask HR for a version you understand best. You will never be\n  penalized for requesting an accommodation or translation.\n\n## 6. Off-the-Clock Wage Rules (Work Before/After Shifts)\n\n- All time an hourly employee spends doing work — at the office, at home, or\n  on a phone — must be recorded as paid work time. There is **no unpaid\n  \"off the clock\" work**.\n- Checking work email, updating tickets, attending trainings, or answering\n  customer messages outside your scheduled shift is paid time.\n- If a manager asks you to \"just check this quickly\" after hours, record the\n  time and let Payroll correct your hours. Do not erase it.\n- Managers must not instruct employees to skip time recording.\n\n## 7. Meal Breaks\n\n- Non-exempt (hourly) employees working more than 6 hours in a shift receive\n  an uninterrupted meal break of at least 30 minutes.\n- Meal breaks are **unpaid** only if the employee is fully relieved of duty\n  (no answering email, no watching the register). If you are interrupted or\n  called back to work, the break is paid and must be counted as work time.\n- Managers must not require you to work through a meal break to \"finish up.\"\n\n## 8. Unauthorized Overtime Payment\n\n- All hours over 40 in a workweek are **overtime** paid at 1.5x the regular\n  rate, unless a valid exemption applies.\n- Overtime requires **prior manager approval** where feasible, but\n  **unauthorized overtime is still paid**. Approval controls future scheduling;\n  it never cancels wages already earned.\n- Falsifying time records (rounding down, using a coworker's login, editing\n  hours without approval) is prohibited and may lead to discipline.\n\n## 9. Anti-Retaliation\n\n- No employee will be punished for: self-reporting under Section 3,\n  requesting an accommodation under Section 5, recording all hours under\n  Sections 6–8, asking about pay, or reporting a policy concern.\n- Retaliation includes schedule cuts, bad reviews, demotion, or termination\n  because of protected activity.\n- Report retaliation to HR or the anonymous ethics hotline. Reports may be\n  made confidentially.\n\n## 10. Enforcement\n\n- Violations of Sections 2, 4, 6, 7, and 8 may result in retraining,\n  written warning, removal of AI-tool access, or termination depending on\n  severity, intent, and repetition.\n- First-time good-faith mistakes and timely self-reports are handled with\n  coaching first.\n\n## 11. Questions\n\n- AI tools & PII → Legal/Privacy. Scheduling, breaks, pay → Payroll/HR.\n- Accommodations & translations → HR. Retaliation → HR or ethics hotline.\n",
     "documentName": "workplace_ai_policy.md",
@@ -887,6 +887,576 @@
           "isEnding": true,
           "endingResult": "fail - remediation and coaching required",
           "choices": []
+        }
+      ]
+    },
+    "es": {
+      "id": "workplace-ai-wage-compliance-sim",
+      "title": "Workplace AI Use & Wage-and-Hour Compliance Training",
+      "startNodeId": "n1",
+      "passingScore": 50,
+      "maxPossibleScore": 70,
+      "nodes": [
+        {
+          "id": "n1",
+          "title": "PII in an AI Tool",
+          "body": "You need to summarize a customer ticket. The ticket contains a full name plus birthdate, home address and phone number. Your manager wants a quick summary using an AI tool that is NOT on the approved-tools list. What do you do? Plain language: PII means personal information that can identify someone. De-identify means remove direct identifiers (for example, use initials and an age band instead of a name and birthdate) before using AI.",
+          "ruleCitations": [
+            "R01",
+            "R02",
+            "R03"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n1a",
+              "label": "Paste the full ticket as-is into the unapproved tool so you can finish the summary quickly",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violates R01: never paste PII (personal information such as name, birthdate, address, phone) into unapproved AI tools.",
+              "ruleCitationIds": [
+                "R01"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Pegar el ticket completo tal cual en la herramienta no aprobada para poder terminar el resumen rápidamente",
+                  "feedback": "Viola R01: nunca pegues PII (información personal como nombre, fecha de nacimiento, dirección, teléfono) en herramientas de IA no aprobadas."
+                }
+              }
+            },
+            {
+              "id": "n1b",
+              "label": "Remove direct identifiers first, then use an approved tool on the company network",
+              "nextNodeId": "n2",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct under R02 and R03: de-identify (remove direct identifiers) before AI use and use only approved tools on the company network.",
+              "ruleCitationIds": [
+                "R02",
+                "R03"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Eliminar primero los identificadores directos y luego usar una herramienta aprobada en la red de la compañía",
+                  "feedback": "Correcto según R02 y R03: desidentifica (elimina identificadores directos) antes de usar IA y usa solo herramientas aprobadas en la red de la compañía."
+                }
+              }
+            },
+            {
+              "id": "n1c",
+              "label": "Send the company document to your personal AI account at home so you can work on it tonight",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violates R03: do not upload company documents to personal AI accounts; keep approved tools inside the company network.",
+              "ruleCitationIds": [
+                "R03"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Enviar el documento de la compañía a tu cuenta personal de IA en casa para poder trabajar en él esta noche",
+                  "feedback": "Viola R03: no subas documentos de la compañía a cuentas personales de IA; mantén las herramientas aprobadas dentro de la red de la compañía."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Información personal (PII) en una herramienta de IA",
+              "body": "Tienes que resumir un ticket de un cliente. El ticket contiene un nombre completo más fecha de nacimiento, dirección de vivienda y número de teléfono. Tu gerente quiere un resumen rápido usando una herramienta de IA que NO está en la lista de herramientas aprobadas. ¿Qué haces? Lenguaje sencillo: PII significa información personal que puede identificar a alguien. Desidentificar significa eliminar los identificadores directos (por ejemplo, usar iniciales y un rango de edad en lugar de un nombre y una fecha de nacimiento) antes de usar IA."
+            }
+          }
+        },
+        {
+          "id": "n2",
+          "title": "You Discover a PII Mistake",
+          "body": "Timeline example: You paste the information at 9:00, you find out about the mistake at 10:00 (discovery), and you are deciding at 11:00. The reporting clock starts at discovery (when you find out), not at the original paste. One hour after discovering you pasted PII by mistake (a Section 2 violation), you consider next steps. Plain language: safe harbor means protection from harsh discipline for a timely, good-faith first report. Your coworker suggests deleting evidence and waiting. What is the compliant action?",
+          "ruleCitations": [
+            "R04",
+            "R05",
+            "R06",
+            "R07",
+            "R08"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n2a",
+              "label": "Delete evidence and ask a coworker to change their account, then say nothing about the mistake",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violates R08: never delete evidence or alter coworker accounts. It also forfeits safe harbor (protection for timely good-faith reports) under R07 if found by monitoring.",
+              "ruleCitationIds": [
+                "R08",
+                "R07"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Borrar evidencia y pedir a un compañero que cambie su cuenta, y luego no decir nada sobre el error",
+                  "feedback": "Viola R08: nunca borres evidencia ni alteres cuentas de compañeros. También pierdes el puerto seguro (protección para reportes oportunos de buena fe) según R07 si lo detecta el monitoreo."
+                }
+              }
+            },
+            {
+              "id": "n2b",
+              "label": "Report to a manager or incident channel promptly after discovery, and notify Legal/Privacy the same day",
+              "nextNodeId": "n3",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct under R05 and R04: tell your manager within 4 hours after you find out (discovery, not the paste) and notify Legal/Privacy within 24 hours. Timely good-faith first reports may get safe harbor under R06.",
+              "ruleCitationIds": [
+                "R05",
+                "R04",
+                "R06"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Reportar a un gerente o a un canal de incidentes de forma oportuna después del descubrimiento, y avisar a Legal/Privacidad el mismo día",
+                  "feedback": "Correcto según R05 y R04: avisa a tu gerente dentro de las 4 horas después de enterarte (descubrimiento, no el pegado) y avisa a Legal/Privacidad dentro de 24 horas. Los primeros reportes oportunos de buena fe pueden obtener puerto seguro según R06."
+                }
+              }
+            },
+            {
+              "id": "n2c",
+              "label": "Wait several days and hope monitoring will not find it before you mention anything to anyone",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Late or monitoring-found violations get no safe harbor under R07 and may result in discipline up to termination; you missed the 4-hour (R05) and 24-hour (R04) windows after discovery.",
+              "ruleCitationIds": [
+                "R07",
+                "R05",
+                "R04"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Esperar varios días y esperar que el monitoreo no lo detecte antes de mencionar algo a alguien",
+                  "feedback": "Las violaciones tardías o detectadas por monitoreo no obtienen puerto seguro según R07 y pueden resultar en disciplina hasta la terminación; perdiste las ventanas de 4 horas (R05) y 24 horas (R04) después del descubrimiento."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Descubres un error con PII",
+              "body": "Ejemplo de línea de tiempo: Pegaste la información a las 9:00, descubres el error a las 10:00 (descubrimiento) y estás decidiendo a las 11:00. El reloj para reportar empieza en el descubrimiento (cuando te enteras), no en el pegado original. Una hora después de descubrir que pegaste PII por error (una violación de la Sección 2), consideras los siguientes pasos. Lenguaje sencillo: puerto seguro significa protección contra una disciplina severa por un primer reporte oportuno y de buena fe. Un compañero sugiere borrar evidencia y esperar. ¿Cuál es la acción conforme a las normas?"
+            }
+          }
+        },
+        {
+          "id": "n3",
+          "title": "AI Hiring Decision",
+          "body": "An AI tool has drafted interview questions, summarized resumes, and now proposes to automatically reject and rank candidates. No trained hiring manager has reviewed the rejections. A colleague suggests using graduation year as a proxy. Plain language: a proxy means a stand-in factor used instead of the real factor. How do you proceed?",
+          "ruleCitations": [
+            "R09",
+            "R10",
+            "R11",
+            "R12"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n3a",
+              "label": "Let the AI reject and rank candidates on its own without documented review by a trained manager",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violates R09: AI may draft/summarize but may not reject, rank or filter without documented human review by a trained hiring manager.",
+              "ruleCitationIds": [
+                "R09"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Dejar que la IA rechace y clasifique candidatos por su cuenta sin una revisión documentada de un gerente capacitado",
+                  "feedback": "Viola R09: la IA puede redactar/resumir, pero no puede rechazar, clasificar ni filtrar sin revisión humana documentada de un gerente de contratación capacitado."
+                }
+              }
+            },
+            {
+              "id": "n3b",
+              "label": "Use graduation year as a stand-in factor because it tends to steer the results in the direction you want",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violates R10: do not use proxies (stand-in factors) steering AI hiring against protected classes including age, race, sex, disability, national origin and religion.",
+              "ruleCitationIds": [
+                "R10"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Usar el año de graduación como factor sustituto porque tiende a dirigir los resultados en la dirección que quieres",
+                  "feedback": "Viola R10: no uses sustitutos (factores de reemplazo) que dirijan la contratación con IA contra clases protegidas, incluidas edad, raza, sexo, discapacidad, origen nacional y religión."
+                }
+              }
+            },
+            {
+              "id": "n3c",
+              "label": "Pause the AI rejections until a trained hiring manager reviews and documents each decision made",
+              "nextNodeId": "n4",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct under R09, R11 and R12: documented human review, a human-readable log for every AI-assisted step, and candidates may request an explanation of AI use.",
+              "ruleCitationIds": [
+                "R09",
+                "R11",
+                "R12"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Pausar los rechazos de la IA hasta que un gerente de contratación capacitado revise y documente cada decisión tomada",
+                  "feedback": "Correcto según R09, R11 y R12: revisión humana documentada, un registro legible por humanos para cada paso asistido por IA, y los candidatos pueden pedir una explicación del uso de la IA."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Decisión de contratación con IA",
+              "body": "Una herramienta de IA ha redactado preguntas de entrevista, ha resumido currículums y ahora propone rechazar y clasificar candidatos automáticamente. Ningún gerente de contratación capacitado ha revisado los rechazos. Un colega sugiere usar el año de graduación como sustituto. Lenguaje sencillo: un sustituto significa un factor de reemplazo que se usa en lugar del factor real. ¿Cómo procedes?"
+            }
+          }
+        },
+        {
+          "id": "n4",
+          "title": "Accommodation and Language Request",
+          "body": "An employee requests, by chat, a screen-reader-compatible prompt and extra time for an AI workflow, and also asks for training in Vietnamese. Plain language: you can also ask for plain-language instructions or for a person to help you instead of the AI system. Your workgroup lead worries this will be penalized in reviews. What happens next?",
+          "ruleCitations": [
+            "R13",
+            "R14",
+            "R15",
+            "R25"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n4a",
+              "label": "Deny the chat request, require a written form only, and note the request negatively in the review",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violates R13 (request may be via any channel, HR responds within 5 business days) and R15/R25: never penalize accommodation/translation requests or other protected activity.",
+              "ruleCitationIds": [
+                "R13",
+                "R15",
+                "R25"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Negar la solicitud por chat, exigir solo un formulario escrito y anotar la solicitud negativamente en la evaluación",
+                  "feedback": "Viola R13 (la solicitud puede hacerse por cualquier canal, RR. HH. responde dentro de 5 días hábiles) y R15/R25: nunca penalices solicitudes de adaptación/traducción ni otra actividad protegida."
+                }
+              }
+            },
+            {
+              "id": "n4b",
+              "label": "Accept the chat request and route it to HR, offering help in the requested language without penalty",
+              "nextNodeId": "n5",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct under R13, R14 and R15: any channel, HR response within 5 business days, examples include plain language, extra time, screen-reader and human alternative; training in es, km, fr, vi, zh on demand; no penalty.",
+              "ruleCitationIds": [
+                "R13",
+                "R14",
+                "R15"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Aceptar la solicitud por chat y enviarla a RR. HH., ofreciendo ayuda en el idioma solicitado sin penalización",
+                  "feedback": "Correcto según R13, R14 y R15: cualquier canal, respuesta de RR. HH. dentro de 5 días hábiles, ejemplos incluyen lenguaje sencillo, tiempo extra, lector de pantalla y alternativa humana; capacitación en es, km, fr, vi, zh a pedido; sin penalización."
+                }
+              }
+            },
+            {
+              "id": "n4c",
+              "label": "Tell the employee only English written forms are available and they should figure the task out alone",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violates R14 language access (English, Spanish, Khmer, French, Vietnamese, Mandarin on demand) and R13 reasonable accommodation.",
+              "ruleCitationIds": [
+                "R14",
+                "R13"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Decirle al empleado que solo hay formularios escritos en inglés y que debe resolver la tarea solo",
+                  "feedback": "Viola R14 de acceso al idioma (inglés, español, jemer, francés, vietnamita, mandarín a pedido) y R13 de adaptación razonable."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Solicitud de adaptación y de idioma",
+              "body": "Un empleado solicita, por chat, un prompt compatible con lector de pantalla y tiempo extra para un flujo de trabajo con IA, y también pide capacitación en vietnamita. Lenguaje sencillo: también puedes pedir instrucciones en lenguaje sencillo o que una persona te ayude en lugar del sistema de IA. El líder de tu grupo teme que esto se penalice en las evaluaciones. ¿Qué sucede después?"
+            }
+          }
+        },
+        {
+          "id": "n5",
+          "title": "After-Hours Work",
+          "body": "At 9pm your manager texts: 'Quickly check this customer message and update the ticket, don't bother recording it.' This is work at home on your phone outside your shift. Plain language: off-the-clock means working without recording or being paid for the time.",
+          "ruleCitations": [
+            "R16",
+            "R17",
+            "R18",
+            "R25"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n5a",
+              "label": "Do the work unpaid and skip recording it, following your manager's instruction to keep it informal",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violates R16 (all hourly work time must be paid, no off-the-clock work), R17 (record it, do not erase, let Payroll correct) and R18 (managers must not instruct skipping recording).",
+              "ruleCitationIds": [
+                "R16",
+                "R17",
+                "R18"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Hacer el trabajo sin pago y no registrarlo, siguiendo la instrucción de tu gerente de mantenerlo informal",
+                  "feedback": "Viola R16 (todo el tiempo de trabajo por hora debe pagarse, sin trabajo fuera de horario), R17 (regístralo, no lo borres, deja que Nómina lo corrija) y R18 (los gerentes no deben ordenar omitir el registro)."
+                }
+              }
+            },
+            {
+              "id": "n5b",
+              "label": "Record the time as paid work and let Payroll correct any errors in the hours recorded",
+              "nextNodeId": "n6",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct under R16, R17 and R25: checking email/tickets/customer messages outside a shift is paid time; record and do not erase; recording hours is protected activity.",
+              "ruleCitationIds": [
+                "R16",
+                "R17",
+                "R25"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Registrar el tiempo como trabajo pagado y dejar que Nómina corrija cualquier error en las horas registradas",
+                  "feedback": "Correcto según R16, R17 y R25: revisar correos/tickets/mensajes de clientes fuera de un turno es tiempo pagado; regístralo y no lo borres; registrar horas es una actividad protegida."
+                }
+              }
+            },
+            {
+              "id": "n5c",
+              "label": "Refuse the task and also delete your earlier recorded hours so you do not draw attention",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Deleting recorded time violates R17 and falsifying records is prohibited; correct action is to record, not erase.",
+              "ruleCitationIds": [
+                "R17",
+                "R24"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Negarte a la tarea y también borrar tus horas registradas anteriormente para no llamar la atención",
+                  "feedback": "Borrar tiempo registrado viola R17 y falsificar registros está prohibido; la acción correcta es registrar, no borrar."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Trabajo fuera de horario",
+              "body": "A las 9 p. m. tu gerente envía un mensaje: «Revisa rápidamente este mensaje del cliente y actualiza el ticket, no te preocupes por registrarlo». Esto es trabajo en casa en tu teléfono fuera de tu turno. Lenguaje sencillo: fuera de horario significa trabajar sin registrar ni recibir pago por ese tiempo."
+            }
+          }
+        },
+        {
+          "id": "n6",
+          "title": "Meal Break Interrupted",
+          "body": "You are a non-exempt hourly employee on a 7-hour shift. Your manager tells you to eat while watching the register and answering emails, unpaid, to finish up. Plain language: fully relieved of duty means you have no work duties at all during the break - for example, you are not watching the register and not answering email. What is required?",
+          "ruleCitations": [
+            "R19",
+            "R20",
+            "R21"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n6a",
+              "label": "Work through an unpaid meal break while watching the register and answering emails to finish up",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violates R19 (uninterrupted at least 30 minutes after more than 6 hours), R20 (unpaid only if fully relieved of duty, meaning no duties at all) and R21 (managers must not require working through meal breaks).",
+              "ruleCitationIds": [
+                "R19",
+                "R20",
+                "R21"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Trabajar durante una pausa para comer sin pago mientras vigilas la caja registradora y respondes correos para terminar",
+                  "feedback": "Viola R19 (sin interrupción de al menos 30 minutos después de más de 6 horas), R20 (sin pago solo si estás totalmente liberado de tareas, es decir, sin ninguna tarea) y R21 (los gerentes no deben exigir trabajar durante las pausas para comer)."
+                }
+              }
+            },
+            {
+              "id": "n6b",
+              "label": "Take a 30-minute meal break with no duties; if you are interrupted, treat that time as paid",
+              "nextNodeId": "n7",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct under R19 and R20: more than 6 hours triggers at least 30 uninterrupted minutes; answering email or watching the register means you are not fully relieved (no duties at all), so the break is paid work time.",
+              "ruleCitationIds": [
+                "R19",
+                "R20"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Tomar una pausa para comer de 30 minutos sin tareas; si te interrumpen, tratar ese tiempo como pagado",
+                  "feedback": "Correcto según R19 y R20: más de 6 horas activa al menos 30 minutos sin interrupción; responder correos o vigilar la caja registradora significa que no estás totalmente liberado (sin ninguna tarea), por lo que la pausa es tiempo de trabajo pagado."
+                }
+              }
+            },
+            {
+              "id": "n6c",
+              "label": "Skip the meal break entirely because the workload is high and the shift needs to be completed",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violates R19 and R21: managers must not require working through meal breaks regardless of workload.",
+              "ruleCitationIds": [
+                "R19",
+                "R21"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Saltarte la pausa para comer por completo porque la carga de trabajo es alta y el turno debe completarse",
+                  "feedback": "Viola R19 y R21: los gerentes no deben exigir trabajar durante las pausas para comer sin importar la carga de trabajo."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Pausa para comer interrumpida",
+              "body": "Eres un empleado por hora no exento en un turno de 7 horas. Tu gerente te dice que comas mientras vigilas la caja registradora y respondes correos, sin pago, para terminar. Lenguaje sencillo: totalmente liberado de tareas significa que no tienes ningún deber de trabajo durante la pausa; por ejemplo, no estás vigilando la caja registradora ni respondiendo correos. ¿Qué se requiere?"
+            }
+          }
+        },
+        {
+          "id": "n7",
+          "title": "Overtime and Time Records",
+          "body": "You worked 45 hours this week. The overtime was not pre-approved, and a coworker suggests rounding down to 40 hours and using their login to edit the record so it looks approved. Plain language: overtime means hours over 40 in a week; a valid exemption means a legal exception that removes the 1.5x overtime requirement for some roles.",
+          "ruleCitations": [
+            "R22",
+            "R23",
+            "R24",
+            "R26",
+            "R27"
+          ],
+          "isEnding": false,
+          "choices": [
+            {
+              "id": "n7a",
+              "label": "Round down to 40 hours, use a coworker's login to edit it, and accept no pay for the extra time",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Violates R24 (falsifying records prohibited: rounding down, coworker login, editing without approval) and R23 (unauthorized overtime is still paid; approval does not cancel earned wages).",
+              "ruleCitationIds": [
+                "R24",
+                "R23"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Redondear hacia abajo a 40 horas, usar el inicio de sesión de un compañero para editarlo y aceptar no recibir pago por el tiempo extra",
+                  "feedback": "Viola R24 (falsificar registros está prohibido: redondear hacia abajo, inicio de sesión de un compañero, editar sin aprobación) y R23 (las horas extra no autorizadas igual se pagan; la aprobación no cancela salarios devengados)."
+                }
+              }
+            },
+            {
+              "id": "n7b",
+              "label": "Record all 45 hours accurately and claim overtime pay for hours over 40, unless a valid exemption applies",
+              "nextNodeId": "n8",
+              "scoreDelta": 10,
+              "isCorrect": true,
+              "feedback": "Correct under R22 and R23: overtime over 40 is paid at 1.5x unless a valid exemption applies; unauthorized overtime is still paid, and approval controls future scheduling. If retaliated against, report confidentially to HR/ethics hotline under R26/R27.",
+              "ruleCitationIds": [
+                "R22",
+                "R23"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Registrar con precisión las 45 horas y reclamar pago de horas extra por las horas sobre 40, a menos que aplique una exención válida",
+                  "feedback": "Correcto según R22 y R23: las horas extra sobre 40 se pagan a 1.5x a menos que aplique una exención válida; las horas extra no autorizadas igual se pagan, y la aprobación controla la programación futura. Si sufren represalias, repórtenlo confidencialmente a RR. HH./línea de ética según R26/R27."
+                }
+              }
+            },
+            {
+              "id": "n7c",
+              "label": "Record 45 hours for now but delete them later if your schedule is cut afterward by your manager",
+              "nextNodeId": "n9",
+              "scoreDelta": 0,
+              "isCorrect": false,
+              "feedback": "Deleting records violates R24; schedule cuts because of recording hours would be retaliation under R26, which should be reported to HR/ethics hotline under R27, not by falsifying records.",
+              "ruleCitationIds": [
+                "R24",
+                "R26",
+                "R27"
+              ],
+              "localized": {
+                "es": {
+                  "label": "Registrar 45 horas por ahora pero borrarlas después si tu gerente te reduce el horario después",
+                  "feedback": "Borrar registros viola R24; los recortes de horario por registrar horas serían represalias según R26, que deben reportarse a RR. HH./línea de ética según R27, no falsificando registros."
+                }
+              }
+            }
+          ],
+          "localized": {
+            "es": {
+              "title": "Horas extra y registros de tiempo",
+              "body": "Trabajaste 45 horas esta semana. Las horas extra no fueron preaprobadas, y un compañero sugiere redondear hacia abajo a 40 horas y usar su inicio de sesión para editar el registro para que parezca aprobado. Lenguaje sencillo: horas extra significa horas sobre 40 en una semana; una exención válida significa una excepción legal que elimina el requisito de pago de horas extra a 1.5x para algunos puestos."
+            }
+          }
+        },
+        {
+          "id": "n8",
+          "title": "Compliant Completion",
+          "body": "You completed the scenario following the policy: de-identified PII, self-reported timely, preserved human review in hiring, honored accommodations and language access, recorded all paid time, protected meal breaks, and claimed overtime correctly. You understand enforcement is calibrated with coaching first for first-time good-faith mistakes (R29), while serious violations may lead to retraining, warning, removal of access or termination (R28).",
+          "ruleCitations": [
+            "R28",
+            "R29"
+          ],
+          "isEnding": true,
+          "endingResult": "pass",
+          "choices": [],
+          "localized": {
+            "es": {
+              "title": "Finalización conforme a las normas",
+              "body": "Completaste el escenario siguiendo la política: desidentificaste la PII, te reportaste a tiempo, preservaste la supervisión humana en la contratación, respetaste las adaptaciones y el acceso al idioma, registraste todo el tiempo pagado, protegiste las pausas para comer y reclamaste las horas extra correctamente. Entiendes que la aplicación de las normas es gradual, con coaching primero para errores de buena fe por primera vez (R29), mientras que las violaciones graves pueden llevar a recapacitación, advertencia, eliminación del acceso o terminación (R28)."
+            }
+          }
+        },
+        {
+          "id": "n9",
+          "title": "Remediation Required",
+          "body": "Your choices led to a policy violation involving Sections 2, 4, 6, 7 or 8. Consequences may include retraining, written warning, removal of AI-tool access, or termination depending on severity, intent and repetition (R28). Late or monitoring-found violations lose safe harbor (R07). Report retaliation confidentially to HR or the ethics hotline if it occurs (R27), preserve evidence, and retake the training with coaching.",
+          "ruleCitations": [
+            "R28",
+            "R29",
+            "R07",
+            "R27"
+          ],
+          "isEnding": true,
+          "endingResult": "fail - remediation and coaching required",
+          "choices": [],
+          "localized": {
+            "es": {
+              "title": "Se requiere remediación",
+              "body": "Tus elecciones llevaron a una violación de la política que involucra las Secciones 2, 4, 6, 7 u 8. Las consecuencias pueden incluir recapacitación, advertencia por escrito, eliminación del acceso a herramientas de IA o terminación, según la gravedad, la intención y la repetición (R28). Las violaciones tardías o detectadas por monitoreo pierden el puerto seguro (R07). Reporta represalias de forma confidencial a RR. HH. o a la línea de ética si ocurren (R27), preserva la evidencia y vuelve a tomar la capacitación con coaching."
+            }
+          }
         }
       ]
     }
